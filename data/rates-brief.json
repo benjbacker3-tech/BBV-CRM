@@ -1,276 +1,250 @@
 {
-  "headline": "Wall Street returns for a half-day with a December rate hike all but priced in, as new tariff proposals and another Gulf refinery attack keep inflation risks in view.",
-  "dateline": "Friday, November 27, 2026 · closes as of Wed Nov 25",
-  "ustDate": "Nov 25, 2026",
+  "headline": "Treasury yields jumped Friday as a December Fed hike went from likely to all but locked in, even as stocks rallied into Cyber Monday.",
+  "dateline": "Monday, November 30, 2026 · closes as of Fri Nov 27",
+  "ustDate": "Nov 27, 2026",
   "rundown": [
     {
       "tag": "Fed",
-      "h": "A December rate hike is close to fully priced.",
-      "p": "CME FedWatch showed better than 90% odds of a quarter-point hike at the Dec. 9 decision as of Nov. 22, and CNBC said Wednesday's inflation data strengthened bets on hikes in December and January. Governor Waller told CNBC the Fed may need to shock people with a half-point move. Floating-rate borrowers should plan on costs rising, not falling, into 2027.",
-      "url": "https://www.cnbc.com/investingclub/2026/11/22/3-big-things-were-watching-in-the-market-this-thanksgiving-week.html",
-      "src": "CNBC"
-    },
-    {
-      "tag": "Trade",
-      "h": "Washington proposed new tariffs on 14 trading partners.",
-      "p": "The U.S. on Wednesday proposed Section 301 tariffs on 14 partners, including China, the EU and Japan, citing overcapacity. China would face an extra 20% on top of the 25% imposed in 2018. Import-heavy tenants, from retailers to distributors, face another round of cost math just as holiday restocking winds down.",
-      "url": "https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html",
-      "src": "CNBC"
-    },
-    {
-      "tag": "Credit",
-      "h": "S&P put Nvidia's AA rating on watch for a downgrade.",
-      "p": "S&P Global placed Nvidia on CreditWatch Negative on Wednesday, citing management and governance risk after CEO Jensen Huang's abrupt Nov. 12 departure. Huang is due before the House Foreign Affairs Committee on Dec. 1 and Senate Banking on Dec. 3. When the AI build-out's strongest balance sheet gets a credit warning, lenders to the rest of the chain notice.",
-      "url": "https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html",
-      "src": "CNBC"
+      "h": "A December hike is all but a done deal.",
+      "p": "CME FedWatch odds of a quarter-point hike at the Dec. 9 decision reached 98.9% as of Nov. 27, up from 97% two days earlier, and Yahoo Finance says markets see up to three more moves this cycle. The Fed's pre-meeting quiet period is under way, so nobody will talk markets down before Friday's jobs report. Floating-rate borrowers should budget for higher costs.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html",
+      "src": "Yahoo Finance; CME FedWatch via MarketSpeaker"
     },
     {
       "tag": "Markets",
-      "h": "Last week's slide pushed stocks into a correction.",
-      "p": "The S&P 500 slid into a correction last week after a seven-day losing streak, its longest since February 2020, and the Nasdaq turned negative for the year, per CNBC. Wednesday showed how jumpy it is: the Dow was down more than 1,100 points and the Nasdaq 4.6% before both recovered most of it. Markets close at 1 p.m. ET today.",
-      "url": "https://www.cnbc.com/2026/11/24/stock-market-today-live-updates-.html",
-      "src": "CNBC"
+      "h": "Stocks just logged their best week since April 2025.",
+      "p": "The S&P 500 gained 5.6% in the holiday-shortened week, a sharp turn from the AI-spending selloff that had knocked it down more than 10%. Futures rose again Monday morning, led by about 1% on the Nasdaq-100. Enjoy it, but it's a relief rally inside a Fed tightening cycle, not a change in the rate backdrop.",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-11272026-nid27112026/",
+      "src": "AP; Yahoo Finance"
     },
     {
-      "tag": "Retail",
-      "h": "Adobe expects a record online Cyber Week.",
-      "p": "Adobe forecasts $47.5 billion in online spending from Thanksgiving through Cyber Monday, up 7.4%, including $12.9 billion on Black Friday and $15.1 billion on Cyber Monday. Buy now, pay later is expected to cover $21.3 billion of November and December spending, up 6.6%. Online growth keeps parcel and last-mile space busy even as foot traffic softens.",
-      "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
-      "src": "Adobe (Sept. 28 forecast)"
+      "tag": "Trade",
+      "h": "The new Section 301 tariffs now have a timeline.",
+      "p": "USTR's proposals covering 14 economies take public comments through Jan. 5, with hearings starting Jan. 25, so nothing bites before then. Proposed ceilings run from 15% for the EU and Japan to as much as 35% for Vietnam, with China at up to 20%. Importers and their landlords have about five weeks to make their case.",
+      "url": "https://www.hklaw.com/en/insights/publications/2026/11/ustr-proposes-tariffs-following-14-section-301",
+      "src": "Holland & Knight"
+    },
+    {
+      "tag": "AI",
+      "h": "Jensen Huang goes before three House committees Tuesday.",
+      "p": "Former Nvidia CEO Jensen Huang sits for closed-door interviews with the House Foreign Affairs, China and Intelligence committees on Dec. 1, with Nvidia's general counsel following Dec. 2. Lawmakers want answers on Chinese access to advanced chips and a reported link to a suspected intelligence asset. Lenders to the AI build-out will be listening for governance fallout.",
+      "url": "https://axios.com/2026/11/17/nvidia-jensen-huang-congress-testify-dates",
+      "src": "Axios"
+    },
+    {
+      "tag": "Earnings",
+      "h": "Salesforce and Marvell headline a light earnings week.",
+      "p": "Marvell reports Tuesday after the close, with consensus near $1.10 a share. Salesforce follows Wednesday at about $3.45 on $11.46 billion of revenue, and Kroger reports Thursday morning; Okta and Rubrik also report. Investors want proof that AI spending is turning into revenue rather than just more capex.",
+      "url": "https://marketsunrise.com/stock-market-week-ahead/",
+      "src": "Market Sunrise"
     }
   ],
   "dive": {
-    "kicker": "Auto Credit",
-    "title": "The Car Payment Is Doing a Lot of Work",
-    "dek": "Auto loan delinquencies have cooled from their records, but record payments and seven-year loans suggest the strain is being stretched out, not solved.",
-    "body": "<p>Black Friday gets the headlines, but the consumer bill worth watching is the one parked in the driveway. The New York Fed's Q3 report (Nov. 10) put auto loan balances at <b>$1.734 trillion</b>, up $79 billion from a year earlier, with $208 billion of new loans written in the quarter. The share of auto debt rolling into serious (90+ day) delinquency was 3.02%, essentially flat against 2.99% a year ago. The one soft spot: the New York Fed said early-stage auto delinquencies kept ticking up.</p><p>Here's the twist: the scariest gauge has actually cooled. Fitch's subprime auto ABS 60+ day delinquency rate, which set records in 2025, is now <b>6.27%</b>, down 19 basis points year over year, per Wolf Street's Nov. 19 roundup. Equifax's all-borrower 60+ day rate was 1.50% in September, also lower than a year earlier. Auto debt sits around 7.2% of disposable income, mid-range for the past two decades. Lenders tightened after the 2025 scare, and it shows.</p><p>The catch is that affordability is being absorbed by <i>time</i> rather than income. Edmunds says the average new-car payment hit a record <b>$787</b> in Q3, 21.2% of financed buyers now pay $1,000 or more a month, and a record 25.5% took loans of 84 months or longer. Average lifetime interest reached $9,938. Longer terms keep monthly payments manageable today but leave borrowers underwater longer, so there's less cushion if something goes wrong. Meanwhile, borrowers with scores under 620 still account for 16.8% of originations, per Wolf Street's read of the New York Fed data.</p><p>Why it matters: the car payment is usually the last bill people skip, which makes it a decent read on household cash flow beyond holiday receipts. The current picture is resilient, not robust. For investors, that's relevant to auto ABS and consumer lenders priced for stability, and to industrial outdoor storage, where dealer inventory lots, auction yards and repossession storage tend to get busier when car credit cracks. What would change it: a weaker job market would hit the stretched borrowers first, while lower rates bringing down that sticky 7.0% average APR would help.</p>",
+    "kicker": "Pay Later",
+    "title": "Black Friday was a record. A growing slice of it is on installment.",
+    "dek": "Online holiday spending is beating forecasts, and buy-now-pay-later lenders are growing several times faster than the shopping itself, moving some credit risk to places that are harder to see.",
+    "body": "<p>The holiday shopper showed up, just not at the mall. Adobe says Americans spent <b>$13.1 billion</b> online on Black Friday, up 11% from last year and ahead of its $12.9 billion forecast. Meanwhile PassBy counted about 930 million store visits, <i>down</i> 2.2%. Adobe expects today, Cyber Monday, to bring in $15.1 billion (+6.2%), and the NRF is calling for $1.01 trillion in total holiday sales, up 4.2%.</p><p>The more interesting number is how people are paying. Adobe expects $1.09 billion of today's online spending to run through buy now, pay later (BNPL), up 5.3%. The lenders themselves are growing much faster than that. Affirm's quarterly volume hit <b>$14.4 billion, up 34%</b>, and its Affirm Card more than doubled. Klarna's U.S. volume grew 24%. Block's Cash App lending originations rose 40% to $19 billion. In a NerdWallet/Harris poll from September, 38% of holiday shoppers said they planned to use BNPL, and 38% of <i>those</i> expected to miss at least one payment or pay one late.</p><p>Credit quality so far is mixed rather than alarming. Klarna's provisions fell to 0.56% of volume from 0.72% a year earlier. Affirm's 30+ day delinquency rate rose 35 basis points from the prior quarter to 2.9%. Fed researchers found that slightly more than a quarter of BNPL users paid late, roughly the same as a year earlier. The structural catch is visibility: these loans are short, often stacked across several apps, and increasingly sold to outside investors. Klarna said moving a larger share of loans off its balance sheet helped cut its provisions. The risk hasn't gone away; it now sits with private credit buyers, outside the bank data most people watch.</p><p>For industrial owners, the online shift is the good news, because parcels need last-mile buildings and truck yards. What would change the picture: a sharp rise in BNPL late payments in the first quarter, when holiday installments come due, or the forward-flow investors buying these loans pulling back. Either would show up as a weaker spring for the consumer.</p>",
     "table": {
-      "cap": "Auto credit: calmer delinquencies, heavier payments",
+      "cap": "Holiday 2026: who's spending, and on what terms",
       "cols": [
         "Metric",
         "Latest",
-        "Year ago",
-        "Source"
+        "Change"
       ],
       "rows": [
         [
-          "Auto debt flowing into 90+ day delinquency",
-          "3.02% (Q3 '26)",
-          "2.99%",
-          "NY Fed"
+          "Black Friday online spend (Adobe)",
+          "$13.1B",
+          "+11% y/y"
         ],
         [
-          "Subprime auto ABS 60+ day delinquency",
-          "6.27%",
-          "-19 bp YoY",
-          "Fitch via Wolf Street"
+          "Black Friday store visits (PassBy)",
+          "~930M",
+          "−2.2% y/y"
         ],
         [
-          "Avg. new-car monthly payment",
-          "$787 (Q3 '26)",
-          "$756",
-          "Edmunds"
+          "Cyber Monday BNPL spend (Adobe forecast)",
+          "$1.09B",
+          "+5.3% y/y"
         ],
         [
-          "Share of new-car buyers paying $1,000+/mo",
-          "21.2%",
-          "19.1%",
-          "Edmunds"
+          "Affirm volume, qtr to Sept. 30",
+          "$14.4B",
+          "+34% y/y"
         ],
         [
-          "Share of new-car loans 84+ months",
-          "25.5%",
-          "21.8%",
-          "Edmunds"
+          "Affirm 30+ day delinquency",
+          "2.9%",
+          "+35 bp q/q"
+        ],
+        [
+          "Klarna provisions, % of volume, Q3",
+          "0.56%",
+          "vs. 0.72% a year ago"
         ]
       ]
     },
     "watch": [
-      "Fitch's monthly auto ABS indices: does the subprime 60+ day rate keep falling year over year?",
-      "NY Fed Q4 household credit report (February): do early auto delinquencies turn into serious ones?",
-      "Edmunds Q4 financing data: further growth in 84-month loans and $1,000+ payments"
+      "Adobe's Cyber Monday tally and BNPL share (Tue)",
+      "BNPL delinquencies in Q1, when holiday installments come due",
+      "Private credit appetite for BNPL loan pools"
     ],
-    "src": "Sources: New York Fed Household Debt and Credit Report, Q3 2026 (Nov. 10); Edmunds Q3 2026 data via Auto Remarketing (Oct. 1); Fitch and Equifax data via Wolf Street (Nov. 19)."
+    "src": "Sources: Adobe Analytics, PassBy and NRF via Fox Business (Nov 28); Affirm FQ1 via Panabee (Nov 5); Klarna Q3 release, SEC 6-K (Nov 17); NerdWallet/Harris, Fed research and Block via 24/7 Wall St (Nov 4)."
   },
   "focus": {
     "items": [
       {
-        "tag": "Business",
-        "title": "October core capital goods orders jumped 1.2%, beating forecasts, even as headline durables missed",
-        "rel": "Durable goods orders, Oct",
-        "act": "0.2%",
-        "cons": "0.6%",
-        "prior": "2.0%",
+        "tag": "Growth",
+        "title": "Q3 GDP revised up to 4.3%, far above forecasts, the fastest growth since 2023",
+        "rel": "GDP, Q3 second estimate",
+        "act": "4.3%",
+        "cons": "3.5%",
+        "prior": "3.4%",
         "good": null,
         "chart": {
-          "t": "Core capital goods orders (nondefense ex-aircraft), $ billions",
-          "unit": "$B",
+          "t": "Real GDP growth, quarterly, annualized (%)",
+          "unit": "%",
           "pts": [
             [
-              "Nov '24",
-              74.3
+              "Q4 '22",
+              2.7
             ],
             [
-              "Dec '24",
-              74.6
+              "Q1 '23",
+              3.4
             ],
             [
-              "Jan '25",
-              76.0
+              "Q2 '23",
+              2.2
             ],
             [
-              "Feb '25",
-              75.6
+              "Q3 '23",
+              4.5
             ],
             [
-              "Mar '25",
-              75.8
+              "Q4 '23",
+              3.6
             ],
             [
-              "Apr '25",
-              74.6
+              "Q1 '24",
+              1.4
             ],
             [
-              "May '25",
-              76.0
+              "Q2 '24",
+              3.6
             ],
             [
-              "Jun '25",
-              75.6
+              "Q3 '24",
+              3.2
             ],
             [
-              "Jul '25",
-              76.2
+              "Q4 '24",
+              2.4
             ],
             [
-              "Aug '25",
-              76.8
+              "Q1 '25",
+              0.1
             ],
             [
-              "Sep '25",
-              77.6
+              "Q2 '25",
+              4.0
             ],
             [
-              "Oct '25",
-              77.9
+              "Q3 '25",
+              3.9
             ],
             [
-              "Nov '25",
-              78.6
+              "Q4 '25",
+              0.2
             ],
             [
-              "Dec '25",
-              79.3
+              "Q1 '26",
+              2.5
             ],
             [
-              "Jan '26",
-              79.0
+              "Q2 '26",
+              2.2
             ],
             [
-              "Feb '26",
-              80.2
-            ],
-            [
-              "Mar '26",
-              83.3
-            ],
-            [
-              "Apr '26",
-              82.8
-            ],
-            [
-              "May '26",
-              84.4
-            ],
-            [
-              "Jun '26",
-              85.8
-            ],
-            [
-              "Jul '26",
-              86.3
-            ],
-            [
-              "Aug '26",
-              87.6
-            ],
-            [
-              "Sep '26",
-              88.3
-            ],
-            [
-              "Oct '26",
-              89.4
+              "Q3 '26",
+              4.3
             ]
           ],
-          "src": "Source: Census Bureau via FRED (NEWORDER), seasonally adjusted"
+          "src": "Source: BEA via FRED (A191RL1Q225SBEA), seasonally adjusted annual rate"
         },
-        "body": "<p>Orders for durable goods rose 0.2% in October to $346.7 billion, short of the 0.6% consensus, after a 2.0% gain in September (revised from 1.8%). Orders have risen in seven of the past eight months. Excluding transportation, orders rose 0.5%, matching September; excluding defense they rose 0.4%.</p><p>The stronger signal was in business investment. Core capital goods orders, which exclude defense and aircraft, jumped 1.2% against a 0.7% forecast, and September was revised up to 0.8%. At $89.4 billion they are about 15% above October 2025, per Census data on FRED. Machinery orders rose 1.8% to $46.8 billion, up in 21 of the past 22 months.</p><p>The report landed the same morning as core PCE, the GDP revision and jobless claims. The 10-year Treasury yield fell 6 basis points to 4.85% on the day, per Treasury data; Trading Economics did not tie the move to durables.</p>",
+        "body": "<p>The U.S. economy grew at a 4.3% annualized pace in the third quarter, the Commerce Department's second estimate showed Nov. 25. That is up from 3.4% in the advance estimate and well above the 3.5% consensus, the fastest growth since Q3 2023. Second-quarter growth was 2.2%.</p><p>Business investment drove the revision. Nonresidential investment rose 16.1%, with equipment up 21.8% and intellectual property up 13.6% (revised from 8.4%). Consumer spending was revised to 4.2% from 3.8%. Final sales to private domestic purchasers, a gauge of underlying demand, rose 5.8%, the most since Q2 2021. Inventories added 1.6 points and net trade subtracted 3.2.</p><p>Inflation readings were unrevised or lower: PCE prices rose 2.1% and core PCE 2.5% annualized, and the GDP price deflator slowed to 1.9% from 2.3% on lower energy prices. Real gross domestic income rose 4.4% and corporate profits rose $206.0 billion. The 10-year Treasury yield fell 6 basis points to 4.85% that day, when core PCE and durables data were also released. The third estimate is due Dec. 23.</p>",
         "experts": [
           {
-            "who": "Continuum Economics (preview, Nov 17)",
-            "view": "Before the release it judged that orders momentum had slowed and looked for core orders to rise 0.8%, less than the 1.2% that printed.",
-            "url": "https://continuumeconomics.com/a/60fc5d9d/preview-due-november-25-us-october-durable-goods-orders-momentum-has-slowed",
-            "src": "Continuum Economics"
+            "who": "Gregory Daco, chief economist, EY-Parthenon (Nov 25)",
+            "view": "He called it the strongest advance in three years and, with demand this firm, expects quarter-point hikes in both December and January, though he sees growth slowing to 2.2% in 2027.",
+            "url": "https://www.ey.com/en_us/insights/strategy/macroeconomics/us-gdp",
+            "src": "EY"
+          },
+          {
+            "who": "Sandy Batten, Haver Analytics (Nov 25)",
+            "view": "He said domestic demand was stronger than first reported, while noting the lower deflator reflected falling energy prices and core PCE stayed at 2.5%.",
+            "url": "https://www.haver.com/articles/u-s-gdp-growth-in-q3-revised-up-markedly-corporate-profits-solid",
+            "src": "Haver Analytics"
           }
         ],
-        "src": "Sources: Census Bureau advance durable goods report (Nov 25); Trading Economics (consensus, revisions); FRED NEWORDER; Continuum Economics."
+        "lean": "EY's Daco reads the strength as support for hikes in December and January; Haver's Batten points out that inflation in the report was not revised up.",
+        "src": "Sources: BEA second-estimate release (Nov 25); Trading Economics (consensus, components); FRED A191RL1Q225SBEA; Haver Analytics; EY-Parthenon; U.S. Treasury yield curve data."
       }
     ]
   },
   "world": {
     "lead": {
-      "kicker": "OPEC+ · Gulf supply",
-      "title": "OPEC+ meets Sunday to set 2027 quotas as Gulf attacks keep oil bid",
-      "body": "<p>OPEC+ ministers meet on Nov 29 to decide supply policy for 2027. The meeting sets new production baselines from a review of members' capacity, and Iraq is pushing for a higher assessment of its own (Trading Economics, Nov 26). At their Nov 1 meeting, the core members held December targets steady and left the harder 2027 decision for this one.</p><p>The Gulf backdrop is getting worse. On Nov 26, Houthi militants struck Saudi Aramco's 400,000 b/d Jazan refinery, which forced a temporary partial suspension. That came after drone attempts on Ras Tanura. Brent rose above $97 on Nov 26 and was heading for its first weekly gain in four weeks. The IEA still forecasts a fourth-quarter supply surplus.</p>",
-      "reach": "Through crude and fuel prices: Brent traded at $96.74 on Nov 27, about $11.50 above WTI at $85.25, so the war premium sits in Gulf-linked barrels, which feeds gasoline and inflation expectations (Trading Economics, Nov 27).",
+      "kicker": "OPEC+ · 2027 supply",
+      "title": "OPEC+ puts off its 2027 quotas until June as Iraq disputes its capacity",
+      "body": "<p>OPEC+ ended a video meeting on Sunday, Nov. 29, without setting 2027 production levels. Ministers accepted an outside assessment of members' capacity as the reference for 2027 baselines but put off the actual figures until their June 6, 2027 meeting, or sooner if markets allow. Delegates said members had agreed in principle on Friday to keep first-quarter 2027 targets unchanged; the official statement published no quotas (The Deep Dive, Nov 29).</p><p>Iraq is the main holdout. It rejected the finding that its sustainable output tops out below 5 million barrels a day and has pressed for recognition of about 6 million, against its current limit of 4.431 million. Kazakhstan also disputes its figure. Meanwhile the Gulf stays hot: Iran said a tanker hit a mine on Nov. 28, and Saudi-led forces struck the Houthis on Nov. 29 (FinancialMarkets, Nov 29).</p>",
+      "reach": "Through tanker freight and insurance: ship tracking showed no Hormuz crossings on Sunday morning, Nov. 29, after Iran's mine claim (FinancialMarkets, Nov 29). Through supply: with first-quarter targets unchanged, OPEC+ adds no barrels to a fourth-quarter surplus the IEA still forecasts (Trading Economics, Nov 26).",
       "views": [
         {
-          "who": "International Energy Agency (as cited Nov 26)",
-          "view": "It still projects that supply will exceed demand in the fourth quarter, which argues against a lasting rally.",
-          "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
-          "src": "Trading Economics"
+          "who": "Jorge Leon, head of geopolitical analysis, Rystad Energy (Nov 30)",
+          "view": "He said OPEC+ put off the hard decisions, and that weaker prices and rising inventories could force the group to act before June.",
+          "url": "https://stockanalysis.com/news/oil-first-monthly-decline-november-2026/",
+          "src": "StockAnalysis"
         },
         {
-          "who": "Iraq's government (as reported Nov 26)",
-          "view": "Baghdad wants its production capacity assessed higher, so that its 2027 quota baseline would rise and the group's allowed output would grow.",
-          "url": "https://tradingeconomics.com/commodity/brent-crude-oil",
-          "src": "Trading Economics"
+          "who": "Javier Blas, energy commentator (cited Nov 29)",
+          "view": "He argued Iraq blocked the capacity assessment, and that Iranian attacks around Hormuz, not OPEC+ quotas, will set the limit on supply over the next six months.",
+          "url": "https://thedeepdive.ca/opec-postpones-2027-production-decision-to-june-as-iraq-disputes-its-capacity-estimate/",
+          "src": "The Deep Dive"
         }
       ]
     },
     "hot": [
       {
-        "r": "Iran / Strait of Hormuz",
-        "chg": "A tanker was hit in Hormuz on Nov 25, and Iranian reports on Nov 25–26 said several vessels struck mines.",
+        "r": "Iran / Hormuz / Red Sea",
+        "chg": "Iran claimed a tanker hit a mine Nov 28; no Hormuz crossings Nov 29. Saudi-led forces struck the Houthis Nov 29; Houthis threatened Jeddah.",
         "trend": "Escalating at sea",
         "tc": "esc",
-        "ch": "Tanker rates, Brent premium",
-        "next": "OPEC+ meeting Nov 29"
+        "ch": "Tanker rates, Red Sea freight",
+        "next": "OPEC+ meets again June 6"
       },
       {
         "r": "Japan / yen",
-        "chg": "USD/JPY was about 159.4 on Nov 27. On Nov 26, BoJ board member Tamura said he sees room for about three hikes from 1.25%.",
+        "chg": "Governor Ueda signaled more hikes on Nov 30; markets put December hike odds near 87%. USD/JPY was 159.67 (TE, Nov 30).",
         "trend": "Tightening ahead",
         "tc": "esc",
         "ch": "Yen, JGB yields, carry trades",
         "next": "BoJ decision Dec 18"
       },
       {
+        "r": "China / U.S. trade",
+        "chg": "The offshore yuan rose past 6.6, a four-week high, on Nov 30 after the State Council urged state-backed investors to support stocks.",
+        "trend": "Yuan firm, tariffs pending",
+        "tc": "std",
+        "ch": "Yuan, freight, import prices",
+        "next": "PBoC loan prime rate Dec 21"
+      },
+      {
         "r": "Euro area / UK",
-        "chg": "ECB minutes released Nov 26 showed most policymakers support a 25bp hike on Dec 17. UK CPI was 3.6% in October, after the BoE hiked to 4% on Nov 5.",
+        "chg": "ECB minutes (Nov 26) showed most policymakers back a 25bp hike Dec 17. UK CPI was 3.6% in October after the BoE hiked to 4%.",
         "trend": "Hikes coming",
         "tc": "esc",
         "ch": "Bund/gilt yields, EUR/USD",
         "next": "ECB and BoE Dec 17"
-      },
-      {
-        "r": "U.S. / China",
-        "chg": "Beijing opposed the proposed U.S. tariffs on Nov 25; the offshore yuan held near a three-week high around 6.65 (Nov 27).",
-        "trend": "Escalating",
-        "tc": "esc",
-        "ch": "Yuan, freight, import prices",
-        "next": "U.S. tariff details; 2027 start"
       }
     ],
     "cb": [
@@ -278,7 +252,7 @@
         "d": "2026-12-04",
         "bank": "Reserve Bank of India",
         "rate": "5.50%",
-        "exp": "Hike expected; SBI Research sees 50bp to 6.00%"
+        "exp": "Hike risk; SBI Research saw 50bp (Oct 22)"
       },
       {
         "d": "2026-12-08",
@@ -314,7 +288,7 @@
         "d": "2026-12-18",
         "bank": "Bank of Japan",
         "rate": "1.25%",
-        "exp": "Markets expect a hike (TE, Nov 26)"
+        "exp": "Markets price ~87% odds of a hike (TE, Nov 30)"
       }
     ],
     "real": {
@@ -354,24 +328,20 @@
         ]
       ]
     },
-    "src": "Sources: Trading Economics (Brent/oil news Nov 25–27; JPY, CNY, ECB and BoE pages, Nov 27); Reuters-syndicated OPEC+ coverage (Nov 1–2); SBI Research via newkerala (Oct 22). Real rates carried from Nov 26 (TE G20 lists)."
+    "src": "Sources: The Deep Dive (OPEC+ outcome, Nov 29); StockAnalysis (Rystad, Nov 30); FinancialMarkets (Hormuz, Saudi–Houthi, Nov 29); Trading Economics (USD/JPY, BoJ odds, yuan, Nov 30; ECB/BoE, Nov 26–27; IEA surplus, Nov 26); RBI release; SBI Research (Oct 22). Real-rate chart carried from Nov 26 inputs (TE G20 tables did not load)."
   },
   "reading": {
-    "kind": "Reading",
-    "who": "Warren Buffett",
-    "title": "The Orangutans of Omaha: Buffett's Case Against Pure Luck",
-    "dek": "Buffett's 1984 Columbia talk still makes the cleanest argument that disciplined value investing, not chance, explains lasting outperformance.",
-    "body": "<p>In May 1984, Columbia Business School marked the 50th anniversary of Graham and Dodd's <i>Security Analysis</i> by staging something close to a debate: efficient-market champion Michael Jensen on one side, Warren Buffett on the other. Buffett's talk, edited and printed that fall in the school's magazine <i>Hermes</i> as \"The Superinvestors of Graham-and-Doddsville,\" remains the most persuasive short answer to the claim that beating the market is just luck.</p><p>He starts by conceding the academics' best point. Picture a national coin-flipping contest with 225 million entrants: after 20 rounds, roughly 215 people will have called every flip right, and some will start believing they are geniuses. Swap the people for orangutans and you get about the same number of winners. Fine. But, Buffett asks, what if a big share of those winning orangutans all came from one zoo in Omaha? You would want to know what they were being fed.</p><p>That is his evidence. He lays out the records of nine portfolios tied to Ben Graham's teaching: Walter Schloss, Tom Knapp's Tweedy, Browne, Bill Ruane's Sequoia Fund, Charlie Munger, Rick Guerin, Stan Perlmeter, his own partnership, and the Washington Post and FMC pension funds. They owned different stocks, made their calls independently and still beat the averages by wide margins. What they shared was a habit of mind, not a ticker list: hunt for gaps between what a business is worth and what the market charges for a slice of it. Buffett's line is that they were buying businesses, not stocks.</p><p>The sharpest section is on risk. Usually more reward means more danger. With value investing, Buffett argues, it runs the other way: a dollar bought for 40 cents is both safer and more profitable than one bought for 60. His example is the <b>Washington Post Company in 1973</b>, valued by the market at about $80 million while its assets would have fetched at least $400 million from buyers. Had the stock fallen further, academic beta would have flagged it as <i>riskier</i>, a conclusion he calls pure Alice in Wonderland.</p><p>Then comes <b>margin of safety</b>: don't pay $80 million for something worth $83 million. Build the bridge for 30,000-pound loads and drive 10,000-pound trucks over it. Buffett closes by noting that the method had been public for half a century and almost nobody adopted it, because people seem to prefer making easy things hard. Forty-two years later, that prediction still looks safe.</p>",
-    "quote": {
-      "text": "I can only tell you that the secret has been out for 50 years.",
-      "src": "Warren Buffett, \"The Superinvestors of Graham-and-Doddsville,\" Hermes, Fall 1984"
-    },
+    "kind": "Bio",
+    "who": "Jim Simons",
+    "title": "Jim Simons: The Codebreaker Who Turned Markets Into Math",
+    "dek": "A prize-winning geometer and former codebreaker built Renaissance Technologies and its Medallion Fund by trusting data over gut feel.",
+    "body": "<p>Jim Simons spent the first half of his career as one of America's leading geometers and the second half running what many regard as the most profitable trading operation ever built. Born in Cambridge, Massachusetts, in 1938, he finished his MIT math degree in three years, earned a Berkeley PhD, and then spent four years breaking codes at the Institute for Defense Analyses, a job he lost after publicly opposing the Vietnam War.</p><p>He landed at Stony Brook, chairing the math department from 1968 to 1978. With Shiing-Shen Chern he developed the Chern–Simons forms, work that earned him the American Mathematical Society's Oswald Veblen Prize in Geometry in 1976. Then, in 1978, he left academia to start a small investment firm, Monemetrics, renamed <b>Renaissance Technologies</b> in 1982 and based in East Setauket on Long Island.</p><p>The breakthrough was the <b>Medallion Fund</b>, launched in 1988 after Simons recruited mathematicians such as Leonard Baum and James Ax. When Ax departed in 1989, Berkeley professor Elwyn Berlekamp took charge and in 1990 delivered a net gain of nearly 56%. From there Medallion became a machine: from 1988 through 2018 it averaged roughly 66% a year before fees and 39% after, generating more than $100 billion in trading profits. In 2008, as the S&amp;P 500 fell 38.5%, Medallion gained 98.2%.</p><p>The edge, as far as outsiders can tell, was people and process. Renaissance hired physicists, statisticians and computer scientists rather than traders, treated Wall Street experience as a drawback, and let data rather than narratives drive positions. Intuition was a hypothesis to test, not a reason to trade, and that culture outlasted its founder. Medallion has been closed to outside money since 1993; only employees and their families can invest. Simons stepped down as CEO at the start of 2010, handing leadership to former IBM researchers Peter Brown and Robert Mercer.</p><p>He spent his later decades giving the fortune away. With his wife, Marilyn, he co-founded the Simons Foundation in 1994 and launched Math for America in 2004 to support public-school math teachers, ultimately donating more than $4 billion. When he died in May 2024 at 86, Forbes estimated his net worth at about $31.4 billion. His lesson for investors is less about any single signal than about discipline: find a repeatable edge, test it relentlessly, and don't override the system just because markets get loud.</p>",
     "takeaways": [
-      "At 4.85% Treasury yields, every stock's price must clear a higher value hurdle.",
-      "An AI selloff lowers prices, not necessarily values; check which one actually moved.",
-      "Ahead of a possible Dec 9 hike, demand wide margins, not $83-for-$80 bets."
+      "With a Dec 9 hike priced in, set your rate-risk rules before the meeting.",
+      "After the AI pullback, ask whether your thesis is evidence or narrative.",
+      "Gulf headlines move oil daily; size positions for volatility, not news flow."
     ],
-    "src": "Read more: the full essay is reprinted as an appendix to Graham's The Intelligent Investor (revised edition); Wikipedia's entry \"The Superinvestors of Graham-and-Doddsville\" summarizes it."
+    "src": "Read more: Jim Simons and Renaissance Technologies on Wikipedia."
   },
   "econ": [
     {
@@ -389,26 +359,6 @@
   ],
   "cal": [
     {
-      "d": "2026-11-27",
-      "tag": "Markets",
-      "e": "U.S. stocks close early, 1 p.m. ET",
-      "act": null,
-      "cons": null,
-      "prior": null,
-      "good": null,
-      "why": "Thin post-holiday trading"
-    },
-    {
-      "d": "2026-11-29",
-      "tag": "Energy",
-      "e": "OPEC+ ministers set 2027 quotas",
-      "act": null,
-      "cons": null,
-      "prior": null,
-      "good": null,
-      "why": "Supply baselines into a surplus"
-    },
-    {
       "d": "2026-12-01",
       "tag": "Economy",
       "e": "ISM manufacturing PMI, Nov",
@@ -423,27 +373,27 @@
       "tag": "Labor",
       "e": "JOLTS job openings, Oct",
       "act": null,
-      "cons": "7.45M",
+      "cons": "7.46M",
       "prior": "7.52M",
       "good": null,
       "why": "Labor demand check"
     },
     {
-      "d": "2026-12-03",
+      "d": "2026-12-02",
       "tag": "Labor",
-      "e": "Initial jobless claims",
+      "e": "ADP private payrolls, Nov",
       "act": null,
-      "cons": "193K",
-      "prior": "189K",
+      "cons": "80K",
+      "prior": "86K",
       "good": null,
-      "why": "Layoffs still scarce?"
+      "why": "Preview of Friday's jobs"
     },
     {
       "d": "2026-12-03",
       "tag": "Economy",
       "e": "ISM services PMI, Nov",
       "act": null,
-      "cons": null,
+      "cons": "54.6",
       "prior": "54.5",
       "good": null,
       "why": "Services prices paid"
@@ -453,10 +403,20 @@
       "tag": "Labor",
       "e": "Nonfarm payrolls, Nov",
       "act": null,
-      "cons": "90K",
+      "cons": "92K",
       "prior": "165K",
       "good": null,
       "why": "Last payrolls before the Fed"
+    },
+    {
+      "d": "2026-12-04",
+      "tag": "Labor",
+      "e": "Average hourly earnings, Nov",
+      "act": null,
+      "cons": "0.3%",
+      "prior": "0.4%",
+      "good": null,
+      "why": "Wage inflation pressure"
     },
     {
       "d": "2026-12-09",
@@ -466,7 +426,7 @@
       "cons": null,
       "prior": null,
       "good": null,
-      "why": "Hike widely expected"
+      "why": "Quarter-point hike nearly fully priced"
     },
     {
       "d": "2026-12-10",
@@ -492,176 +452,166 @@
   "tape": [
     {
       "n": "S&P 500",
-      "v": "7,182.78",
-      "c": -0.25,
-      "ctext": "−0.25%",
-      "y": 5.43,
-      "ytext": "+5.4%",
-      "why": "Clawed back most of a 3.2% intraday drop as the AI selloff eased, but slipped after an inflation scare and new tariff threats.",
-      "asof": "Nov 25"
+      "v": "7,297.49",
+      "c": 1.6,
+      "ctext": "+1.6%",
+      "y": 6.55,
+      "ytext": "+6.5%",
+      "why": "A broad, tech-led rebound in beaten-down AI and chip stocks; about four in five S&P 500 stocks rose.",
+      "asof": "Nov 27"
     },
     {
       "n": "Dow",
-      "v": "50,182.95",
-      "c": 0.33,
-      "ctext": "+0.33%",
-      "y": 5.81,
-      "ytext": "+5.8%",
-      "why": "Added 164 points, helped by its lighter exposure to the tech and AI names that fell for a second day.",
-      "asof": "Nov 25"
+      "v": "50,774.94",
+      "c": 1.18,
+      "ctext": "+1.2%",
+      "y": 6.41,
+      "ytext": "+6.4%",
+      "why": "Blue chips joined the post-Thanksgiving rally, with Amazon up about 4% as holiday shopping kicked off.",
+      "asof": "Nov 27"
     },
     {
       "n": "Nasdaq",
-      "v": "23,585.80",
-      "c": -0.62,
-      "ctext": "−0.62%",
-      "y": 1.6,
-      "ytext": "+1.6%",
-      "why": "Lagged as AI stocks extended their pullback from Monday's rally, though it closed well off the day's lows.",
-      "asof": "Nov 25"
+      "v": "24,129.50",
+      "c": 2.31,
+      "ctext": "+2.3%",
+      "y": 3.27,
+      "ytext": "+3.3%",
+      "why": "Chipmakers led the bounce, with Micron and Marvell up more than 7% after a week of AI-stock turmoil.",
+      "asof": "Nov 27"
     },
     {
-      "n": "WTI crude",
-      "v": "$83.68",
-      "c": 1.99,
-      "ctext": "+1.99%",
-      "y": 42.85,
-      "ytext": "+42.9%",
-      "why": "Jumped $1.63 after the Houthis claimed a strike on Saudi Arabia's Ras Tanura refinery; a smaller-than-expected U.S. stock build helped.",
-      "asof": "Nov 25",
+      "n": "Brent crude",
+      "v": "$90.84",
+      "c": -0.9,
+      "ctext": "−0.9%",
+      "y": null,
+      "ytext": null,
+      "why": "Slipped as forecasts of a supply surplus outweighed Gulf attacks heading into Sunday's OPEC+ meeting.",
+      "asof": "Nov 27",
       "rate": true
-    },
-    {
-      "n": "Dollar index",
-      "v": "103.67",
-      "c": -0.13,
-      "ctext": "−0.13%",
-      "y": 4.19,
-      "ytext": "+4.19%",
-      "why": "Edged lower as safe-haven buying pulled Treasury yields down, with strong GDP and claims data limiting the slide.",
-      "asof": "Nov 25"
     }
   ],
   "key": [
     {
       "n": "SOFR",
-      "cur": 3.94,
-      "d1m": 2,
-      "d6m": 39,
-      "d1y": -2,
-      "asof": "Nov 24"
+      "cur": 3.95,
+      "d1m": 3,
+      "d6m": 40,
+      "d1y": -6,
+      "asof": "Nov 25"
     },
     {
       "n": "2Y Treasury",
-      "cur": 4.61,
-      "d1m": -8,
-      "d6m": 48,
-      "d1y": 118,
-      "asof": "Nov 25"
+      "cur": 4.69,
+      "d1m": -1,
+      "d6m": 69,
+      "d1y": 124,
+      "asof": "Nov 27"
     },
     {
       "n": "5Y Treasury",
-      "cur": 4.65,
-      "d1m": -17,
-      "d6m": 38,
-      "d1y": 110,
-      "asof": "Nov 25"
+      "cur": 4.74,
+      "d1m": -8,
+      "d6m": 57,
+      "d1y": 118,
+      "asof": "Nov 27"
     },
     {
       "n": "10Y Treasury",
-      "cur": 4.85,
-      "d1m": -15,
-      "d6m": 29,
-      "d1y": 84,
-      "asof": "Nov 25"
+      "cur": 4.94,
+      "d1m": -5,
+      "d6m": 46,
+      "d1y": 94,
+      "asof": "Nov 27"
     }
   ],
   "rcols": [
-    "Nov 25 '26",
-    "Oct 23 '26",
-    "May 22 '26",
-    "Nov 25 '25"
+    "Nov 27 '26",
+    "Oct 27 '26",
+    "May 27 '26",
+    "Nov 26 '25"
   ],
   "rtab": [
     {
       "n": "2Y UST",
       "key": true,
       "v": [
-        "4.61",
         "4.69",
-        "4.13",
-        "3.43"
+        "4.70",
+        "4.00",
+        "3.45"
       ],
-      "d1m": -8,
-      "d1y": 118
+      "d1m": -1,
+      "d1y": 124
     },
     {
       "n": "5Y UST",
       "key": true,
       "v": [
-        "4.65",
+        "4.74",
         "4.82",
-        "4.27",
-        "3.55"
+        "4.17",
+        "3.56"
       ],
-      "d1m": -17,
-      "d1y": 110
+      "d1m": -8,
+      "d1y": 118
     },
     {
       "n": "10Y UST",
       "key": true,
       "v": [
-        "4.85",
-        "5.00",
-        "4.56",
-        "4.01"
+        "4.94",
+        "4.99",
+        "4.48",
+        "4.00"
       ],
-      "d1m": -15,
-      "d1y": 84
+      "d1m": -5,
+      "d1y": 94
     },
     {
-      "grp": "SOFR · dates Nov 24 '26 / Oct 23 '26 / May 22 '26 / Nov 24 '25"
+      "grp": "SOFR · dates Nov 25 '26 / Oct 23 '26 / May 22 '26 / Nov 25 '25"
     },
     {
       "n": "SOFR overnight",
       "v": [
-        "3.94",
+        "3.95",
         "3.92",
         "3.55",
-        "3.96"
+        "4.01"
       ],
-      "d1m": 2,
-      "d1y": -2
+      "d1m": 3,
+      "d1y": -6
     }
   ],
   "freight": [
+    {
+      "n": "Baltic Dry Index",
+      "v": "3,137",
+      "pl": "Week",
+      "pc": "+4.6%",
+      "y": "+22.5%",
+      "why": "Nov 27; dipped 0.5% Friday, panamax rates up 7.7% on the week."
+    },
     {
       "n": "Diesel, U.S. avg (EIA)",
       "v": "$5.695/gal",
       "pl": "Week",
       "pc": "−$0.242",
       "y": "+$1.864",
-      "why": "Week of Nov 23; next EIA print Dec 1."
-    },
-    {
-      "n": "Baltic Dry Index",
-      "v": "3,152",
-      "pl": "Day",
-      "pc": "+1.45%",
-      "y": "+27.1%",
-      "why": "Nov 26; fourth straight gain, highest since Sept 29."
+      "why": "Week of Nov 23; next EIA print due this week."
     },
     {
       "n": "Drewry WCI, 40ft",
       "v": "$4,032",
       "pl": "Week",
       "pc": "−3%",
-      "why": "Nov 26; fifth weekly drop, Shanghai–LA down 8%."
+      "why": "Nov 26; fifth straight weekly drop; next print Dec 3."
     }
   ],
   "also": "",
-  "sport": "Jake Elliott's 59-yard field goal with two seconds left gave the Eagles a 39-38 Thanksgiving win in Dallas, as the Cowboys blew a 21-point lead and fell to 5-7.",
-  "foot": "Sources: NY Fed API (SOFR Nov 24; Nov 25 not yet published at run time); U.S. Treasury CSV (Nov 25 latest; no Nov 26 data, Thanksgiving); tape carried from the Nov 26 brief (Wed Nov 25 closes; markets closed Thu); CNBC (Fed odds, tariffs, S&P/Nvidia, correction); Adobe (Sept 28 forecast); Census/TE/FRED (durable goods); TE indicator pages (calendar; TE calendar page returned no rows); BLS schedule carried for CPI/PPI dates; EIA; TE (BDI, Brent, yen, yuan, ECB, BoE, BoJ, OPEC+); DCN (Drewry); NY Fed, Wolf Street, Auto Remarketing/Edmunds (deep dive); Wikipedia and essay reprint PDF (Buffett); Yahoo Sports.<br>Notes: No post-release expert reactions to durable goods found; only a Continuum preview. No current CME FedWatch reading after Nov 22. Chicago PMI and ADP consensus not found; ISM services consensus not found. Drewry y/y not on page (dropped). World: TE G20 tables didn't load; real-rate chart carried from Nov 26 inputs. RBA, BoC and Banxico expectations carried from Nov 26. World views are positions cited by TE (IEA, Iraq), not named strategists. Deep dive: Fitch 6.90% peak and 15% year-ago subprime share dropped (unconfirmed).",
+  "sport": "Ohio State routed Michigan 45-0 on Saturday, with Jeremiah Smith and Bo Jackson scoring all six Buckeye touchdowns as Michigan fell to 6-6.",
+  "foot": "Sources: NY Fed API (SOFR Nov 25; Nov 27 not yet published at run time); U.S. Treasury CSV (Nov 27); AP via La Nacion/BNN (index closes, Brent, 10Y); AP Nov 28, 2025 via Yahoo (1Y index bases); Yahoo Finance, MarketSpeaker (FedWatch 98.9%, Nov 27), Holland & Knight, Axios, Market Sunrise (Rundown); BEA/TE/FRED/EY/Haver (GDP); investinglive week-ahead and BLS schedule (calendar); Freddie Mac (Nov 25); TE (BDI); EIA; DCN (Drewry, Nov 26); Fox Business, Panabee, SEC 6-K, 24/7 Wall St (deep dive); Wikipedia (Simons); Fox Sports.<br>Notes: Dollar index row left out: no dated Nov 27 close found (TE gave only 'around 103.7' intraday). No dated WTI settle for Nov 27, so Brent shown; Brent 1Y change not found. Diesel and Drewry unchanged from Friday (no newer prints). Jobless claims left off the calendar (consensus not re-verified); JOLTS/ADP consensus from week-ahead previews. GDP chart is quarterly. Both GDP experts lean hawkish/neutral; no dovish take found. World: TE G20 tables didn't load; real-rate chart carried from Nov 26 inputs; RBA/BoC/ECB/BoE/Banxico expectations carried from Nov 26. Reports that Huang was reinstated at Nvidia were not confirmed; left out. Deep dive: Adobe season BNPL total and LendingTree survey dropped (unconfirmed).",
   "series": [
     [
       "2021-10-12",
@@ -8342,6 +8292,12 @@
       4.61,
       4.65,
       4.85
+    ],
+    [
+      "2026-11-27",
+      4.69,
+      4.74,
+      4.94
     ]
   ],
   "log": {
@@ -8477,6 +8433,10 @@
       {
         "d": "2026-11-27",
         "t": "The Car Payment Is Doing a Lot of Work"
+      },
+      {
+        "d": "2026-11-30",
+        "t": "Black Friday was a record. A growing slice of it is on installment."
       }
     ],
     "corner": [
@@ -8644,6 +8604,11 @@
         "d": "2026-11-27",
         "who": "Warren Buffett",
         "kind": "Reading"
+      },
+      {
+        "d": "2026-11-30",
+        "who": "Jim Simons",
+        "kind": "Bio"
       }
     ],
     "focus": [
@@ -8766,6 +8731,10 @@
       {
         "d": "2026-11-27",
         "t": "October core capital goods orders jumped 1.2%, beating forecasts, even as headline durables missed"
+      },
+      {
+        "d": "2026-11-30",
+        "t": "Q3 GDP revised up to 4.3%, far above forecasts, the fastest growth since 2023"
       }
     ],
     "world": [
@@ -8888,6 +8857,10 @@
       {
         "d": "2026-11-27",
         "t": "OPEC+ meets Sunday to set 2027 quotas as Gulf attacks keep oil bid"
+      },
+      {
+        "d": "2026-11-30",
+        "t": "OPEC+ puts off its 2027 quotas until June as Iraq disputes its capacity"
       }
     ]
   }
