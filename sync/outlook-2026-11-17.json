@@ -1,0 +1,246 @@
+{
+  "as_of": "2026-11-17",
+  "source": "Outlook review of ben@sandpiperre.com (read-only), 2026-11-16 ~1am MT → 2026-11-17 ~9:35am MT. Automated run; no LOI search (a Matthews counter on 4950 W Watkins surfaced in the general sweep and was deliberately not tracked). All folders swept (118 messages, mostly 106th closing traffic Mon 11/16). Updates on 106th (all signatures and funds in; closing Tue 11/17, not yet confirmed in mail), 281 Fogg (Phase I proposal requested), 6371 Nesbitt (Ben approved both lease proposals going out), 1862 Ives (Ecology readout, DD certificate to sign, fire-training request), 2045 W Union (tour not yet held; rescheduling). No comps queued: Kyle Benson's two Denver-area brochures (11481 Brighton Rd, Henderson CO; Brookside Business Center, Castle Rock CO) and Aviva Sonenreich's Loveland SLB are on-market sale listings, not signed leases, closed/pending trades, or lease availabilities; Nigel Keep's QXO IOS is in Memphis (outside Ben's markets).",
+  "deals": [
+    {
+      "key": "10275 E 106th",
+      "fields": {
+        "stage": "Under Contract",
+        "close_date": "2026-11-17"
+      },
+      "status": [
+        "CLOSING TODAY Tue 11/17: Ben told RIO 11/16 'we are closing tomorrow'; FIB's Christina Cole 11/16 'This loan is closing tomorrow officially. All documents have been signed and are with title company.' No recording/funding confirmation in mail yet as of ~9:30am MT.",
+        "Funds in: Ben's $177,777.77 wire to Fidelity completed 11/16 (FIB DWR-03518686); Fidelity received FIB loan funds 11/16. FIB formally approved loan docs 11/16; RWO (Tim Shea) sent Loan Closing Instruction Letter and final execution docs to Fidelity; Fidelity circulated compiled loan docs.",
+        "Tenant docs (Zero Carbon Systems): Estoppel and Side Letter fully signed via DocuSign 11/16. SNDA notarized; scan sent 11/16, original arriving 11/17. FIB closing on scans but needs originals of SNDA, Estoppel and Side Letter mailed to Morgan Nelson after closing. Ben's revised Written Consent original overnighted to title 11/16.",
+        "Settlement statement: Ben's 11/17 comments to Fidelity: rent proration should be $11,997.53 for 14 days; tenant paid $7,405.92 taxes this month so buyer should get $3,456.10 for opex. Briana is relaying to seller. Fidelity buyer needs list (11/16): TD-1000, buyer-signed assignment of leases, signed statement.",
+        "Insurance: CCIG (Erica McCaa) binding Acuity coverage effective 11/17, pay-in-full $24,446, funded at closing (Ben confirmed 11/16); FIB needs policy numbers to board the loan.",
+        "Post-close: PNC account docs (JV OA / LP agreement) sent to PNC by Ben 11/16. Ben asked Tyler (CPP) how to split the $20K deposit cost share. RIO site meeting moved to Wed 11/18 ~12pm (inferred from 'Let's aim for 12')."
+      ]
+    },
+    {
+      "key": "281 Fogg",
+      "fields": {
+        "stage": "Under Contract"
+      },
+      "status": [
+        "UNDER CONTRACT since PSA signing 11/13; 45-day DD runs to about 12/28 (inferred), 15-day close after. Price $14.5M; $50K seller break-up fee. Fully executed PSA not seen in mail yet.",
+        "Phase I: Ben told True North 11/17 he expects to green-light today; proposal to be addressed to Sandpiper Capital LLC. Valcheff warned cost may run higher than normal given the former MGP 'inactive-action required' listing, and asked for any prior Phase Is (Ben re-forwarded the 2021 AEI box link 11/17).",
+        "Ben 11/17: 'we will get more time if we need' on DD (no extension in mail).",
+        "Financing: Essex package out; Nicholas Nasharr (Colliers) offered help with the 10% equity."
+      ]
+    },
+    {
+      "key": "6371 Nesbitt",
+      "fields": {
+        "stage": "Closed"
+      },
+      "status": [
+        "CONSTRUCTION. Owner: Verona IOS LLC. GC: TJK. On track for early December completion; heaters approved for Building 1 and Building 2 small bay.",
+        "Leasing: Ben approved both Oakbrook proposals 11/16 ('Looks good to me' on Congruex for Parcel C, 11,827 SF bldg + 2.6 ac; 'Let it rip' on L.E. Myers, 16,747 SF bldg + 7.3 ac, which Bryant's 11/16 email labels Parcels A & B). Bryant Meyer: 'We'll put it in motion.' Terms: 62-month NNN from 1/1/2027, 2 months free, bldg $7.50/SF/yr +3%, IOS $1.00/$1.25/$1.50 then +3%, TI $5/SF.",
+        "Construction loan draw: HighPoint forwarded TJK/Tilsen documents to Sunwest; remaining list pending.",
+        "Roof: Tilsen targeting mid-December; Ben on site Dec 10–11."
+      ]
+    },
+    {
+      "key": "1862 Ives",
+      "aliases": [
+        "1962 Ives"
+      ],
+      "fields": {
+        "stage": "Under Contract"
+      },
+      "status": [
+        "Ecology readout (GeoEngineers, 11/16): goal still cleanup plus a 'No Further Action' opinion. Next step is a Focused Feasibility Study and an 'NFA Likely' letter first. FFS may favor a one-time carbon/chemical injection over months of air sparging: higher upfront cost but better odds of reaching cleanup, done in a few weeks with no ongoing power. Garrett is scheduling the FFS (11/17); Ben asked about NFA Likely timing.",
+        "DD clock: CBRE's Due Diligence Certificate (deliveries deemed satisfied 10/25) awaits Ben's signature; Brunette chased 11/16 and 11/17 and sent the completed Form 17 seller disclosure 11/17. Investigation period ~60 days, so roughly 12/24 (inferred). Target close 01/27.",
+        "BNSF easement: call with Grant Wood (HDR) on the TCE still not held; Brunette arranging.",
+        "South King County fire training (Logan Wasem) asks to use the buildings for destructive training Feb 8–12, before demolition. Ben told him 11/11 demo would likely be Q1 if Ecology works out."
+      ]
+    },
+    {
+      "key": "2045 W Union",
+      "fields": {
+        "stage": "Tracking"
+      },
+      "status": [
+        "Off-market via Kyle Benson (Malman). Asking $6,747,138 ($231.55/SF), 6.5% cap; 29,139 SF on 6.779 ac. Seller must net $6.5M after commissions.",
+        "Tour not held yet: Ben couldn't make 11/16, and the seller's rep can't do 11/17; he offered Thu 11/19 11am–1pm or any time Fri 11/20. Ben is supposed to be in LA Thu/Fri; call with Kyle set for 9am 11/17 to sort it out."
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "deal": "1862 Ives",
+      "name": "Logan Wasem",
+      "firm": "SKCFTC",
+      "email": "LWasem@SKCFTC.org",
+      "notes": "Role: fire training (South King County). Wants 1862 Ives for destructive training Feb 8–12 before demolition."
+    },
+    {
+      "deal": "10275 E 106th",
+      "name": "Erica McCaa",
+      "firm": "CCIG",
+      "email": "Erica.McCaa@thinkccig.com",
+      "notes": "Role: insurance client manager; bound Acuity coverage for SP Brighton IOS LLC."
+    },
+    {
+      "deal": "10275 E 106th",
+      "name": "Christina Cole",
+      "firm": "First Interstate Bank",
+      "email": "Christina.Cole@fib.com",
+      "notes": "Role: FIB loan boarding; needs insurance policy numbers."
+    },
+    { "name": "Steven Brunette", "email": "Steven.Brunette@cbre.com" }
+  ],
+  "tasks": [
+    {
+      "contact_email": "briana@fnf.com",
+      "type": "email",
+      "due_date": "2026-11-17",
+      "note": "106th: confirm the final statement shows rent $11,997.53 (14 days) and the $3,456.10 opex credit, then sign and close"
+    },
+    {
+      "contact_email": "Morgan.Nelson@fib.com",
+      "type": "email",
+      "due_date": "2026-11-20",
+      "note": "106th: mail original SNDA, Estoppel and Side Letter to FIB (Morgan Nelson) after closing"
+    },
+    {
+      "contact_email": "tyler@cpointproperties.com",
+      "type": "email",
+      "due_date": "2026-11-18",
+      "note": "106th: settle the $20K deposit cost share with CPP (Ben asked whether to invoice himself $18K)"
+    },
+    {
+      "contact_email": "cvalcheff@consulttruenorth.com",
+      "type": "email",
+      "due_date": "2026-11-17",
+      "note": "Fogg: green-light the True North Phase I proposal (addressed to Sandpiper Capital LLC) and send any prior Phase Is"
+    },
+    {
+      "contact_email": "Steven.Brunette@cbre.com",
+      "type": "email",
+      "due_date": "2026-11-18",
+      "note": "1862 Ives: sign the Due Diligence Certificate (deliveries deemed 10/25) and review the Form 17; set the Grant Wood (HDR) BNSF call"
+    },
+    {
+      "contact_email": "gleque@geoengineers.com",
+      "type": "call",
+      "due_date": "2026-11-18",
+      "note": "1862 Ives: call Garrett about FFS schedule, NFA Likely letter timing, and injection vs air-sparge cost"
+    },
+    {
+      "contact_email": "LWasem@SKCFTC.org",
+      "type": "email",
+      "due_date": "2026-11-24",
+      "note": "1862 Ives: reply to Logan Wasem on Feb 8–12 destructive fire training before demo"
+    },
+    {
+      "contact_email": "kyle@malmancre.com",
+      "type": "call",
+      "due_date": "2026-11-17",
+      "note": "2045 W Union: reschedule the tour (seller's rep offers Thu 11/19 11–1 or Fri 11/20; Ben may be in LA)"
+    }
+  ],
+  "contact_log": [
+    {
+      "contact_email": "briana@fnf.com",
+      "type": "email",
+      "date": "2026-11-16",
+      "note": "106th: lender funds and Ben's wire received; updated statement; buyer needs list (TD-1000, assignment of leases, signed statement)."
+    },
+    {
+      "contact_email": "Morgan.Nelson@fib.com",
+      "type": "email",
+      "date": "2026-11-16",
+      "note": "106th: loan docs formally approved; closing on scans; originals of SNDA, Estoppel and Side Letter to be mailed after close."
+    },
+    {
+      "contact_email": "dchurch@zerocarbonsystems.com",
+      "type": "email",
+      "date": "2026-11-16",
+      "note": "106th: sent scanned notarized SNDA; original arriving 11/17."
+    },
+    {
+      "contact_email": "Erica.McCaa@thinkccig.com",
+      "type": "email",
+      "date": "2026-11-16",
+      "note": "106th: Ben approved binding Acuity coverage ($24,446, effective 11/17), funded at closing."
+    },
+    {
+      "contact_email": "tshea@rwolaw.com",
+      "type": "email",
+      "date": "2026-11-16",
+      "note": "106th: sent Loan Closing Instruction Letter, final loan docs, and redlines of the Loan Agreement and Deed of Trust."
+    },
+    {
+      "contact_email": "alanb@cpointproperties.com",
+      "type": "email",
+      "date": "2026-11-16",
+      "note": "106th: sent CPP entity docs for the PNC account and the signed consent page; original overnighted to title."
+    },
+    {
+      "contact_email": "cvalcheff@consulttruenorth.com",
+      "type": "email",
+      "date": "2026-11-17",
+      "note": "Fogg: Phase I proposal coming today, addressed to Sandpiper Capital LLC; asked for prior Phase Is."
+    },
+    {
+      "contact_email": "bmeyer@oakbrookcorp.com",
+      "type": "email",
+      "date": "2026-11-16",
+      "note": "Nesbitt: Ben approved L.E. Myers and Congruex proposals; Oakbrook putting them in motion."
+    },
+    {
+      "contact_email": "gleque@geoengineers.com",
+      "type": "email",
+      "date": "2026-11-16",
+      "note": "1862 Ives: Ecology readout (FFS, then NFA Likely letter; possible carbon injection)."
+    },
+    {
+      "contact_email": "Steven.Brunette@cbre.com",
+      "type": "email",
+      "date": "2026-11-17",
+      "note": "1862 Ives: sent DD certificate for signature (11/16) and completed Form 17 (11/17); will set up the Grant Wood call."
+    },
+    {
+      "contact_email": "LWasem@SKCFTC.org",
+      "type": "email",
+      "date": "2026-11-16",
+      "note": "1862 Ives: asked to use the buildings for fire training Feb 8–12."
+    },
+    {
+      "contact_email": "kyle@malmancre.com",
+      "type": "email",
+      "date": "2026-11-16",
+      "note": "2045 W Union tour rescheduling; sent two on-market Denver-area deals (Henderson, Castle Rock). Ben likes Henderson and has been working on it; passed on Castle Rock (zoning)."
+    },
+    {
+      "contact_email": "aviva@warehousehotline.com",
+      "type": "email",
+      "date": "2026-11-16",
+      "note": "Sent a Loveland sale-leaseback she likes (no reply from Ben in mail)."
+    }
+  ],
+  "diligence": [
+    {
+      "deal": "1862 Ives",
+      "category": "env",
+      "vendor": "GeoEngineers",
+      "items": [
+        ["Ecology technical meeting", "complete"],
+        ["Focused Feasibility Study", "pending"],
+        ["NFA Likely letter request", "pending"]
+      ]
+    },
+    {
+      "deal": "281 Fogg",
+      "category": "env",
+      "vendor": "True North Consultants",
+      "items": [
+        ["Phase I ESA proposal", "in-progress"]
+      ]
+    }
+  ],
+  "comps": [],
+  "lois": []
+}

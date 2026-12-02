@@ -1,0 +1,266 @@
+{
+  "as_of": "2026-12-02",
+  "source": "Outlook review of ben@sandpiperre.com (read-only), 2026-11-17 → 2026-12-02 ~11am MT, plus calendar through Jan 2027. Automated run; no LOI search. Note: the 2026-11-17 snapshot was never applied (still uncommitted); its contacts and diligence are carried forward here, its stale tasks were re-checked against newer mail, and its 11/16–11/17 log entries were left out (still in that file). No comps queued: the only lease flyer (Lee & Associates AZ ±2.44 ac contractor yard via Kitlica) is image-only with no address or rent; everything else was on-market sale listings (1475 Cooley IE $14M ask; 11095 N Solar Canyon Way SLB $9.08M; 5401 E Jurupa Ontario; Colliers 9.12 ac IE incubator yard; Kitlica A-1 site $5M; Flagstaff and Lodi are outside Ben's markets).",
+  "deals": [
+    {
+      "key": "10275 E 106th",
+      "fields": {
+        "stage": "Closed",
+        "close_date": "2026-11-17"
+      },
+      "status": [
+        "CLOSED 11/17: Fidelity (Briana Randel) 'Your transaction is officially closed.' Deed and loan docs confirmed recorded 11/18. Excess funds refund $114,614.71 split Ben $20,000 / SP Brighton $94,614.71.",
+        "Loan: FIB found the promissory note rate didn't match the 10/30 rate lock; Morgan Nelson sent a corrected note 11/20. CCIG sent FIB the updated insurance certificate 11/24 and confirmed payment received.",
+        "Operating account: PNC still not open. Tim Hutchinson (11/24) needs a completed CentrePoint Fund I LP agreement (LP section blank). Ben asked Nick Job (PNC) 12/1 to help close out the doc request to CPP.",
+        "Tenant (Zero Carbon Systems) site tour with RIO set Thu 12/3 2:30pm; CPP lunch at El Jardin 1pm beforehand. ZCS has raised growth/expansion needs; Ben asked Sam Dragan (CBRE) about pure yard for lease nearby.",
+        "FIB closing lunch Tue 12/8 (Morgan Nelson, Zac Clark). Ryan LLC sent a past-due $850 pre-acquisition fee invoice 11/30."
+      ]
+    },
+    {
+      "key": "281 Fogg",
+      "fields": {
+        "stage": "Under Contract",
+        "dd_expiry": "2026-12-31",
+        "close_date": "2027-01-15"
+      },
+      "status": [
+        "UNDER CONTRACT. Seller's critical-dates schedule (JLL, 11/30) uses an 11/16 effective date, which gives more DD time; Burke Law OK'd it and calendared: title objection 12/21, seller cure 12/28, Investigation Period ends 12/31, $100K final deposit 1/5/2027, closing 1/15/2027.",
+        "Carvana lease: Carvana's counsel called its 12/1 draft final; JLL sent two small clarifications (§12.15, Exhibit B) and said the landlord is ready to sign. Ben 12/2: 'Lease should be executed this week.' Commencement targeted 1/1/2027. Burke notes the Additional Earnest Money timing (PSA §3) hinges on lease execution.",
+        "DD: AEI PCA/seismic site visit held 11/25 ('brand-new building, no issues'); survey site visit 11/25. Phase I: JLL chasing Ben 12/1 for the Phase I User Questionnaire.",
+        "Financing: Essex (Cooper Williams) shopping a $10,875,000 acquisition loan; sent to PNC's Nick Job 12/2. Ben sent the latest model to Colliers (Nick) 12/1; Matt Perigard (Essex) asked for the DD link."
+      ]
+    },
+    {
+      "key": "6371 Nesbitt",
+      "fields": {
+        "stage": "Closed"
+      },
+      "status": [
+        "CONSTRUCTION. Owner: Verona IOS LLC. GC: TJK. TJK flagged more vandalism costs 11/30 (drywall repair and paint in the conference room and rear open office); thread ongoing with Ben.",
+        "Change Order #2 sent by TJK 11/19; Ben circulated it to partners (Roy Harel) 11/19–11/21. Sunwest draw wire to TJK cleared 11/20 after a daily-limit hold.",
+        "Building #1 well water test results came back (TJK, 11/19–11/23). Ben put together an OH door tracking sheet 11/28 for TJK to confirm.",
+        "Ben on site Dec 10–11 (TJK invites) and dinner with Oakbrook (Bryant Meyer, Tony Keuntjes) 12/10. Oakbrook (Simon Faust) asked 12/1 for the cell tower manager contact and about the Fitchrona Rd gate lock."
+      ]
+    },
+    {
+      "key": "1862 Ives",
+      "aliases": [
+        "1962 Ives"
+      ],
+      "fields": {
+        "stage": "Under Contract"
+      },
+      "status": [
+        "AT RISK: Ben told the architect (Brett Conway, McKenzie) 11/23 to put design on hold: 'We discovered something on environmental side that we need to figure out first... I am not hopeful.' Details not in mail.",
+        "DD Certificate signed by DocuSign 11/18 (deliveries deemed satisfied 10/25). Ben also asked CBRE for a way to sign the Form 17 seller disclosure.",
+        "Ecology path (GeoEngineers): Focused Feasibility Study, then an 'NFA Likely' letter; possible one-time carbon injection instead of air sparging. Garrett is scheduling the FFS; Ben couldn't reach him by phone as of 11/23.",
+        "BNSF/HDR (Grant Wood) TCE call held 12/1 (inferred from accepted invite). Target close 1/27/2027. Fire-training request (SKCFTC, Feb 8–12) still unanswered."
+      ]
+    },
+    {
+      "key": "2045 W Union",
+      "fields": {
+        "stage": "Tracking"
+      },
+      "status": [
+        "Off-market via Kyle Benson (Malman). Asking $6,747,138 ($231.55/SF), 6.5% cap; 29,139 SF on 6.779 ac.",
+        "Tour still not held. Ben proposed Mon 12/7 at 10:30–11; Kyle is free but hasn't reached the owner's rep yet (12/1)."
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "deal": "1862 Ives",
+      "name": "Logan Wasem",
+      "firm": "SKCFTC",
+      "email": "LWasem@SKCFTC.org",
+      "notes": "Role: fire training (South King County). Wants 1862 Ives for destructive training Feb 8–12 before demolition."
+    },
+    {
+      "deal": "10275 E 106th",
+      "name": "Erica McCaa",
+      "firm": "CCIG",
+      "email": "Erica.McCaa@thinkccig.com",
+      "notes": "Role: insurance client manager; bound Acuity coverage for SP Brighton IOS LLC."
+    },
+    {
+      "deal": "281 Fogg",
+      "name": "Jaden McQuivey",
+      "firm": "Burke, Warren, MacKay & Serritella",
+      "email": "JMcQuivey@BurkeLaw.com",
+      "notes": "Role: buyer's counsel (associate, with Stephen Schuster); tracks Fogg critical dates."
+    },
+    {
+      "deal": "281 Fogg",
+      "name": "Elena Coyne",
+      "firm": "AEI Consultants",
+      "email": "ecoyne@aeiconsultants.com",
+      "notes": "Role: PCA project manager; did the 11/25 Fogg site visit."
+    },
+    {
+      "deal": "10275 E 106th",
+      "name": "Nick Job",
+      "firm": "PNC",
+      "email": "nicholas.job@pnc.com",
+      "notes": "Role: banker (manages CentrePoint accounts); helping with the SP Brighton operating account. Breakfast with Ben 12/2."
+    },
+    {
+      "deal": "1862 Ives",
+      "name": "Brett Conway",
+      "firm": "McKenzie",
+      "email": "BConway@mcknze.com",
+      "notes": "Role: architect; Ives design work on hold since 11/23."
+    }
+  ],
+  "tasks": [
+    {
+      "contact_email": "Christopher.Burns@jll.com",
+      "type": "email",
+      "due_date": "2026-12-03",
+      "note": "Fogg: fill out and return the Phase I User Questionnaire (JLL re-sent it 12/1)"
+    },
+    {
+      "contact_email": "JMcQuivey@BurkeLaw.com",
+      "type": "email",
+      "due_date": "2026-12-04",
+      "note": "Fogg: confirm when the Carvana lease is signed; Additional Earnest Money timing (PSA §3) depends on it"
+    },
+    {
+      "contact_email": "kyle@malmancre.com",
+      "type": "email",
+      "due_date": "2026-12-04",
+      "note": "2045 W Union: lock in the Mon 12/7 10:30–11 tour once the owner's rep confirms"
+    },
+    {
+      "contact_email": "gleque@geoengineers.com",
+      "type": "call",
+      "due_date": "2026-12-04",
+      "note": "1862 Ives: reach Garrett on the FFS schedule, NFA Likely timing, and the new environmental issue"
+    },
+    {
+      "contact_email": "nicholas.job@pnc.com",
+      "type": "email",
+      "due_date": "2026-12-04",
+      "note": "106th: follow up on the SP Brighton operating account (CentrePoint Fund I LP agreement still missing)"
+    },
+    {
+      "contact_email": "Morgan.Nelson@fib.com",
+      "type": "email",
+      "due_date": "2026-12-08",
+      "note": "106th: confirm FIB received the original SNDA, Estoppel and Side Letter (inferred still open), before the 12/8 closing lunch"
+    },
+    {
+      "contact_email": "LWasem@SKCFTC.org",
+      "type": "email",
+      "due_date": "2026-12-09",
+      "note": "1862 Ives: reply to Logan Wasem on Feb 8–12 fire training (deal now uncertain)"
+    }
+  ],
+  "contact_log": [
+    {
+      "contact_email": "briana@fnf.com",
+      "type": "email",
+      "date": "2026-11-17",
+      "note": "106th: transaction closed; refund $114,614.71 split Ben $20,000 / SP Brighton $94,614.71. Recorded 11/18."
+    },
+    {
+      "contact_email": "Morgan.Nelson@fib.com",
+      "type": "email",
+      "date": "2026-11-20",
+      "note": "106th: promissory note rate corrected after closing to match the 10/30 rate lock; updated note sent."
+    },
+    {
+      "contact_email": "Erica.McCaa@thinkccig.com",
+      "type": "email",
+      "date": "2026-11-24",
+      "note": "106th: sent FIB the updated insurance certificate; payment received and forwarded to Acuity."
+    },
+    {
+      "contact_email": "nbhakta@RIO-RealEstate.com",
+      "type": "email",
+      "date": "2026-11-25",
+      "note": "106th: Zero Carbon site tour set for Thu 12/3 2:30pm."
+    },
+    {
+      "contact_email": "nicholas.job@pnc.com",
+      "type": "email",
+      "date": "2026-12-01",
+      "note": "106th: offered to help with the PNC operating account; Ben asked him to close out the doc request to CPP. Breakfast 12/2."
+    },
+    {
+      "contact_email": "Steven.Brunette@cbre.com",
+      "type": "email",
+      "date": "2026-11-18",
+      "note": "1862 Ives: DD Certificate signed by DocuSign; BNSF/HDR call set for 12/1."
+    },
+    {
+      "contact_email": "BConway@mcknze.com",
+      "type": "email",
+      "date": "2026-11-23",
+      "note": "1862 Ives: Ben put design on hold pending an environmental issue; not hopeful."
+    },
+    {
+      "contact_email": "Christopher.Burns@jll.com",
+      "type": "email",
+      "date": "2026-12-01",
+      "note": "Fogg: critical-dates schedule (11/30); Carvana lease final and landlord ready to sign; chasing the Phase I User Questionnaire."
+    },
+    {
+      "contact_email": "JMcQuivey@BurkeLaw.com",
+      "type": "email",
+      "date": "2026-12-02",
+      "note": "Fogg: accepted seller's 11/16 effective date (more DD time); calendared critical dates; AEM timing hinges on the Carvana lease."
+    },
+    {
+      "contact_email": "ecoyne@aeiconsultants.com",
+      "type": "email",
+      "date": "2026-12-01",
+      "note": "Fogg: PCA site visit 11/25 went well; brand-new building, no issues."
+    },
+    {
+      "contact_email": "jhepner@tjkdesignbuild.com",
+      "type": "email",
+      "date": "2026-11-30",
+      "note": "Nesbitt: more vandalism-related costs (drywall repair and paint in conference room and rear office)."
+    },
+    {
+      "contact_email": "kyle@malmancre.com",
+      "type": "email",
+      "date": "2026-12-01",
+      "note": "2045 W Union: tour proposed for Mon 12/7 10:30–11, pending the owner's rep."
+    }
+  ],
+  "diligence": [
+    {
+      "deal": "1862 Ives",
+      "category": "env",
+      "vendor": "GeoEngineers",
+      "items": [
+        ["Ecology technical meeting", "complete"],
+        ["Focused Feasibility Study", "pending"],
+        ["NFA Likely letter request", "pending"]
+      ]
+    },
+    {
+      "deal": "281 Fogg",
+      "category": "env",
+      "vendor": "True North Consultants (inferred)",
+      "items": [
+        ["Phase I ESA proposal", "in-progress"],
+        ["Phase I User Questionnaire", "pending"]
+      ]
+    },
+    {
+      "deal": "281 Fogg",
+      "category": "pca",
+      "vendor": "AEI Consultants",
+      "items": [
+        ["PCA site visit (11/25)", "complete"],
+        ["PCA report", "pending"],
+        ["Seismic risk assessment", "pending"]
+      ]
+    }
+  ],
+  "comps": [],
+  "lois": []
+}
