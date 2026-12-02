@@ -1,147 +1,172 @@
 {
-  "headline": "The 2-year Treasury yield jumped to 4.74% as markets all but locked in a Fed hike next week, while chip stocks helped trim a losing November.",
-  "dateline": "Tuesday, December 1, 2026 · closes as of Mon Nov 30",
-  "ustDate": "Nov 30, 2026",
+  "headline": "The 10-year Treasury yield jumped 13 basis points to 5.06% as strong factory and job-openings data and a 5% oil spike backed next week's expected Fed hike.",
+  "dateline": "Wednesday, December 2, 2026 · closes as of Tue Dec 1",
+  "ustDate": "Dec 1, 2026",
   "rundown": [
     {
-      "tag": "Fed",
-      "h": "The Dec. 9 debate is now about size, not direction.",
-      "p": "CME FedWatch put the odds of a quarter-point hike at about 94% on Nov. 30, with the remaining 6% on a half-point move. Trading Economics expects the target range's top to reach 4.25% by quarter-end. The Fed is in its pre-meeting blackout, so Friday's jobs report is the last big input. Anyone with floating-rate debt should plan on paying more in January.",
-      "url": "https://www.binance.com/en/square/post/11-30-2026-cme-fedwatch-94-1-probability-of-a-25-basis-point-fed-hike-in-december-393974695997130",
-      "src": "CME FedWatch via Jin10; Trading Economics"
+      "tag": "Labor",
+      "h": "Job openings jumped when they were expected to slip.",
+      "p": "Employers posted 7.739 million openings in October, well above the 7.46 million consensus and up from 7.525 million in September, per Trading Economics. Hires were 5.4 million and quits 3.3 million, a 2.1% quit rate. With Friday's payroll consensus at just 82,000, a tight read on labor demand gives the Fed one more reason to keep tightening.",
+      "url": "https://tradingeconomics.com/united-states/job-offers",
+      "src": "Trading Economics; BLS"
     },
     {
-      "tag": "Labor",
-      "h": "Layoffs are about as rare as they get.",
-      "p": "Initial jobless claims fell to 189,000 in the week ended Nov. 21, under the 200,000 forecast and tied for the lowest in nearly six decades, per Trading Economics. Continuing claims dropped 95,000 to 1.697 million, the lowest since 2023. A labor market this tight gives the Fed little reason to soften, whatever Friday's payroll count shows.",
-      "url": "https://tradingeconomics.com/united-states/jobless-claims",
-      "src": "Trading Economics; Labor Department"
+      "tag": "Fed",
+      "h": "Next week's hike is expected; the fight is over what follows.",
+      "p": "Economists expect the Fed to lift its target range to 4.00–4.25% on Dec. 9, StockAnalysis reported Dec. 1. Governor Waller said on Nov. 18 that a half-point move was probably needed, and St. Louis Fed President Musalem has floated as many as four hikes by spring. The Fed is now in its blackout, so the projections will do the talking.",
+      "url": "https://www.cnbc.com/2026/11/18/federal-reserve-governor-christopher-waller.html",
+      "src": "CNBC; StockAnalysis"
     },
     {
       "tag": "Consumer",
-      "h": "Cyber Monday is on pace for a record.",
-      "p": "Adobe said shoppers spent $8.7 billion online through 5 p.m. ET Monday, up 8.7% from a year ago, and raised its full-day forecast to $15.2–15.6 billion. Mastercard SpendingPulse says Black Friday retail sales rose 5.8%, with in-store sales up 3.8%, the best since 2022. Strong spending is good for retail tenants, less so for anyone hoping demand cools inflation.",
-      "url": "https://finance.yahoo.com/economy/articles/cyber-monday-sales-reach-15-000154570.html",
-      "src": "Reuters via Yahoo Finance"
-    },
-    {
-      "tag": "Markets",
-      "h": "November still ended in the red.",
-      "p": "Even after a two-day rebound, all three major indexes finished November lower. The year is still positive: the S&P 500 is up 7.3% year to date, the Dow 5.7% and the Nasdaq 5.3%, while the small-cap Russell 2000 leads at 10.9%. Small caps outrunning the big names in a hiking cycle is an unusual pattern worth watching.",
-      "url": "https://krmg.com/2026/11/30/how-major-us-stock-indexes-fared-monday-11-30-2026/",
-      "src": "AP"
+      "h": "Cyber Monday set a record, with more of it on installment.",
+      "p": "Adobe counted $15.6 billion of U.S. online spending on Nov. 30, up 9.5% from a year earlier and above its own $15.1 billion forecast. Buy now, pay later hit a one-day record of $1.1 billion. Cyber Week totaled $48.6 billion, up 9.9%. Strong holiday demand helps retail tenants but does little to cool inflation.",
+      "url": "https://stockanalysis.com/news/cyber-monday-online-sales-record-2026/",
+      "src": "Adobe via StockAnalysis"
     },
     {
       "tag": "Earnings",
-      "h": "Marvell kicks off a week of AI software and chip tests.",
-      "p": "Marvell, Okta and MongoDB report after Tuesday's close. After November's AI-spending scare, investors want evidence that data-center budgets are still turning into orders. A miss from a chip supplier would test the rebound that has just begun.",
-      "url": "https://conservativedailynews.com/2026/12/stock-futures-rise-to-start-december-but-traders-see-a-95-chance-of-a-fed-rate-hike/",
-      "src": "Yahoo Finance earnings calendar, via Conservative Daily News"
+      "h": "Good AI numbers weren't enough after the bell.",
+      "p": "Marvell reported record quarterly revenue of $3.16 billion, up 52%, and guided to about $3.9 billion, above the $3.73 billion consensus, yet its shares fell about 5% after hours. Okta (soft profit guidance) and MongoDB fell 8–10%. After November's AI scare, investors are selling good news, a test for Tuesday's tech rebound.",
+      "url": "https://www.marketscreener.com/news/stocks-to-watch-okta-marvell-mongodb-ce7851dcd988fe24",
+      "src": "MarketScreener; Techi"
+    },
+    {
+      "tag": "Autos",
+      "h": "November car sales land this week, with lots piling up.",
+      "p": "Cox Automotive forecasts a 15.8 million annual selling pace, up from 15.5 million in October; J.D. Power and GlobalData see 15.7 million. November has two fewer selling days than last year, and inventory of about 2.4 million units is near multi-year highs. Fuller lots and 7%-plus loan rates point to bigger dealer incentives.",
+      "url": "https://www.coxautoinc.com/insights/cox-automotive-forecast-november-2026-us-auto-sales-forecast/",
+      "src": "Cox Automotive; J.D. Power"
     }
   ],
   "dive": {
-    "kicker": "Fed plumbing",
-    "title": "The Fed stopped topping up the tank",
-    "dek": "The Fed's bill buying has been switched off since August, so the Treasury's cash account will decide how much cushion banks have going into 2027.",
-    "body": "<p>Remember quantitative tightening? It's over, and the Fed's balance sheet has quietly gone back to growing. As of Nov. 25 the Fed held <b>$6.47 trillion</b> of securities, $215 billion more than a year earlier, according to its latest weekly balance-sheet release (Nov. 27). The mix is shifting too: Treasuries are up $399 billion year over year while mortgage bonds are down $183 billion, because the Fed now rolls its MBS paydowns into T-bills. The net growth reflects <i>reserve management purchases</i> (RMPs), bill buying that began in December 2025 to keep bank reserves from getting scarce.</p><p>Now the tap is off. RMPs have been at zero since mid-August, and the New York Fed's Nov. 13 schedule plans none through Dec. 11, just about $14 billion of reinvestments that swap old holdings for new ones. In a Sept. 22 speech, the official who runs the portfolio, Roberto Perli, gave the reasoning: overnight rates were averaging a bit below the 3.90% the Fed pays on reserves, which suggests there's plenty of cash around, and roughly $400 billion of net bill issuance barely moved repo rates. That's a long way from late 2025, when repo rates jumped. Bank reserves averaged <b>$2.96 trillion</b> last week, $67 billion above a year ago.</p><p>Why care? Reserves are the system's shock absorber. When they run thin, funding costs spike and the Fed ends up scrambling. And the backup cushion is gone: the reverse repo line outside foreign accounts held just $366 million on average, basically empty. That leaves the Treasury's checking account (the TGA) as the swing factor. It averaged $902 billion last week. Treasury assumes it will sit at $850 billion at the end of December, then <b>$1 trillion</b> by end-March, with $800 billion of new borrowing in the first quarter. Dollar for dollar, a bigger TGA means fewer reserves, so that's roughly a $150 billion drain in the first quarter, by our math.</p><p>What changes the picture: year-end repo stress, heavy use of the Fed's standing repo facility (4.0%), or a fast TGA rebuild would likely bring the purchases back. If they return, read it as plumbing maintenance, not stimulus. Bill buyers get a steady backstop, but nobody is easing.</p>",
+    "kicker": "Private credit",
+    "title": "Private credit's borrowers feel every hike",
+    "dek": "Defaults sit near records and fund investors want out, just as another floating-rate hike arrives.",
+    "body": [
+      "<p>Private credit spent a decade as the easy answer: banks pulled back, direct lenders stepped in, and floating-rate loans paid investors more every time the Fed tightened. The flip side is now showing. Those same floating coupons land on borrowers immediately, and the latest November reports show the strain building.</p>",
+      "<p>Fitch's U.S. private credit default rate was <b>6.2%</b> for the 12 months through October, down a tick from 6.3% in September but at or above 6% since April (ABF Journal, Nov. 18). How borrowers are defaulting matters: <b>49%</b> of default events were interest deferrals or payment-in-kind, where interest is paid in more debt, and only 5% were bankruptcies or restructurings. Small borrowers are hurting most, with a 10.7% rate for companies earning under $25 million, and industrial and manufacturing borrowers lead by sector at 9.8%. KBRA's middle-market default rate hit a record <b>3.9%</b> in October, and its three-month downgrade rate climbed to 16.6% from 11.2% in June (Nov. 19).</p>",
+      "<p>The cushion is thinning. Houlihan Lokey found median interest coverage fell to 1.68x in September, and <b>15.1%</b> of borrowers no longer earn enough to cover their interest, up from 13.9% in June (Alternative Credit Investor, Nov. 19). Money is also leaving: non-listed BDCs raised just $1.5 billion in the third quarter, down 87% from a year earlier, with $4.1 billion of net outflows, a third straight quarter (Stanger via IREI, Nov. 16). Redemption requests at perpetual non-traded BDCs averaged 9.8% of shares, nearly double the usual 5% quarterly cap (Fitch via InvestmentNews, Oct. 13).</p>",
+      "<p>Why it matters: private lenders now finance a large share of middle-market companies, including industrial tenants. The reports so far describe slow erosion handled with amendments and extensions rather than a wave of bankruptcies. What would change that is a longer hiking cycle, a payroll slump that dents earnings, or gated funds forced to sell loans to meet redemptions.</p>"
+    ],
     "table": {
-      "cap": "Fed balance sheet, week ended Nov. 25, 2026 (weekly averages)",
+      "cap": "Private credit stress gauges",
       "cols": [
-        "Item",
-        "Level",
-        "vs. 1 year ago"
+        "Measure",
+        "Latest",
+        "Prior",
+        "As of"
       ],
       "rows": [
         [
-          "Securities held outright",
-          "$6.47T",
-          "+$215B"
+          "Fitch default rate (TTM)",
+          "6.2%",
+          "6.3%",
+          "Oct 2026"
         ],
         [
-          "U.S. Treasuries",
-          "$4.59T",
-          "+$399B"
+          "KBRA middle-market default rate",
+          "3.9%",
+          "3.6%",
+          "Oct 2026"
         ],
         [
-          "Mortgage-backed securities",
-          "$1.88T",
-          "−$183B"
+          "Borrowers with coverage below 1.0x",
+          "15.1%",
+          "13.9%",
+          "Sep 2026"
         ],
         [
-          "Bank reserves",
-          "$2.96T",
-          "+$67B"
+          "Non-listed BDC fundraising",
+          "$1.5B",
+          "−87% y/y",
+          "Q3 2026"
         ],
         [
-          "Treasury General Account",
-          "$902B",
-          "−$1B"
+          "Non-traded BDC redemption requests",
+          "9.8% of shares",
+          "10.3%",
+          "Q3 2026"
         ]
       ]
     },
     "watch": [
-      "Dec. 8–9: FOMC; check the implementation note for any change on reserve management purchases.",
-      "Around Dec. 11: the NY Fed's next monthly purchase schedule shows whether RMPs restart.",
-      "Dec. 31: the year-end repo turn, and whether the TGA lands near Treasury's $850B assumption."
+      "Dec 9 FOMC: each 25bp hike resets SOFR-based coupons within weeks.",
+      "Fitch and KBRA November default updates, expected mid-to-late December.",
+      "Q4 tender results at the big non-traded BDCs versus their 5% caps."
     ],
-    "src": "Sources: Federal Reserve H.4.1 (Nov. 27, 2026); NY Fed via Newsquawk (Nov. 13, 2026); NY Fed, Perli remarks (Sept. 22, 2026); U.S. Treasury borrowing estimates (Nov. 2, 2026); Fed implementation note (Oct. 28, 2026)."
+    "src": "Sources: Fitch via ABF Journal (Nov 18); KBRA (Nov 19); Houlihan Lokey via Alternative Credit Investor (Nov 19); Stanger via IREI (Nov 16); Fitch via InvestmentNews (Oct 13)."
   },
   "focus": {
     "items": [
       {
         "tag": "Factories",
-        "title": "November Chicago PMI rose to 57.4, beating forecasts, as order backlogs hit their highest since May 2022",
-        "rel": "Chicago Business Barometer, Nov",
-        "act": "57.4",
+        "title": "November ISM manufacturing held at 55.4, beating forecasts, as prices paid fell 5 points",
+        "rel": "ISM manufacturing PMI, Nov",
+        "act": "55.4",
         "cons": "55.0",
-        "prior": "55.3",
+        "prior": "55.5",
         "good": null,
-        "body": "<p>The Chicago Business Barometer rose to 57.4 in November from 55.3 in October, beating the 55.0 consensus, according to Trading Economics (Nov. 30). It was a third straight month above 50 after a plunge to 47.1 in August; September read 58.8. A year earlier, in November 2025, the index stood at 36.3. Its long-run average since 1967 is 54.28.</p><p>The gain came from the supply side of the survey. Order backlogs jumped 19.2 points to their highest since May 2022, supplier deliveries rose 11.2 points to the highest since June (slower deliveries lift the index), and production gained 6.0 points. Demand measures went the other way: new orders fell 10.5 points to their lowest since August, and employment slipped 5.2 points. Prices paid eased 4.6 points but stayed elevated, per Trading Economics. Inventories edged down 0.7 points.</p>",
-        "src": "Sources: Trading Economics, Chicago PMI (Nov. 30, 2026); MNI (Nov. 2025 reading)."
+        "body": "<p>The ISM manufacturing PMI was 55.4 in November, above the 55.0 consensus and just under October's 55.5, per Trading Economics (Dec. 1). It was the 11th straight month above 50, and July's 55.6 was the highest since May 2022. A year earlier the index was below 50.</p><p>New orders rose to 56.9 from 55.5 and employment to 54.2 from 52.4, its highest since August 2022, while production fell 4.2 points to 54.8. Supplier deliveries rose to 60.2. The prices index dropped to 70.2 from 75.2, under the 72.0 consensus, with 44.3% of respondents reporting higher prices versus 53.1% in October; prices have now risen for 26 straight months. The 10-year Treasury yield rose from 4.93% to 5.03% by 10:09 a.m. ET, a window that also included the October JOLTS release (StockAnalysis, Dec. 1).</p>",
+        "experts": [
+          {
+            "who": "Susan Spence, chair, ISM Manufacturing Business Survey Committee",
+            "view": "She said steel and aluminum costs, tariffs and petroleum-based inputs tied to the Middle East conflict are still pushing prices up.",
+            "url": "https://stockanalysis.com/news/ism-manufacturing-november-2026/",
+            "src": "StockAnalysis (Dec 1)"
+          },
+          {
+            "who": "Adam Button, chief currency analyst, investingLive",
+            "view": "He called the report a touch soft, put most of the prices drop down to cheaper energy and metals, and said the Fed's worry is second-round inflation in the real economy.",
+            "url": "https://investinglive.com/news/us-ism-manufacturing-pmi-for-november-55-4-versus-55-0-expected/",
+            "src": "investingLive (Dec 1)"
+          }
+        ],
+        "src": "Sources: Trading Economics, ISM manufacturing (Dec. 1, 2026); StockAnalysis (Dec. 1); investingLive (Dec. 1)."
       }
     ]
   },
   "world": {
     "lead": {
       "kicker": "Iran · Strait of Hormuz",
-      "title": "Iran claims three more tanker mine strikes as the Gulf supply squeeze tightens",
-      "body": "<p>Iran's Revolutionary Guards navy said on Dec. 1 that tankers struck naval mines while leaving the Strait of Hormuz by a southern route that Tehran calls \"unauthorized.\" The first report counted two; a later update put it at three, with one on fire north of Oman's Musandam peninsula. The Guards named no ships, flags or casualties, and the claims have not been independently confirmed (Reuters, Dec 1).</p><p>The pressure is coming from two directions. On the same day, the Saudi-led coalition said it destroyed two Houthi cruise missiles aimed at the Riyadh region and six drones over the Eastern Province, two days after its own strikes on Houthi targets. Offsetting some of the risk, a Reuters survey expects Saudi Arabia to cut its January Arab Light price to Asia for a third straight month (Reuters, Dec 1).</p>",
-      "reach": "Through oil and shipping: Brent traded at $91.07, up 0.7%, at 0915 GMT on Dec. 1 after being up as much as $2 earlier, and empty tanker capacity heading into the Strait has fallen about 40% since late August (Reuters, Dec 1).",
+      "title": "Iran's mine claims send oil up 5% as Gulf crude flows shrink",
+      "body": "<p>Iran's Revolutionary Guards navy said on Dec. 1 that two tankers hit mines and exploded while leaving the Strait of Hormuz by a southern route Tehran has not approved, and a third later caught fire north of Oman's Musandam peninsula. The ships were not named and the claims were not independently confirmed. Iran's chief negotiator Qalibaf said that if Iran cannot export oil, no one else should, and President Trump said the U.S. wants a long-term end to the war rather than a short-term deal (CNBC, Dec. 1).</p><p>Markets reacted more sharply than to earlier claims: Brent settled at $94.79, up 4.8%, after posting a monthly loss in November, and traded at $95.03 on Dec. 2. The American Petroleum Institute reported U.S. crude stocks fell 1.19 million barrels in the week to Nov. 27 (FinScans, Dec. 2).</p>",
+      "reach": "Through oil supply: Middle East oil flows fell to just above 9 million barrels a day last week, from 23.29 million in the week of Oct. 12 (FinScans, Dec. 2), feeding fuel costs and inflation expectations that keep Treasury yields high.",
       "views": [
         {
-          "who": "Daniel Hynes, commodity strategist, ANZ (Dec 1)",
-          "view": "He wrote that Iran's continued attacks on ships in Hormuz keep the oil market under heavy strain, even with better inventories and product supply.",
-          "url": "https://tribune.com.pk/story/2643284/oil-gains-over-1-as-mideast-disruptions-counter-supply-glut-concern",
-          "src": "Reuters via Express Tribune"
+          "who": "Tapas Strickland, chief market strategist, Moomoo Australia & NZ (Dec 1)",
+          "view": "He said prices should stay high for as long as the conflict remains this intense.",
+          "url": "https://cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html",
+          "src": "CNBC"
         },
         {
-          "who": "Tapas Strickland, chief market strategist, Moomoo Australia & NZ (Dec 1)",
-          "view": "He said prices should stay elevated while the conflict stays intense, calling the shortage of empty tankers a real problem after the latest strikes and mines.",
-          "url": "https://tribune.com.pk/story/2643284/oil-gains-over-1-as-mideast-disruptions-counter-supply-glut-concern",
-          "src": "Reuters via Express Tribune"
+          "who": "ING commodities strategists (Dec 2)",
+          "view": "They said the mine strikes justify a bigger risk premium but see little room for much higher prices without major escalation, which they doubt Washington wants.",
+          "url": "https://finscans.com/news/2026/12/02/brent-hits-9503-as-iranian-mine-attacks-disrupt-gulf-oil",
+          "src": "FinScans"
         }
       ]
     },
     "hot": [
       {
         "r": "Japan / yen",
-        "chg": "Ueda said Nov 30 underlying inflation is broadly consistent with 2% and hikes will continue gradually; USD/JPY near 159.7 on Dec 1.",
-        "trend": "Tightening ahead",
+        "chg": "The yen weakened past 160 per dollar on Dec 1, its weakest since July; swaps price about an 80% chance of a December BoJ hike.",
+        "trend": "Intervention watch",
         "tc": "esc",
         "ch": "Yen, JGB yields, carry trades",
         "next": "BoJ decision Dec 18"
       },
       {
-        "r": "Euro area / UK",
-        "chg": "Euro-area November flash CPI eased to 3.7% from 4.0% (Dec 1), under the 3.9% forecast; energy inflation slowed to 18.1%.",
-        "trend": "Inflation easing, hawks hold",
+        "r": "Euro area",
+        "chg": "November flash inflation eased to 3.7% from 4.0% (Dec 1), but most ECB policymakers have signaled support for a 25bp hike.",
+        "trend": "Inflation easing, ECB hawkish",
         "tc": "eas",
-        "ch": "Bund/gilt yields, EUR/USD",
-        "next": "ECB and BoE Dec 17"
+        "ch": "Bund yields, EUR/USD",
+        "next": "ECB decision Dec 17"
       },
       {
         "r": "China",
-        "chg": "Official November manufacturing PMI was 49.4 (Nov 30), a second month below 50; business confidence hit a ten-month low of 52.6.",
+        "chg": "Official November manufacturing PMI was 49.4 (Oct 49.3), still contracting; the private RatingDog PMI slipped to a three-month-low 51.6.",
         "trend": "Steady, weak",
         "tc": "std",
         "ch": "Metals demand, yuan, import prices",
@@ -149,7 +174,7 @@
       },
       {
         "r": "India",
-        "chg": "October CPI was 6.09% against a 5.50% policy rate; Trading Economics and consensus expect a hike to 5.75% (Dec 1).",
+        "chg": "Trading Economics and consensus expect the RBI to lift its 5.50% repo rate to 5.75% after an October hike (Dec 2).",
         "trend": "Hike expected",
         "tc": "esc",
         "ch": "Rupee, EM bond flows",
@@ -237,24 +262,26 @@
         ]
       ]
     },
-    "src": "Sources: Reuters via Express Tribune (Dec 1); Trading Economics country pages for Japan, euro area, China, India, Australia, Canada, UK, Mexico and U.S. rates and CPI (Dec 1)."
+    "src": "Sources: CNBC (Dec 1); FinScans/OilPrice.com (Dec 2); Bloomberg and NordFX (yen, Dec 1); Trading Economics (euro-area CPI, central bank rates and forecasts, CPI); Longbridge (China PMIs)."
   },
   "reading": {
-    "kind": "Story",
-    "who": "Ray Dalio",
-    "title": "Ray Dalio's Costliest Call",
-    "dek": "In 1982 Dalio bet on a depression that never came, and the loss reshaped how Bridgewater invests.",
-    "body": "<p>In the early 1980s, Ray Dalio was a young macro trader running Bridgewater Associates, the firm he had founded in 1975 out of his two-bedroom New York apartment. Studying how much the U.S. had lent abroad, he concluded that foreign borrowers could never repay it, and that the fallout would drag America into a depression as bad as the 1930s. He told clients so, and he positioned money to match.</p><p>For a moment, he looked like a prophet. In the summer of 1982, Mexico defaulted, leaving overextended American banks exposed. Dalio was called to testify before Congress and went on <i>Wall Street Week with Louis Rukeyser</i> to lay out his forecast. Then markets did the opposite. The Federal Reserve eased, stocks jumped, and the economy recovered. What Dalio saw as the edge of a cliff turned out to be a market bottom.</p><p>The cost was brutal. Bridgewater shrank from a growing firm to a staff of one: its founder. Money got so tight that Dalio borrowed <b>$4,000 from his father</b> to cover family bills. He has since called the episode painful, and said it changed his approach to everything.</p><p>The lessons became Bridgewater's operating system. First, <b>humility</b>: by his own account he had been arrogant, and the loss taught him to fear being wrong. Instead of trusting conviction, he went looking for the smartest people who disagreed with him, the seed of the \"idea meritocracy\" the firm became known for. Second, he began writing down his decision rules, a habit that grew into his book <i>Principles</i>. Third, <b>diversification</b>: he concluded that a mix of many good, uncorrelated return streams could keep expected returns while cutting risk sharply, thinking that fed Pure Alpha (1991) and All Weather (1996), a pioneer of risk parity. Fourth, he resolved to study history beyond his own lifetime, because events that feel unprecedented often are not.</p><p>The irony is that Dalio's diagnosis was not foolish; a debt crisis really did arrive. His error was assuming he knew how policymakers and markets would respond, and betting as if there were only one possible outcome. Being right about the problem and wrong about the trade is one of the most common ways smart investors get hurt. In 2007, the same debt-focused lens helped Bridgewater anticipate the 2008 financial crisis, this time with a portfolio built to survive surprises. Dalio's fix was not to stop having views, but to size them so that being wrong would never again leave him starting over.</p>",
-    "quote": {
-      "text": "I couldn't have been more wrong.",
-      "src": "Ray Dalio, on his 1982 depression call (via Fortune)"
-    },
-    "takeaways": [
-      "Hikes and 4.9% yields invite doom calls; size bets so being wrong won't sink you.",
-      "Policymakers can flip the script fast, as the Fed's 1982 easing did.",
-      "After the AI selloff, spread risk across uncorrelated assets, not one theme."
+    "kind": "Thoughts",
+    "who": "David Swensen",
+    "title": "The Yale Model, and Why Swensen Told You Not to Copy It",
+    "dek": "Yale's longtime investment chief made the case for equities, alternatives and paid-for illiquidity, then told everyday investors to buy index funds.",
+    "body": [
+      "<p>When David Swensen took over Yale's endowment on April 1, 1985, it held about $1.3 billion. By his death in May 2021 it had grown to more than $31 billion even after years of funding the university, and Yale News reported a 13.1% annual return over his 35-year tenure through June 2020, beating a traditional 60/40 stock-and-bond portfolio by 4.3 percentage points a year. The approach he built with colleague Dean Takahashi became known as the <b>Yale model</b>, and it reshaped how endowments and foundations invest.</p>",
+      "<p>The framework rests on a few linked ideas. First, a long-lived institution should lean toward <b>equity-like assets</b>, because ownership compounds over decades while bonds struggle to keep pace once inflation and spending are subtracted. Second, <b>diversification</b> should be real: rather than leaning on one dominant holding, the portfolio is split into several roughly equal sleeves, adding foreign stocks, real estate, commodities, venture capital, buyouts and hedge funds to domestic stocks and bonds. Swensen called diversification a rare free lunch, since it can deliver a given return with less risk.</p>",
+      "<p>Third, <b>illiquidity can be a source of return</b>. An endowment that never needs to sell everything at once can hold assets others avoid because they are hard to trade, and it should insist on extra return for doing so. Swensen did not treat illiquidity as a virtue in itself; it was worth bearing only when compensated. By 2019 roughly 60% of Yale's endowment sat in alternatives. Fourth, in private markets the gap between strong and mediocre <b>managers</b> is wide, so choosing them well matters enormously. Holding it all together is <b>rebalancing discipline</b>: trimming winners and topping up laggards to stay near target weights.</p>",
+      "<p>The twist came in his 2005 book <i>Unconventional Success</i>. Having written the institutional playbook in <i>Pioneering Portfolio Management</i> (2000, revised 2009), Swensen told individuals not to copy it. Most people lack the staff, access and patience to find top private-market managers, and fees and taxes eat much of what remains. His advice instead: own a handful of core asset classes tilted toward equities, rebalance regularly, and use <b>low-cost index funds</b> and ETFs unless you have real grounds to believe you can beat the market.</p>",
+      "<p>The enduring lesson is less about owning private equity than about structure: know your time horizon, get paid for every risk you take, keep costs low, and stick to a written allocation when markets get loud. Those habits travel well from a billion-dollar endowment to a personal account.</p>"
     ],
-    "src": "Read more: Institutional Investor, \"The Education of Ray Dalio\"; Fortune (Aug. 13, 2025)."
+    "takeaways": [
+      "With the 10-year near 5.06%, demand a clear premium before locking up capital.",
+      "Private credit's appeal fades if its illiquidity isn't paid for versus Treasuries.",
+      "Rate moves shift portfolio weights fast; rebalance to target rather than chase yield."
+    ],
+    "src": "Read more: David F. Swensen, Unconventional Success: A Fundamental Approach to Personal Investment (2005)"
   },
   "econ": [
     {
@@ -271,26 +298,6 @@
     }
   ],
   "cal": [
-    {
-      "d": "2026-12-01",
-      "tag": "Economy",
-      "e": "ISM manufacturing PMI, Nov",
-      "act": null,
-      "cons": "55.0",
-      "prior": "55.5",
-      "good": null,
-      "why": "Factory demand and prices paid"
-    },
-    {
-      "d": "2026-12-01",
-      "tag": "Labor",
-      "e": "JOLTS job openings, Oct",
-      "act": null,
-      "cons": "7.46M",
-      "prior": "7.52M",
-      "good": null,
-      "why": "Labor demand check"
-    },
     {
       "d": "2026-12-02",
       "tag": "Labor",
@@ -326,7 +333,7 @@
       "tag": "Labor",
       "e": "Nonfarm payrolls, Nov",
       "act": null,
-      "cons": "90K",
+      "cons": "82K",
       "prior": "165K",
       "good": null,
       "why": "Last payrolls before the Fed"
@@ -339,7 +346,7 @@
       "cons": null,
       "prior": null,
       "good": null,
-      "why": "Quarter-point hike nearly fully priced"
+      "why": "Quarter-point hike widely expected"
     },
     {
       "d": "2026-12-10",
@@ -355,166 +362,167 @@
   "tape": [
     {
       "n": "S&P 500",
-      "v": "7,344.73",
-      "c": 0.65,
-      "ctext": "+0.6%",
-      "y": 7.24,
-      "ytext": "+7.2%",
-      "why": "Tech led again, with data-storage names like Seagate and Western Digital rallying, for the S&P's first two-day win streak in three weeks.",
-      "asof": "Nov 30"
+      "v": "7,404.20",
+      "c": 0.83,
+      "ctext": "+0.8%",
+      "y": 8.68,
+      "ytext": "+8.7%",
+      "why": "Tech and AI stocks clawed back more of November's sell-off for a third straight gain, shrugging off higher yields.",
+      "asof": "Dec 1"
     },
     {
       "n": "Dow",
-      "v": "50,823.73",
-      "c": 0.1,
-      "ctext": "+0.1%",
-      "y": 6.51,
-      "ytext": "+6.5%",
-      "why": "Barely moved because the rally was concentrated in tech; the broader market was mixed.",
-      "asof": "Nov 30"
+      "v": "50,935.33",
+      "c": 0.22,
+      "ctext": "+0.2%",
+      "y": 7.71,
+      "ytext": "+7.7%",
+      "why": "Lagged as rate worries after strong data briefly pushed it negative in the morning.",
+      "asof": "Dec 1"
     },
     {
       "n": "Nasdaq",
-      "v": "24,479.21",
-      "c": 1.45,
-      "ctext": "+1.4%",
-      "y": 4.77,
-      "ytext": "+4.8%",
-      "why": "Chipmakers Broadcom and Micron led, and Nvidia shook off an early drop of more than 2% to close up about 1.4%.",
-      "asof": "Nov 30"
+      "v": "24,800.05",
+      "c": 1.31,
+      "ctext": "+1.3%",
+      "y": 6.55,
+      "ytext": "+6.5%",
+      "why": "Chip and AI names led again; Dell rose about 7.5% on AI-infrastructure demand.",
+      "asof": "Dec 1"
     },
     {
-      "n": "Brent crude",
-      "v": "$90.84",
-      "c": -0.9,
-      "ctext": "−0.9%",
-      "y": null,
-      "ytext": null,
-      "why": "Slipped after Saudi Arabia and Iraq denied reports that OPEC could break apart; Hormuz tanker attacks limited the losses.",
-      "asof": "Nov 30",
+      "n": "WTI crude",
+      "v": "$86.41",
+      "c": 4.87,
+      "ctext": "+4.9%",
+      "y": 45.67,
+      "ytext": "+45.7%",
+      "why": "Jumped after Iran claimed mines hit tankers leaving Hormuz, wiping out much of November's drop.",
+      "asof": "Dec 1",
       "rate": true
     }
   ],
   "key": [
     {
       "n": "SOFR",
-      "cur": 3.98,
-      "d1m": 3,
-      "d6m": 35,
-      "d1y": -7,
-      "asof": "Nov 27"
+      "cur": 4.03,
+      "d1m": 8,
+      "d6m": 40,
+      "d1y": -9,
+      "asof": "Nov 30"
     },
     {
       "n": "2Y Treasury",
-      "cur": 4.74,
-      "d1m": 18,
-      "d6m": 76,
-      "d1y": 127,
-      "asof": "Nov 30"
+      "cur": 4.84,
+      "d1m": 28,
+      "d6m": 79,
+      "d1y": 130,
+      "asof": "Dec 1"
     },
     {
       "n": "5Y Treasury",
-      "cur": 4.76,
-      "d1m": 5,
-      "d6m": 63,
-      "d1y": 117,
-      "asof": "Nov 30"
+      "cur": 4.89,
+      "d1m": 18,
+      "d6m": 71,
+      "d1y": 122,
+      "asof": "Dec 1"
     },
     {
       "n": "10Y Treasury",
-      "cur": 4.93,
-      "d1m": -1,
-      "d6m": 48,
-      "d1y": 91,
-      "asof": "Nov 30"
+      "cur": 5.06,
+      "d1m": 12,
+      "d6m": 59,
+      "d1y": 97,
+      "asof": "Dec 1"
     }
   ],
   "rcols": [
-    "Nov 30 '26",
+    "Dec 1 '26",
     "Oct 30 '26",
-    "May 29 '26",
-    "Nov 28 '25"
+    "Jun 1 '26",
+    "Dec 1 '25"
   ],
   "rtab": [
     {
       "n": "2Y UST",
       "key": true,
       "v": [
-        "4.74",
+        "4.84",
         "4.56",
-        "3.98",
-        "3.47"
+        "4.05",
+        "3.54"
       ],
-      "d1m": 18,
-      "d1y": 127
+      "d1m": 28,
+      "d1y": 130
     },
     {
       "n": "5Y UST",
       "key": true,
       "v": [
-        "4.76",
+        "4.89",
         "4.71",
-        "4.13",
-        "3.59"
+        "4.18",
+        "3.67"
       ],
-      "d1m": 5,
-      "d1y": 117
+      "d1m": 18,
+      "d1y": 122
     },
     {
       "n": "10Y UST",
       "key": true,
       "v": [
-        "4.93",
+        "5.06",
         "4.94",
-        "4.45",
-        "4.02"
+        "4.47",
+        "4.09"
       ],
-      "d1m": -1,
-      "d1y": 91
+      "d1m": 12,
+      "d1y": 97
     },
     {
-      "grp": "SOFR · dates Nov 27 '26 / Oct 27 '26 / May 27 '26 / Nov 26 '25"
+      "grp": "SOFR · dates Nov 30 '26 / Oct 30 '26 / May 29 '26 / Nov 28 '25"
     },
     {
       "n": "SOFR overnight",
       "v": [
-        "3.98",
+        "4.03",
         "3.95",
         "3.63",
-        "4.05"
+        "4.12"
       ],
-      "d1m": 3,
-      "d1y": -7
+      "d1m": 8,
+      "d1y": -9
     }
   ],
   "freight": [
     {
-      "n": "Baltic Dry Index",
-      "v": "3,079",
-      "pl": "Day",
-      "pc": "−1.8%",
-      "y": "+19.2%",
-      "why": "Nov 30; second straight daily drop after a 4.6% weekly gain."
+      "n": "Diesel, U.S. avg (EIA)",
+      "v": "$5.474/gal",
+      "pl": "Week",
+      "pc": "−$0.221",
+      "y": "+$1.716",
+      "why": "Week of Nov 30; second big weekly drop."
     },
     {
-      "n": "Diesel, U.S. avg (EIA)",
-      "v": "$5.695/gal",
-      "pl": "Week",
-      "pc": "−$0.242",
-      "y": "+$1.864",
-      "why": "Week of Nov 23; Nov 30 print not yet posted."
+      "n": "Logistics Managers' Index",
+      "v": "70.4",
+      "pl": "Month",
+      "pc": "−0.3 pts",
+      "y": null,
+      "why": "November; transport capacity contracting for a 12th month."
     },
     {
       "n": "Drewry WCI, 40ft",
       "v": "$4,032",
       "pl": "Week",
       "pc": "−3%",
+      "y": null,
       "why": "Nov 26; fifth straight weekly drop; next print Dec 3."
     }
   ],
   "also": "",
-  "sport": "",
-  "foot": "Sources: NY Fed API (SOFR Nov 27; Nov 30 not yet published at run time); U.S. Treasury CSV (Nov 30); AP via La Nacion/KRMG/Springfield News-Sun (index closes, Brent, YTD); AP Nov 28, 2025 via Yahoo (1Y index bases); Trading Economics (Chicago PMI, jobless claims, Fed funds, BDI, world rates and CPI); CME FedWatch via Jin10/Binance (Nov 30); Reuters via Yahoo (Cyber Monday) and Express Tribune (Hormuz); Freddie Mac (Nov 25); EIA; DCN (Drewry, Nov 26); Fed H.4.1, NY Fed, Treasury (deep dive); Wikipedia, Institutional Investor, Fortune, Stanford GSB (Dalio).<br>Notes: Dollar index row left out: no dated Nov 30 close found (TE gave only intraday 104.4–104.5). No dated WTI settle (TE ~$82.7 intraday), so Brent shown; AP's Nov 30 Brent figure ($90.84, −0.9%) is identical to its Nov 27 figure, so treat with care; Brent 1Y change not found. Diesel and Drewry unchanged from Monday (no newer prints). Data in focus: no chart (only 5 monthly Chicago PMI points verified) and no expert reactions found (release not yet indexed); component levels not published by TE. Calendar: ISM services consensus and Dec 3 date not re-verified; unemployment rate/AHE consensus not found; PPI date not verified, dropped. Sports line left out: no Nov 30 MNF result found. World: TE G20 lists didn't load; real rates from TE country pages; U.S. CPI is September (no October y/y after the shutdown), other CPIs October except euro area (Nov flash). Iran mine claims unconfirmed; a CENTCOM denial was reported by one tracker site only, not used. FedWatch odds are secondhand.",
+  "sport": "The Panthers routed the Buccaneers 38–20 on Monday Night Football behind Chuba Hubbard's 198 rushing yards and three touchdowns, moving to 6-5 atop the NFC South.",
+  "foot": "Sources: NY Fed API (SOFR Nov 30); U.S. Treasury daily par yield XML feed (Dec 1; CSV endpoint returned 404); AP via WTOP (index closes, YTD); AP/Reuters/Briefing.com search copies (Dec 1, 2025 index bases); CNBC and Business Standard (WTI/Brent settles); Reuters via Trading Economics (WTI Dec 1, 2025, $59.32); Trading Economics (ISM, JOLTS, payrolls, central banks, CPI); StockAnalysis and investingLive (ISM reaction); EIA; FreightWaves via Yahoo (LMI); DCN (Drewry, Nov 26); Adobe via StockAnalysis; MarketScreener/Techi (earnings); Cox, J.D. Power; Fitch, KBRA, Houlihan Lokey, Stanger, InvestmentNews (deep dive); CNBC, FinScans (World Desk); Wikipedia and Yale News (Swensen); The Sportscast (MNF).<br>Notes: Dollar index row left out: no dated Dec 1 close (TE ~104.7 intraday, highest since March 2025). Data in focus: no chart (only Jul–Nov 2026 ISM values verified); no bank-economist reactions found. Earnings figures (Marvell, Okta, MongoDB) from secondary search copies, not company releases. Fed hike odds not re-verified Dec 1–2 (TE >90% on Nov 17). Calendar: ADP and claims consensus carried from Dec 1 brief, not re-verified; ISM services date not confirmed; unemployment rate/AHE consensus not found. LMI year-ago and Drewry year-ago not found. World: TE G20 lists didn't load; real rates carried from the Dec 1 brief (euro area, Japan, UK re-verified; India TE page showed stale Aug CPI 4.82%, so Oct 6.09% kept; U.S. CPI is September). Yen past 160 from Bloomberg/NordFX search snippets. Iran mine claims unconfirmed.",
   "series": [
     [
       "2021-10-12",
@@ -8207,6 +8215,12 @@
       4.74,
       4.76,
       4.93
+    ],
+    [
+      "2026-12-01",
+      4.84,
+      4.89,
+      5.06
     ]
   ],
   "log": {
@@ -8350,6 +8364,10 @@
       {
         "d": "2026-12-01",
         "t": "The Fed stopped topping up the tank"
+      },
+      {
+        "d": "2026-12-02",
+        "t": "Private credit's borrowers feel every hike"
       }
     ],
     "corner": [
@@ -8527,6 +8545,11 @@
         "d": "2026-12-01",
         "who": "Ray Dalio",
         "kind": "Story"
+      },
+      {
+        "d": "2026-12-02",
+        "who": "David Swensen",
+        "kind": "Thoughts"
       }
     ],
     "focus": [
@@ -8657,6 +8680,10 @@
       {
         "d": "2026-12-01",
         "t": "November Chicago PMI rose to 57.4, beating forecasts, as order backlogs hit their highest since May 2022"
+      },
+      {
+        "d": "2026-12-02",
+        "t": "November ISM manufacturing held at 55.4, beating forecasts, as prices paid fell 5 points"
       }
     ],
     "world": [
@@ -8787,6 +8814,10 @@
       {
         "d": "2026-12-01",
         "t": "Iran claims three more tanker mine strikes as the Gulf supply squeeze tightens"
+      },
+      {
+        "d": "2026-12-02",
+        "t": "Iran's mine claims send oil up 5% as Gulf crude flows shrink"
       }
     ]
   }
