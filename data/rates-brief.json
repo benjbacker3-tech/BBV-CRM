@@ -1,288 +1,185 @@
 {
-  "headline": "The Fed hiked to 4.00%–4.25% and penciled in two more increases for 2027, yet Treasury yields fell and the 10-year slipped back under 5%.",
-  "dateline": "Thursday, December 10, 2026 · closes as of Wed Dec 9",
-  "ustDate": "Dec 9, 2026",
+  "headline": "Stocks had their worst day in five weeks as AI financing jitters and a Fed bent on more hikes swamped a November CPI that came in as expected.",
+  "dateline": "Friday, December 11, 2026 · closes as of Thu Dec 10",
+  "ustDate": "Dec 10, 2026",
   "rundown": [
     {
-      "tag": "Earnings",
-      "h": "Broadcom beat, and raised its AI outlook again.",
-      "p": "Broadcom reported record fiscal fourth-quarter revenue of $35.4 billion Wednesday, up 97%, with AI chip sales up 245% to $22.3 billion. It guided to $38.7 billion next quarter, including $26 billion from AI, and lifted its fiscal 2027 AI revenue outlook to $125 billion from $115 billion. Shares rose 4.3% after hours, though gross margin guidance slips to about 71% from 73%.",
-      "url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-5749875",
-      "src": "Investing.com"
+      "tag": "Tech",
+      "h": "A paused data center put AI's funding pipeline on trial.",
+      "p": "Nscale, a British cloud company backed by Nvidia, suspended construction of a major West Virginia data center Thursday while it seeks more financing. The site was meant for Anthropic, which committed about $45 billion over six years and can walk away if Nscale misses capacity deadlines. Interactive Brokers' Steve Sosnick said the news hurts anyone betting on a nonstop AI build-out.",
+      "url": "https://www.upi.com/Top_News/US/2026/12/10/stocks-AI-inflation-wall-street/3921796935581",
+      "src": "UPI"
     },
     {
-      "tag": "Markets",
-      "h": "Micron's buyback handcuffs came off, and the stock jumped 11%.",
-      "p": "A two-year limit on share repurchases tied to Micron's CHIPS Act funding expired, and the board raised its buyback authorization to more than $35 billion effective Dec. 9. The stock closed at $739.08, up 11.1%. Micron reports earnings Dec. 17, a read on whether AI memory demand can carry both the capex and the cash returns.",
-      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
-      "src": "Vista Partners"
+      "tag": "Fed",
+      "h": "Trump is 'disappointed,' and Wall Street pencils in more hikes.",
+      "p": "President Trump criticized Wednesday's quarter-point hike on Truth Social, saying he was disappointed. Forecasters are moving the other way: Morgan Stanley and Barclays now expect at least two more increases next year. Three Fed officials, Goolsbee, Waller and Cook, are scheduled to speak today, the first chance to hear how they read the data since the decision.",
+      "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
+      "src": "Fox Business; Finviz calendar"
     },
     {
-      "tag": "Retail",
-      "h": "Pet and athleisure retail split hard on earnings.",
-      "p": "Chewy rose about 28% Wednesday after raising its sales outlook; third-quarter net sales grew 8.3% to $3.38 billion and it added $1.25 billion to its buyback. Petco fell 24% after missing revenue estimates and cutting full-year guidance. Lululemon slid about 6% after hours on a 9% revenue drop and lower guidance. Consumers are still spending, just not evenly.",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-midday-dec-9-investors-await-fed-rate-decision-and-chewy-soars-almost-30/",
-      "src": "Motley Fool; Vista Partners"
+      "tag": "Policy",
+      "h": "November's deficit came in smaller than feared.",
+      "p": "The government ran a $183 billion deficit in November, well under the $257.5 billion forecast but above $173 billion a year earlier, per Trading Economics. CBO's tally shows interest costs up 17% to $216 billion so far in fiscal 2027, while customs duties fell 38% to $39 billion on lower tariff rates and refunds. Rising interest costs are now one of the budget's fastest-growing lines.",
+      "url": "https://stockanalysis.com/news/us-budget-deficit-november-2026/",
+      "src": "CBO via StockAnalysis; Trading Economics"
     },
     {
-      "tag": "Banks",
-      "h": "JPMorgan put a $116 billion-plus price tag on 2027.",
-      "p": "JPMorgan said it expects 2027 expenses of $116 billion to $117 billion, an early look at how much the biggest U.S. bank plans to spend on technology and people next year. Investors took it in stride: the shares rose 0.7% Wednesday. With rates still climbing, bank earnings lean on net interest income holding up as expenses grow.",
-      "url": "https://vistapglobal.com/sp-500-dow-and-nasdaq-close-little-changed-as-the-fed-signals-more-hikes-bitcoin-gold-micron-and-chewy-in-focus-december-9-2026-ant-avgo-chwy-coin-eprx-jpm-modd-mu-nvda-ser-s/",
-      "src": "Vista Partners"
+      "tag": "Labor",
+      "h": "Layoffs ticked up from a 57-year low, but barely.",
+      "p": "Initial jobless claims rose to 193,000 in the week ended Dec. 5, close to the 191,000 forecast, after the prior week's 181,000, the lowest since May 1969. Continuing claims fell to 1.661 million from 1.712 million. Even after November payrolls shrank, companies are holding on to workers, which keeps the Fed focused on inflation rather than jobs.",
+      "url": "https://tradingeconomics.com/united-states/jobless-claims",
+      "src": "Trading Economics"
     },
     {
-      "tag": "Rates",
-      "h": "Today brings a 30-year bond auction and the November deficit.",
-      "p": "Treasury sells 30-year bonds at 1 p.m. ET, the first long-bond test since the Fed's hike; the last 30-year auction cleared at 5.441%. At 2 p.m. the monthly budget statement is forecast to show a $257.5 billion November deficit, against $404 billion in October. Weak auction demand would push long-term borrowing costs back up.",
-      "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-10",
-      "src": "Finviz economic calendar"
+      "tag": "Tech",
+      "h": "Nvidia's CEO faced lawmakers behind closed doors.",
+      "p": "Jensen Huang appeared Thursday before the House Intelligence Committee in a closed session, his third congressional appearance after more than 11 hours of questioning the week before. Nvidia's delayed quarterly filing now lists losing Huang as CEO among its risk factors, and the company cut his salary to $1 a year. The questions add a governance overhang to the market's biggest AI bellwether.",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
+      "src": "Yahoo Finance; Fox Business"
     }
   ],
   "dive": {
-    "kicker": "Housing",
-    "title": "Builders are cutting prices. Buyers still aren't biting.",
-    "dek": "With mortgage rates above 7%, home sales have hit a 16-year low and builders are leaning harder on discounts to move inventory.",
-    "body": "<p>Housing is where the Fed's hikes bite first, and it shows. Freddie Mac's 30-year fixed rate averaged <b>7.21%</b> in the week of Dec. 3, up from 6.19% a year earlier. Sales have fallen to match. Existing-home sales dropped 6.2% in November to a <b>3.49 million</b> annual pace, the slowest since 2010 and 14.7% below a year earlier, according to figures released Dec. 9. The median price, $409,400, was essentially flat from $410,000 a year ago.</p><p>Builders are feeling it more than sellers of existing homes. The NAHB/Wells Fargo builder sentiment index fell 4 points to <b>25</b> in November, the lowest since April 2012, and buyer traffic sank to 16. A post-Covid high of <b>46%</b> of builders cut prices, by an average of 6%, and 68% used sales incentives. Census data show the median new-home price at $391,300 in October, down 3.2% from a year earlier, and now below the existing-home median of $416,700 that month.</p><p>The good news for builders is that they're pulling back before a glut forms. New homes for sale fell to 470,000 in October, down 4.1% from a year earlier, and months' supply eased to 8.0 from 9.0. Completed homes waiting for buyers dropped to 112,000 from 126,000. Single-family permits fell 8.7% in October to a 772,000 pace. NAR's Lawrence Yun said in November that contract signings may be bottoming as mortgage rates appear to have topped out. Pending sales were still down 16.7% from a year earlier in October.</p><p>For investors, the housing slowdown cuts two ways. Fewer starts mean less demand for lumber, building products and the yards that store them, but a thinner pipeline also limits future supply once rates ease. What would change the picture: a sustained drop in mortgage rates below 7%, or a rebound in permits that shows builders think the worst has passed.</p>",
+    "kicker": "Small business",
+    "title": "Main Street is losing its nerve",
+    "dek": "Small-business owners are paying more to borrow, shelving expansion plans and bracing for a rougher 2027, just as the Fed signals more hikes.",
+    "body": "<p>The Fed's hikes reach Main Street faster than Wall Street, because small-business loans reprice off the prime rate. NFIB's November survey, released Dec. 8, shows it. Owners paid an average of <b>8.9%</b> on short-term loans, up from 8.5% in October and 7.9% a year earlier, and that was before this week's hike. Only 24% borrow regularly, against a long-run average of 34%.</p><p>Confidence is fading with it. The Small Business Optimism Index fell 2.6 points to <b>95.2</b>, the lowest since October 2024 and below its 53-year average of 98. Most of the drop came from expectations: a net 9% of owners expect business conditions to worsen, a 17-point slide. NFIB's uncertainty gauge rose to 89, far above its historical average of 68. Just 19% plan capital spending in the next six months, nine points below normal, and only 9% call this a good time to expand.</p><p>Costs are part of the squeeze. A net 30% of owners raised selling prices, roughly double the historical norm, and 18% name inflation as their single biggest problem. Members in trucking, farming and construction pointed to diesel and fuel surcharges. Labor is still tight: 35% have openings they can't fill and a net 25% plan to raise pay, the most since November 2024. Distress is showing up at the edges. Subchapter V small-business bankruptcy elections jumped 59% from a year earlier to 314 in November, per Epiq and ABI, though a higher eligibility limit signed Nov. 10 explains part of that.</p><p>For real estate investors, the facility numbers matter most. Only 12% of owners who spent in the past six months improved or expanded facilities, and 4% bought buildings or land, both down from October. That points to softer demand for small-bay and flex space. What would change the picture: cheaper diesel if Gulf shipping normalizes, a Fed pause, or a rebound in sales expectations, which sit at their lowest since May.</p>",
     "table": {
-      "cap": "Housing under 7% mortgages",
+      "cap": "Small business under 4% fed funds",
       "cols": [
         "Measure",
-        "Latest",
+        "Nov 2026",
         "Comparison"
       ],
       "rows": [
         [
-          "30-yr mortgage rate (wk of Dec 3)",
-          "7.21%",
-          "6.19% a year ago"
+          "NFIB Optimism Index",
+          "95.2",
+          "97.8 Oct; 99.0 Nov '25"
         ],
         [
-          "Existing-home sales, Nov (SAAR)",
-          "3.49M",
-          "−14.7% y/y; slowest since 2010"
+          "Avg short-term loan rate",
+          "8.9%",
+          "8.5% Oct; 7.9% Nov '25"
         ],
         [
-          "NAHB builder index, Nov",
-          "25",
-          "Lowest since Apr 2012"
+          "Uncertainty Index",
+          "89",
+          "84 Oct; 68 long-run avg"
         ],
         [
-          "Builders cutting prices, Nov",
-          "46%",
-          "Post-Covid high"
+          "Plan capex, next 6 months",
+          "19%",
+          "21% Oct; 9 pts below avg"
         ],
         [
-          "New-home months' supply, Oct",
-          "8.0",
-          "9.0 a year ago"
+          "Net % raising prices",
+          "30%",
+          "33% Oct; 14% long-run avg"
         ],
         [
-          "Single-family permits, Oct (SAAR)",
-          "772k",
-          "846k in Sep (−8.7%)"
+          "Subchapter V elections (Epiq/ABI)",
+          "314",
+          "197 Nov '25 (+59%)"
         ]
       ]
     },
     "watch": [
-      "Dec 17: November housing starts and permits",
-      "Dec 23: November new-home sales",
-      "Thursdays: Freddie Mac's weekly mortgage rate"
+      "Mid-January: NFIB's December survey",
+      "Early January: Epiq/ABI December bankruptcy filings",
+      "Fridays: Fed H.8 data on bank business loans"
     ],
-    "src": "Sources: Freddie Mac PMMS; Vista Partners (NAR Nov existing-home sales, Dec 9); NAHB (Nov 17); Census new residential sales and construction (Oct); RISMedia/NAR (Oct existing sales); NAR pending home sales (Nov 18)."
+    "src": "Sources: NFIB Small Business Economic Trends, November 2026 (Dec 8); ABA Banking Journal (Dec 8); ABI/Epiq bankruptcy statistics (Dec 4)."
   },
   "focus": {
     "items": [
       {
-        "tag": "Fed",
-        "title": "The Fed hiked a quarter point to 4.00%–4.25%, unanimously, and the median dot now shows 4.6% for 2027",
-        "rel": "FOMC decision and projections, Dec 9",
-        "act": "4.00–4.25%",
-        "cons": "4.00–4.25%",
-        "prior": "3.75–4.00%",
-        "good": false,
-        "chart": {
-          "t": "Fed funds target, upper bound (%), end of month",
-          "unit": "%",
-          "pts": [
-            [
-              "Jan '25",
-              4.5
-            ],
-            [
-              "Feb '25",
-              4.5
-            ],
-            [
-              "Mar '25",
-              4.5
-            ],
-            [
-              "Apr '25",
-              4.5
-            ],
-            [
-              "May '25",
-              4.5
-            ],
-            [
-              "Jun '25",
-              4.5
-            ],
-            [
-              "Jul '25",
-              4.5
-            ],
-            [
-              "Aug '25",
-              4.5
-            ],
-            [
-              "Sep '25",
-              4.25
-            ],
-            [
-              "Oct '25",
-              4.0
-            ],
-            [
-              "Nov '25",
-              4.0
-            ],
-            [
-              "Dec '25",
-              3.75
-            ],
-            [
-              "Jan '26",
-              3.75
-            ],
-            [
-              "Feb '26",
-              3.75
-            ],
-            [
-              "Mar '26",
-              3.75
-            ],
-            [
-              "Apr '26",
-              3.75
-            ],
-            [
-              "May '26",
-              3.75
-            ],
-            [
-              "Jun '26",
-              3.75
-            ],
-            [
-              "Jul '26",
-              3.75
-            ],
-            [
-              "Aug '26",
-              3.75
-            ],
-            [
-              "Sep '26",
-              4.0
-            ],
-            [
-              "Oct '26",
-              4.0
-            ],
-            [
-              "Nov '26",
-              4.0
-            ],
-            [
-              "Dec '26",
-              4.25
-            ]
-          ],
-          "src": "Source: Federal Reserve, open market operations history (changes through Dec 10, 2026)"
-        },
-        "body": "<p>The Federal Reserve raised its target range by 25 basis points to 4.00%–4.25% on Dec. 9, as expected, in a 12–0 vote. It was the second hike of 2026, after September's, and follows an October hold in which two officials dissented in favor of hiking. The statement said inflation \"remains elevated\" and gave no explicit forward guidance.</p><p>New projections moved the median 2027 rate to 4.6% from 4.1% in September, implying about two more hikes. Officials raised their 2026 growth estimate to 2.9% from 2.3%, nudged 2027 core PCE inflation to 2.7% from 2.5%, and see unemployment at 4.2% in 2027. Chair Warsh said inflation is elevated but not deteriorating.</p><p>Markets took it calmly. The S&P 500 fell as much as 1.4% after the announcement before finishing flat. The 2-year Treasury yield fell to 4.78% from 4.83%, and the 10-year to 4.92% from 5.01%.</p>",
+        "tag": "Inflation",
+        "title": "November CPI held at 3.7% a year as gasoline fell 8.6%, while core rose to 2.9%",
+        "rel": "Consumer price index, Nov",
+        "act": "3.7%",
+        "cons": "3.8%",
+        "prior": "3.7% (Sep)",
+        "good": null,
+        "body": "<p>Consumer prices fell 0.1% in November after rising 0.4% in October, the first monthly drop in five months, the Bureau of Labor Statistics said Dec. 10. Gasoline fell 8.6% and was the largest contributor; energy overall fell 4.6% but is still up 13.9% from a year ago. Annual inflation held at 3.7%, matching September, the last month with a year-over-year reading. Trading Economics had expected 3.8%.</p><p>Core prices, excluding food and energy, rose 0.2% on the month after three straight 0.3% gains, but the annual rate climbed to 2.9% from 2.6% in September. Shelter rose 0.4% and is up 3.7% from a year earlier, and food rose 0.5%. Used cars fell 1.6%. The Cleveland Fed's median CPI rose to 3.0%.</p><p>Treasury yields barely moved: the 2-year held at 4.78% and the 10-year ended at 4.93%. Former St. Louis Fed President James Bullard put market odds of a January hike at 60% to 70%.</p>",
         "experts": [
           {
-            "who": "Gary Stern, former Minneapolis Fed president",
-            "view": "He expects more rate increases next year.",
-            "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-            "src": "CNBC"
+            "who": "Joe Brusuelas, RSM chief economist",
+            "view": "He sees inflation broadening across goods and services despite cheaper fuel, and expects hikes in January and March.",
+            "url": "https://finance.yahoo.com/economy/policy/article/sticky-core-inflation-reading-for-november-keeps-feds-focus-on-further-rate-hikes-135209385.html",
+            "src": "Yahoo Finance"
           },
           {
-            "who": "Joel Naroff, Naroff Economics",
-            "view": "He said this is the moment for Warsh to prove he is serious about inflation.",
-            "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-            "src": "CNBC"
+            "who": "Phil Camporeale, JPMorgan Wealth Management",
+            "view": "He argues lower oil, falling stocks and wider credit spreads have tightened conditions enough for the Fed to be patient.",
+            "url": "https://finance.yahoo.com/economy/policy/article/sticky-core-inflation-reading-for-november-keeps-feds-focus-on-further-rate-hikes-135209385.html",
+            "src": "Yahoo Finance"
           },
           {
-            "who": "David Kelly, J.P. Morgan Asset Management",
-            "view": "He said officials should be careful about how quickly they keep raising rates.",
-            "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
-            "src": "CNBC"
+            "who": "James Bullard, former St. Louis Fed president",
+            "view": "He called the report in line with expectations and a January hike a close call, with one more CPI report due first.",
+            "url": "https://finance.yahoo.com/economy/policy/articles/us-cpi-falls-november-gas-144324576.html",
+            "src": "Yahoo Finance/Benzinga"
           }
         ],
-        "lean": "Stern and Naroff lean toward more hikes; Kelly urges caution, and Natixis' Chris Hodge sees better odds of one-and-done than markets price (CNBC, Dec 9).",
-        "src": "Sources: Federal Reserve statement and projections (Dec 9); CNBC live blog (Dec 9); AP via La Nación; U.S. Treasury."
+        "lean": "RSM's Brusuelas and Capital Economics' Saunders expect more hikes; JPMorgan's Camporeale and Glenmede's Pride see room to wait, and Bullard calls January a close call (Yahoo Finance, Dec 10).",
+        "src": "Sources: BLS CPI release (Dec 10); Trading Economics CPI and core inflation pages; Yahoo Finance (Dec 10); U.S. Treasury."
       }
     ]
   },
   "world": {
     "lead": {
-      "kicker": "Iran · Gulf of Oman",
-      "title": "Iran's attacks spread to Fujairah, and ships start turning away",
-      "body": "<p>The Joint Maritime Information Center raised its threat level for the Gulf of Oman to \"substantial\" from \"moderate\" after Iran attacked six vessels there in two weeks, Bloomberg reported Dec. 9 via Insurance Journal. It flagged Fujairah, the UAE's main bunkering and ship-to-ship transfer hub outside Hormuz, as the highest-risk spot. Ships anchored off Fujairah fell by more than 40 between Dec. 3 and Dec. 6, to about 120, and at least two had turned away by Dec. 8.</p><p>Transfers are shifting toward Oman. IMF PortWatch counted just two Hormuz transits on Dec. 6, against a pre-crisis norm of 85 a day. Iran's Revolutionary Guard claimed two tankers caught fire during an unauthorized transfer; no maritime authority has confirmed it.</p>",
-      "reach": "Through oil and gas: Brent settled at $89.70 on Dec. 9, down 1.2% (Xinhua via The Star), even as Goldman Sachs estimates Gulf exports recovered to 25.2 million barrels a day in early December from 20.4 million in November.",
+      "kicker": "Iran · Israel · Congress",
+      "title": "Peace signals in Washington and Jerusalem knock Brent to a four-month low",
+      "body": "<p>Oil markets got two de-escalation signals at once. The U.S. House narrowly passed a non-binding resolution opposing military action against Iran without congressional approval, and Israel's Knesset backed a minority government led by Gadi Eisenkot, seen as less hawkish than Netanyahu's. Brent fell nearly 6% Friday to about $85, its lowest since Aug. 10, according to Trading Economics.</p><p>The attacks themselves haven't stopped. The JMIC counted six Iranian strikes on ships in the Gulf of Oman in two weeks, and Qatar's December LNG shipments are running at about two-thirds of prewar levels, per Kpler (Dec. 9). The IEA said Dec. 11 that world oil supply fell 2.3 million barrels a day in November and cut its 2027 supply forecast by 1.3 million, citing tanker attacks and Ukrainian strikes on Russian refineries, yet still sees the market moving into surplus this quarter.</p>",
+      "reach": "Through oil and energy costs: Brent settled at $90.18 on Dec. 10 (Xinhua) before Friday's slide, and Europe's TTF gas price was near €78/MWh on Dec. 9, down from €104 at the end of October (Insurance Journal).",
       "views": [
         {
-          "who": "Hamad Hussain, Capital Economics (Dec 9)",
-          "view": "He said the risks to oil prices are clearly to the upside.",
-          "url": "https://www.ttnews.com/articles/oil-prices-shipments-attacks",
-          "src": "Transport Topics"
+          "who": "Arran Kennedy, Control Risks (Dec 9)",
+          "view": "He expects more Iranian attacks and says Gulf producers have few alternative ports, with Oman's constrained and exposed.",
+          "url": "https://insurancejournal.com/news/international/2026/12/09/895103.htm",
+          "src": "Insurance Journal/Bloomberg"
         },
         {
-          "who": "Goldman Sachs analysts (Dec 9)",
-          "view": "They see Gulf exports recovering despite the attacks, though low global stockpiles argue against a sharp price drop.",
-          "url": "https://oilprice.com/Latest-Energy-News/World-News/Goldman-Sachs-Sees-Gulf-Oil-Exports-Recovering-Despite-Tanker-Attacks.html",
-          "src": "OilPrice.com"
+          "who": "John Evans, PVM (Dec 4)",
+          "view": "He argues supply tends to find a way around disruptions, which with rival producers' output should keep oil from triple digits next year.",
+          "url": "https://www.nst.com.my/amp/business/economy/2026/12/1591947/oil-settles-us2-barrel-lower-market-weighs-mounting-supply-and",
+          "src": "Reuters via NST"
         }
       ]
     },
     "hot": [
       {
-        "r": "Fujairah / Gulf of Oman",
-        "chg": "Dec 9: threat level raised to 'substantial' after six attacks in two weeks; ship-to-ship transfers shifting toward Oman.",
+        "r": "Gulf of Oman / Fujairah",
+        "chg": "Dec 9: threat level raised to substantial after six attacks in two weeks; at least two ships turned away.",
         "trend": "Escalating at sea",
         "tc": "esc",
-        "ch": "Tanker insurance, Brent premium",
+        "ch": "Tanker insurance, LNG flows",
         "next": "Daily JMIC and UKMTO advisories"
       },
       {
-        "r": "Strait of Hormuz",
-        "chg": "Dec 6: two transits versus 85 a day prewar, per IMF PortWatch, though Gulf exports rose in early December.",
-        "trend": "Choked, exports recovering",
-        "tc": "std",
-        "ch": "Oil supply, freight rates",
-        "next": "Weekly PortWatch transit counts"
-      },
-      {
-        "r": "Canada",
-        "chg": "Dec 9: Bank of Canada hiked 25 basis points to 2.75%, as expected, and signalled further hikes are unlikely in its base case.",
-        "trend": "Tightening, near peak",
-        "tc": "std",
-        "ch": "Canadian dollar, cross-border trade",
-        "next": "First 2027 Bank of Canada decision"
+        "r": "Russia / Ukraine",
+        "chg": "Dec 11: IEA cites Ukrainian strikes on Russian refineries as a drag on November supply.",
+        "trend": "Escalating",
+        "tc": "esc",
+        "ch": "Diesel and refined products",
+        "next": "EIA diesel update, Dec 15"
       },
       {
         "r": "Euro area",
-        "chg": "Dec 1: November flash inflation was 3.7%; most ECB policymakers back a hike, per Trading Economics.",
+        "chg": "Dec 1: November flash inflation 3.7%, core 2.4%; most ECB policymakers back a December hike.",
         "trend": "Tightening",
         "tc": "esc",
         "ch": "Euro, Bund yields, the dollar",
-        "next": "ECB decision Dec 17"
+        "next": "Final CPI and ECB, Dec 17"
+      },
+      {
+        "r": "China",
+        "chg": "Dec 9: November CPI rose just 0.6%; loan prime rate held for an 18th straight month in November.",
+        "trend": "Steady",
+        "tc": "std",
+        "ch": "Commodity demand, the yuan",
+        "next": "Loan prime rate, Dec 21"
       }
     ],
     "cb": [
@@ -290,7 +187,7 @@
         "d": "2026-12-17",
         "bank": "European Central Bank",
         "rate": "2.65% (refi)",
-        "exp": "TE: 25 bp hike to 2.90% likely"
+        "exp": "Consensus and TE: 25 bp hike to 2.90%"
       },
       {
         "d": "2026-12-17",
@@ -338,7 +235,7 @@
         ],
         [
           "India",
-          -0.09
+          -0.1
         ],
         [
           "Canada",
@@ -354,79 +251,49 @@
         ]
       ]
     },
-    "src": "Sources: Insurance Journal/Bloomberg (Dec 9); Straits Daily Brief (Dec 9); Transport Topics (Dec 9); OilPrice.com (Dec 9); Xinhua via The Star (Brent settle); Bank of Canada; Trading Economics country interest-rate and inflation pages (Dec 10)."
+    "src": "Sources: Trading Economics (Brent, central bank and CPI pages, Dec 11); Insurance Journal/Bloomberg (Dec 9); Reuters via NST (Dec 4); Xinhua via The Star (Dec 10 settles)."
   },
   "reading": {
-    "kind": "Bio",
-    "who": "Stephen Schwarzman",
-    "title": "The Lawn-Mower Kid Who Built a $1 Trillion Machine",
-    "dek": "How a Philadelphia shopkeeper's son turned a $400,000 startup into the world's biggest alternative asset manager.",
-    "body": "<p>Long before he was a private-equity titan, Stephen Schwarzman was a 14-year-old running a lawn-mowing business outside Philadelphia, with his twin brothers as the hired help. Born on February 14, 1947, he grew up around his father's dry-goods store, Schwarzman's. The family shop was comfortable. The son clearly wanted something bigger.</p><p>The résumé came together fast. He earned his BA at <b>Yale</b> in 1969, where he joined Skull and Bones, then served briefly in the Army Reserve before picking up a <b>Harvard</b> MBA in 1972. His first finance job was at Donaldson, Lufkin &amp; Jenrette. The real launchpad, though, was <b>Lehman Brothers</b>, where he made managing director at 31 and went on to run global mergers and acquisitions.</p><p>In 1985 he and his Lehman boss, Peter G. Peterson, struck out on their own with roughly <b>$400,000</b> in seed money. Blackstone started as a modest M&amp;A advisory boutique; one early win was a $3.5 million fee for advising on the 1987 Shearson Lehman and E. F. Hutton merger. The pair then raised their first private equity fund, closing it just after the Black Monday crash in October 1987. Gutsy timing. Real estate followed in 1991, starting with hotel deals.</p><p>The mid-2000s buyout boom is where Schwarzman really made his name. In 2006 Blackstone bought Equity Office for <b>$37.7 billion</b>, then the largest buyout ever. On June 21, 2007, it went public, selling a 12.3% stake for $4.13 billion in the biggest U.S. IPO since 2002; Schwarzman personally collected $684 million. Weeks later came the roughly $26 billion <b>Hilton</b> buyout, later seen as the high-water mark of the era. Hilton had to restructure its debt in 2010, but the firm kept building. In March 2008, as the credit crisis deepened, it bought credit specialist GSO Capital Partners for $620 million up front, buying into lending just as lenders were retreating.</p><p>By early 2026 Blackstone managed about <b>$1.3 trillion</b>, the first alternative asset manager past that mark. Schwarzman has also become a major donor. A $100 million gift to the New York Public Library in 2008 put his name on its landmark central building, and later came $350 million to MIT for a computing college and $100 million to launch <i>Schwarzman Scholars</i> at Tsinghua University. He shared his playbook in a 2019 book, <i>What It Takes</i>, and in 2020 he signed the Giving Pledge. Not bad for a guy whose first payroll was his little brothers.</p>",
+    "kind": "Story",
+    "who": "Barry Sternlicht",
+    "title": "The Clearance-Rack Hotelier",
+    "dek": "How a laid-off real estate analyst turned the S&L wreckage into the world's biggest hotel company, and what a rule change taught him.",
+    "body": "<p>In 1989, Barry Sternlicht, a Brown grad and ex-Wall Street arbitrage trader with a fresh Harvard MBA, was working for Chicago's JMB Realty, right up until the savings and loan crisis cost him his job. Banks were failing, property values were cratering, and the government's Resolution Trust Corporation was stuck holding apartment buildings nobody wanted. Most investors saw a wreck and ran. Sternlicht saw a clearance rack.</p><p>In 1991, at 31, he co-founded Starwood Capital with Bob Faith, backed by the Ziff and Burden families, and started scooping up RTC apartments in unglamorous markets like San Antonio and Colorado Springs. His bet: the buildings were fine; it was the sellers who were broken, and they needed cash more than a good price. Investors reportedly tripled their money in about 18 months, and Sternlicht later swapped the portfolio for roughly a fifth of Sam Zell's Equity Residential.</p><p>Then he ran the same play on hotels. Around 1994 he took control of Hotel Investors Trust, a nearly bankrupt REIT, for $5 million in cash plus nine hotels. The real prize wasn't the buildings but the plumbing: a rare, grandfathered \"paired-share\" structure that let one company both own and operate hotels with REIT tax perks. Renamed Starwood Lodging, it teamed with Goldman Sachs to buy Westin for more than half a billion dollars, went on a buying spree, and grew its market value from about $12 million to over $800 million.</p><p>The big swing came in late 1997. Hilton made an unsolicited $70-a-share offer for ITT, the owner of Sheraton. Sternlicht opened talks with a famously blunt note to ITT's CEO, then outbid Hilton for a company about seven times Starwood's size. Valued at $14.6 billion when it closed in February 1998, the deal made Starwood the world's largest hotel operator, with 650-plus hotels in over 70 countries. Under his watch, it later gave travelers the <i>W</i> brand and the Westin Heavenly Bed.</p><p>The footnote is the lesson. About six months after the ITT purchase, Congress rewrote the rules and Starwood lost the tax edge baked into its structure. The hotels kept running, but the cheap-capital advantage was gone. Sternlicht's run teaches two things at once: the best bargains come from forced sellers in a panic, and any edge handed to you by a rulebook can be taken back by the people who write it. Higher rates squeezing overleveraged owners is exactly when that playbook matters. <b>Buy the asset, not the loophole.</b></p>",
     "quote": {
-      "text": "I want war, not a series of skirmishes.",
-      "src": "Stephen Schwarzman, quoted in The Guardian, June 2007"
+      "text": "We have to talk.",
+      "src": "Barry Sternlicht, in his note to ITT's CEO, 1997 (via FundingUniverse company history)"
     },
     "takeaways": [
-      "Blackstone's first fund closed right after a crash; dislocations can seed great vintages.",
-      "Buying GSO in 2008 shows credit stress can be an entry point, not just risk.",
-      "Hilton's 2010 restructuring: buyouts priced for cheap money struggle when 10Y yields near 5%."
+      "Forced sellers create bargains; with the 10-year near 5%, watch for distressed real estate.",
+      "Buy cash flows, not loopholes: tax or rate advantages can vanish overnight.",
+      "Patient capital wins when leveraged owners must sell, as in the RTC era."
     ],
-    "src": "Read more: Stephen A. Schwarzman and Blackstone Inc. on Wikipedia"
+    "src": "Read more: Wikipedia, \"Barry Sternlicht\"; FundingUniverse, \"Starwood Hotels & Resorts Worldwide, Inc. History\""
   },
   "econ": [
     {
       "n": "Fed funds target",
       "v": "4.00–4.25%",
-      "d": "raised Dec 9, effective Dec 10",
+      "d": "raised Dec 9",
       "good": false
     },
     {
       "n": "30-yr Treasury",
-      "v": "5.31%",
-      "d": "Dec 9 (Treasury)",
+      "v": "5.30%",
+      "d": "Dec 10 (Treasury)",
       "good": false
     }
   ],
   "cal": [
     {
-      "d": "2026-12-10",
-      "tag": "Inflation",
-      "e": "November CPI, y/y",
-      "act": null,
-      "cons": "3.7%",
-      "prior": "3.7% (Sep)",
-      "good": null,
-      "why": "First inflation read after the hike"
-    },
-    {
-      "d": "2026-12-10",
-      "tag": "Inflation",
-      "e": "November CPI, m/m",
-      "act": null,
-      "cons": "−0.1%",
-      "prior": "0.4%",
-      "good": null,
-      "why": "Cheaper gasoline should pull it down"
-    },
-    {
-      "d": "2026-12-10",
-      "tag": "Labor",
-      "e": "Initial jobless claims",
-      "act": null,
-      "cons": "191K",
-      "prior": "181K",
-      "good": null,
-      "why": "Layoffs still low despite payroll drop"
-    },
-    {
-      "d": "2026-12-14",
-      "tag": "Earnings",
-      "e": "Oracle earnings",
+      "d": "2026-12-11",
+      "tag": "Fed",
+      "e": "Fed's Goolsbee, Waller and Cook speak",
       "act": null,
       "cons": null,
       "prior": null,
       "good": null,
-      "why": "AI cloud spending, debt-funded build-out"
+      "why": "First reads on the hike"
     },
     {
       "d": "2026-12-15",
@@ -449,16 +316,6 @@
       "why": "Holiday spending check"
     },
     {
-      "d": "2026-12-16",
-      "tag": "Earnings",
-      "e": "FedEx and Nike earnings",
-      "act": null,
-      "cons": null,
-      "prior": null,
-      "good": null,
-      "why": "Freight volumes and consumer demand"
-    },
-    {
       "d": "2026-12-17",
       "tag": "Earnings",
       "e": "Micron earnings",
@@ -477,90 +334,110 @@
       "prior": null,
       "good": null,
       "why": "The Fed's preferred inflation gauge"
+    },
+    {
+      "d": "2026-12-30",
+      "tag": "Fed",
+      "e": "FOMC minutes (Dec 8–9 meeting)",
+      "act": null,
+      "cons": null,
+      "prior": null,
+      "good": null,
+      "why": "How many officials want faster hikes"
     }
   ],
   "tape": [
     {
       "n": "S&P 500",
-      "v": "7,258.07",
-      "c": 0.01,
-      "ctext": "+0.0%",
-      "y": 6.1,
-      "ytext": "+6.1%",
-      "why": "Stocks swung after the Fed's hike, with the S&P 500 down as much as 1.4% before recovering to finish flat.",
-      "asof": "Dec 9"
+      "v": "7,046.57",
+      "c": -2.91,
+      "ctext": "−2.9%",
+      "y": 2.32,
+      "ytext": "+2.3%",
+      "why": "Nearly 95% of members fell as AI financing worries and bets on more Fed hikes hit at once.",
+      "asof": "Dec 10"
     },
     {
       "n": "Dow",
-      "v": "50,735.17",
-      "c": -0.01,
-      "ctext": "−0.0%",
-      "y": 6.68,
-      "ytext": "+6.7%",
-      "why": "Blue chips clawed back a 419-point post-decision drop to end nearly unchanged as investors digested signals of more hikes in 2027.",
-      "asof": "Dec 9"
+      "v": "49,148.59",
+      "c": -3.13,
+      "ctext": "−3.1%",
+      "y": 2.27,
+      "ytext": "+2.3%",
+      "why": "Blue chips lost 1,587 points, the Dow's worst day since Nov. 5, as Microsoft and Apple slid more than 3%.",
+      "asof": "Dec 10"
     },
     {
       "n": "Nasdaq",
-      "v": "24,063.38",
-      "c": 0.16,
-      "ctext": "+0.2%",
-      "y": 2.07,
-      "ytext": "+2.1%",
-      "why": "Tech edged higher even as Microsoft slid about 4% on heavier EU regulatory scrutiny of its Azure cloud business.",
-      "asof": "Dec 9"
+      "v": "23,334.34",
+      "c": -3.03,
+      "ctext": "−3.0%",
+      "y": -1.35,
+      "ytext": "−1.4%",
+      "why": "Chipmakers led the slide after Nvidia warned its data center partners are struggling to secure financing, land and power.",
+      "asof": "Dec 10"
     },
     {
       "n": "WTI crude",
-      "v": "$82.01",
-      "c": -0.34,
-      "ctext": "−0.3%",
-      "y": 40.79,
-      "ytext": "+40.8%",
-      "why": "Crude slipped as signs of plentiful supply and a fifth straight weekly U.S. stockpile build outweighed fresh tanker attacks.",
-      "asof": "Dec 9",
+      "v": "$81.91",
+      "c": -0.12,
+      "ctext": "−0.1%",
+      "y": 40.11,
+      "ytext": "+40.1%",
+      "why": "Crude barely moved as Gulf tanker attacks offset ample supply; it slid Friday on Iran de-escalation hopes.",
+      "asof": "Dec 10",
       "rate": true
+    },
+    {
+      "n": "Dollar index",
+      "v": "105.67",
+      "c": 1.0,
+      "ctext": "+1.0%",
+      "y": 6.83,
+      "ytext": "+6.8%",
+      "why": "The dollar jumped to its highest since March 2025 as the global selloff sent investors to safety.",
+      "asof": "Dec 10"
     }
   ],
   "key": [
     {
       "n": "SOFR",
       "cur": 3.91,
-      "d1m": 2,
-      "d6m": 28,
-      "d1y": -4,
-      "asof": "Dec 8"
+      "d1m": 3,
+      "d6m": 31,
+      "d1y": -2,
+      "asof": "Dec 9"
     },
     {
       "n": "2Y Treasury",
       "cur": 4.78,
-      "d1m": 22,
+      "d1m": 5,
       "d6m": 65,
-      "d1y": 117,
-      "asof": "Dec 9"
+      "d1y": 124,
+      "asof": "Dec 10"
     },
     {
       "n": "5Y Treasury",
       "cur": 4.78,
-      "d1m": 11,
-      "d6m": 52,
-      "d1y": 100,
-      "asof": "Dec 9"
+      "d1m": -3,
+      "d6m": 51,
+      "d1y": 106,
+      "asof": "Dec 10"
     },
     {
       "n": "10Y Treasury",
-      "cur": 4.92,
-      "d1m": 4,
-      "d6m": 39,
-      "d1y": 74,
-      "asof": "Dec 9"
+      "cur": 4.93,
+      "d1m": -5,
+      "d6m": 38,
+      "d1y": 80,
+      "asof": "Dec 10"
     }
   ],
   "rcols": [
-    "Dec 9 '26",
-    "Nov 9 '26",
-    "Jun 9 '26",
-    "Dec 9 '25"
+    "Dec 10 '26",
+    "Nov 10 '26",
+    "Jun 10 '26",
+    "Dec 10 '25"
   ],
   "rtab": [
     {
@@ -568,50 +445,50 @@
       "key": true,
       "v": [
         "4.78",
-        "4.56",
+        "4.73",
         "4.13",
-        "3.61"
+        "3.54"
       ],
-      "d1m": 22,
-      "d1y": 117
+      "d1m": 5,
+      "d1y": 124
     },
     {
       "n": "5Y UST",
       "key": true,
       "v": [
         "4.78",
-        "4.67",
-        "4.26",
-        "3.78"
+        "4.81",
+        "4.27",
+        "3.72"
       ],
-      "d1m": 11,
-      "d1y": 100
+      "d1m": -3,
+      "d1y": 106
     },
     {
       "n": "10Y UST",
       "key": true,
       "v": [
-        "4.92",
-        "4.88",
-        "4.53",
-        "4.18"
+        "4.93",
+        "4.98",
+        "4.55",
+        "4.13"
       ],
-      "d1m": 4,
-      "d1y": 74
+      "d1m": -5,
+      "d1y": 80
     },
     {
-      "grp": "SOFR · dates Dec 8 '26 / Nov 6 '26 / Jun 8 '26 / Dec 8 '25"
+      "grp": "SOFR · dates Dec 9 '26 / Nov 9 '26 / Jun 9 '26 / Dec 9 '25"
     },
     {
       "n": "SOFR overnight",
       "v": [
         "3.91",
-        "3.89",
-        "3.63",
-        "3.95"
+        "3.88",
+        "3.60",
+        "3.93"
       ],
-      "d1m": 2,
-      "d1y": -4
+      "d1m": 3,
+      "d1y": -2
     }
   ],
   "freight": [
@@ -621,28 +498,28 @@
       "pl": "Week",
       "pc": "−$0.188",
       "y": "+$1.621",
-      "why": "Week of Dec 7; second straight weekly drop."
+      "why": "Week of Dec 7; next update Dec 15."
     },
     {
       "n": "Baltic Dry Index",
-      "v": "3,357",
+      "v": "3,273",
       "pl": "Day",
-      "pc": "+0.6%",
-      "y": "+38.2%",
-      "why": "Dec 9; up 17% in a month."
+      "pc": "−2.5%",
+      "y": "+42.7%",
+      "why": "Dec 10; capesize rates fell 4.3%."
     },
     {
       "n": "Drewry WCI, 40ft",
-      "v": "$4,308",
+      "v": "$4,358",
       "pl": "Week",
-      "pc": "+7%",
+      "pc": "+1%",
       "y": null,
-      "why": "Dec 3; Asia–Europe lanes up as much as 16%."
+      "why": "Dec 10; Shanghai–Rotterdam up 6%, Shanghai–LA down 3%."
     }
   ],
   "also": "",
   "sport": "",
-  "foot": "Sources: NY Fed API (SOFR Dec 8; refs Nov 6, Jun 8, Dec 8 '25); U.S. Treasury CSV (2Y/5Y/10Y/30Y Dec 9; refs from series Nov 9, Jun 9, Dec 9 '25); AP via La Nación (index closes Dec 9); Xinhua via The Star (Dec 9, 2025 index bases; WTI/Brent settles Dec 9, 2026 and Dec 9, 2025); Trading Economics (crude context, BDI, central banks, CPI); CNBC live blog (Fed reactions, Dow intraday drop); Federal Reserve (statement, SEP, rate history); Investing.com (Broadcom); Vista Partners (Micron, JPMorgan, Lululemon, Chewy, Nov existing-home sales); Motley Fool (Chewy, Petco, Microsoft); Finviz (calendar, auction, budget); EIA; Drewry via Ship Universe; Freddie Mac, NAHB, Census, NAR/RISMedia (deep dive); Insurance Journal/Bloomberg, Straits Daily Brief, Transport Topics, OilPrice.com, Bank of Canada (World Desk); Wikipedia (Schwarzman, Blackstone).<br>Notes: Dollar index row left out (no dated Dec 9 close; TE showed 104.78 intraday Dec 10, +6.5% y/y; it touched ~105.2 after the Fed). Sports line left out (no Dec 9 result confirmed on a fetched page). No CME FedWatch odds for January found. WTI why from TE Dec 10 context, not a settlement wrap. Calendar: TE calendar page returned no rows; Dec 10 consensus from Finviz; CPI y/y prior is September (no October CPI published); PPI, retail sales, PCE dates and Oracle/FedEx/Nike dates carried from the prior brief; Micron date per Vista. Nov existing-home sales from Vista's Dec 9 summary, not NAR directly. World Desk 'real' chart: U.S. uses 4.25% vs September CPI 3.7%; Japan, UK, Canada, India CPI are October; India rate 6.00% and PBoC LPR 3.00% carried from Dec 9 brief. Fed rate chart: month-end upper bound derived from the Fed's change history; Dec '26 reflects the change effective Dec 10.",
+  "foot": "Sources: NY Fed API (SOFR Dec 9; refs Nov 9, Jun 9, Dec 9 '25); U.S. Treasury CSV (2Y/5Y/10Y/30Y Dec 10; refs from series Nov 10, Jun 10, Dec 10 '25); AP via La Nación (index closes Dec 10, 2026); Xinhua via The Star (Dec 10, 2025 index closes; WTI/Brent settles Dec 10, 2026 and Dec 10, 2025); Fox Business, UPI, Yahoo Finance (market why lines, Nvidia, Nscale, Fed forecasts, Huang hearing); Trading Economics (dollar, BDI, claims, budget, CPI, Brent, central banks, G20 CPI); CBO via StockAnalysis; Finviz (Fed speakers); EIA; Drewry via DCN; BLS; NFIB, ABA Banking Journal, ABI/Epiq (deep dive); Insurance Journal/Bloomberg, Reuters via NST (World Desk); Wikipedia, FundingUniverse, Hospitality Net (Sternlicht).<br>Notes: Dollar index close 105.67 is derived from TE's Dec 11 reading (105.12, −0.55, 'partially reversing the 1% gain' of Dec 10); 1Y +6.83% is TE's Dec 11 figure. WTI why line is context from Dec 9–11 coverage, not a Dec 10 settlement wrap. CPI consensus: TE 3.8% y/y; Morningstar preview had 3.7%. No CPI chart (no 12-month y/y series fetched; Oct 2026 y/y not published). 30-year auction result left out (could not confirm the Dec 10 auction page). Sports line left out (no Vikings–Patriots final score found on a fetched page). Calendar: PPI, retail sales and PCE dates carried from prior brief; Micron date per Vista (Dec 9); FOMC minutes date per TE; no consensus/prior found for next week's releases. Deep dive Subchapter V jump partly reflects the debt-limit restoration (Nov 10). World Desk 'real': U.S. uses 4.25% vs Nov CPI 3.7%; Japan, UK, Canada, India CPI are October; Euro area Nov flash. Hotspot Israel/Congress moved into the lead.",
   "series": [
     [
       "2021-10-12",
@@ -8377,14 +8254,16 @@
       4.78,
       4.78,
       4.92
+    ],
+    [
+      "2026-12-10",
+      4.78,
+      4.78,
+      4.93
     ]
   ],
   "log": {
     "dive": [
-      {
-        "d": "2026-10-16",
-        "t": "The maturity wall meets a 5% 10-year"
-      },
       {
         "d": "2026-10-19",
         "t": "The grid is the new bottleneck"
@@ -8540,14 +8419,13 @@
       {
         "d": "2026-12-10",
         "t": "Builders are cutting prices. Buyers still aren't biting."
+      },
+      {
+        "d": "2026-12-11",
+        "t": "Main Street is losing its nerve"
       }
     ],
     "corner": [
-      {
-        "d": "2026-10-16",
-        "who": "Stanley Druckenmiller",
-        "kind": "Thoughts"
-      },
       {
         "d": "2026-10-19",
         "who": "Benjamin Graham",
@@ -8742,6 +8620,11 @@
         "d": "2026-12-10",
         "who": "Stephen Schwarzman",
         "kind": "Bio"
+      },
+      {
+        "d": "2026-12-11",
+        "who": "Barry Sternlicht",
+        "kind": "Story"
       }
     ],
     "focus": [
@@ -8900,6 +8783,10 @@
       {
         "d": "2026-12-10",
         "t": "The Fed hiked a quarter point to 4.00%–4.25%, unanimously, and the median dot now shows 4.6% for 2027"
+      },
+      {
+        "d": "2026-12-11",
+        "t": "November CPI held at 3.7% a year as gasoline fell 8.6%, while core rose to 2.9%"
       }
     ],
     "world": [
@@ -9058,6 +8945,10 @@
       {
         "d": "2026-12-10",
         "t": "Iran's attacks spread to Fujairah, and ships start turning away"
+      },
+      {
+        "d": "2026-12-11",
+        "t": "Peace signals in Washington and Jerusalem knock Brent to a four-month low"
       }
     ]
   }
