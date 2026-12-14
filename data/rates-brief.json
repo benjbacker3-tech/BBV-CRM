@@ -1,184 +1,178 @@
 {
-  "headline": "Stocks had their worst day in five weeks as AI financing jitters and a Fed bent on more hikes swamped a November CPI that came in as expected.",
-  "dateline": "Friday, December 11, 2026 · closes as of Thu Dec 10",
-  "ustDate": "Dec 10, 2026",
+  "headline": "Iran hit a U.S. base in Kuwait over the weekend, lifting oil off a four-month low just as stocks head into PPI, retail sales and Oracle earnings after a second straight losing week.",
+  "dateline": "Monday, December 14, 2026 · closes as of Fri Dec 11",
+  "ustDate": "Dec 11, 2026",
   "rundown": [
     {
-      "tag": "Tech",
-      "h": "A paused data center put AI's funding pipeline on trial.",
-      "p": "Nscale, a British cloud company backed by Nvidia, suspended construction of a major West Virginia data center Thursday while it seeks more financing. The site was meant for Anthropic, which committed about $45 billion over six years and can walk away if Nscale misses capacity deadlines. Interactive Brokers' Steve Sosnick said the news hurts anyone betting on a nonstop AI build-out.",
-      "url": "https://www.upi.com/Top_News/US/2026/12/10/stocks-AI-inflation-wall-street/3921796935581",
-      "src": "UPI"
+      "tag": "Fed",
+      "h": "Bettors now see a January hike as the likely call.",
+      "p": "Kalshi traders put the odds of a quarter-point hike at the Jan. 26–27 meeting at 70% on Dec. 9, up from 56% a day earlier. Reuters notes the Fed's own projections show two to three more hikes in 2027, while investors price about two. For borrowers, that means floating-rate debt likely gets pricier before it gets cheaper.",
+      "url": "https://news.kalshi.com/p/fed-interest-rate-odds-january-hike-chances-surge-to-70-after-december-increase",
+      "src": "Kalshi; Reuters via Kitco"
     },
     {
-      "tag": "Fed",
-      "h": "Trump is 'disappointed,' and Wall Street pencils in more hikes.",
-      "p": "President Trump criticized Wednesday's quarter-point hike on Truth Social, saying he was disappointed. Forecasters are moving the other way: Morgan Stanley and Barclays now expect at least two more increases next year. Three Fed officials, Goolsbee, Waller and Cook, are scheduled to speak today, the first chance to hear how they read the data since the decision.",
-      "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026",
-      "src": "Fox Business; Finviz calendar"
+      "tag": "Earnings",
+      "h": "Oracle reports tonight, the first AI-spending test of the week.",
+      "p": "Oracle, a bellwether for debt-funded AI data-center spending, reports after Monday's close, with Micron due Thursday. Nvidia's delayed quarterly filing on Dec. 9 said its neocloud partners have seen delays or changes in planned capital raising. Lennar, Nike, General Mills and CarMax also report this week, a read on housing and the consumer.",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "src": "CNBC; TechCrunch; Finviz"
+    },
+    {
+      "tag": "Rates",
+      "h": "The yield curve is the flattest it has been in two years.",
+      "p": "Early Monday the 2-year yield was about 4.78% and the 10-year about 4.90%, leaving the gap between them the narrowest in two years, per CNBC. Short rates are pinned up by Fed hike bets, while the long end rallied on last week's flight to safety. A flat curve squeezes bank lending margins and makes fixed-rate debt no cheaper than floating.",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "src": "CNBC"
+    },
+    {
+      "tag": "Trade",
+      "h": "A Vietnam deal today, and Xi in Florida next week.",
+      "p": "President Trump was expected to sign a trade deal with Vietnam on Monday and to meet Chinese leader Xi Jinping at the G20 leaders' summit in Florida next week. That follows the Nov. 25 tariffs on 14 major trading partners, topped by 20% on China. Vietnam is a big source of the imports that fill U.S. warehouses.",
+      "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+      "src": "CNBC; Al Jazeera"
     },
     {
       "tag": "Policy",
-      "h": "November's deficit came in smaller than feared.",
-      "p": "The government ran a $183 billion deficit in November, well under the $257.5 billion forecast but above $173 billion a year earlier, per Trading Economics. CBO's tally shows interest costs up 17% to $216 billion so far in fiscal 2027, while customs duties fell 38% to $39 billion on lower tariff rates and refunds. Rising interest costs are now one of the budget's fastest-growing lines.",
-      "url": "https://stockanalysis.com/news/us-budget-deficit-november-2026/",
-      "src": "CBO via StockAnalysis; Trading Economics"
-    },
-    {
-      "tag": "Labor",
-      "h": "Layoffs ticked up from a 57-year low, but barely.",
-      "p": "Initial jobless claims rose to 193,000 in the week ended Dec. 5, close to the 191,000 forecast, after the prior week's 181,000, the lowest since May 1969. Continuing claims fell to 1.661 million from 1.712 million. Even after November payrolls shrank, companies are holding on to workers, which keeps the Fed focused on inflation rather than jobs.",
-      "url": "https://tradingeconomics.com/united-states/jobless-claims",
-      "src": "Trading Economics"
-    },
-    {
-      "tag": "Tech",
-      "h": "Nvidia's CEO faced lawmakers behind closed doors.",
-      "p": "Jensen Huang appeared Thursday before the House Intelligence Committee in a closed session, his third congressional appearance after more than 11 hours of questioning the week before. Nvidia's delayed quarterly filing now lists losing Huang as CEO among its risk factors, and the company cut his salary to $1 a year. The questions add a governance overhang to the market's biggest AI bellwether.",
-      "url": "https://finance.yahoo.com/markets/live/stock-market-today-cpi-report-weighs-on-dow-nasdaq-sinks-with-jensen-huangs-congressional-hearing-in-focus-161819073.html",
-      "src": "Yahoo Finance; Fox Business"
+      "h": "A White House panel looks into Fed Governor Lisa Cook today.",
+      "p": "The White House committee of inquiry into Fed Governor Lisa Cook is scheduled to meet Monday, per Schaeffer's week-ahead calendar. It comes days after a unanimous Fed hike the president publicly criticized. Any sign the administration can reshape the Fed's board matters for how much long-term investors demand to hold Treasuries.",
+      "url": "https://finviz.com/news/432447/the-week-ahead-inflation-data-final-triple-witching-of-2026",
+      "src": "Schaeffer's via Finviz"
     }
   ],
   "dive": {
-    "kicker": "Small business",
-    "title": "Main Street is losing its nerve",
-    "dek": "Small-business owners are paying more to borrow, shelving expansion plans and bracing for a rougher 2027, just as the Fed signals more hikes.",
-    "body": "<p>The Fed's hikes reach Main Street faster than Wall Street, because small-business loans reprice off the prime rate. NFIB's November survey, released Dec. 8, shows it. Owners paid an average of <b>8.9%</b> on short-term loans, up from 8.5% in October and 7.9% a year earlier, and that was before this week's hike. Only 24% borrow regularly, against a long-run average of 34%.</p><p>Confidence is fading with it. The Small Business Optimism Index fell 2.6 points to <b>95.2</b>, the lowest since October 2024 and below its 53-year average of 98. Most of the drop came from expectations: a net 9% of owners expect business conditions to worsen, a 17-point slide. NFIB's uncertainty gauge rose to 89, far above its historical average of 68. Just 19% plan capital spending in the next six months, nine points below normal, and only 9% call this a good time to expand.</p><p>Costs are part of the squeeze. A net 30% of owners raised selling prices, roughly double the historical norm, and 18% name inflation as their single biggest problem. Members in trucking, farming and construction pointed to diesel and fuel surcharges. Labor is still tight: 35% have openings they can't fill and a net 25% plan to raise pay, the most since November 2024. Distress is showing up at the edges. Subchapter V small-business bankruptcy elections jumped 59% from a year earlier to 314 in November, per Epiq and ABI, though a higher eligibility limit signed Nov. 10 explains part of that.</p><p>For real estate investors, the facility numbers matter most. Only 12% of owners who spent in the past six months improved or expanded facilities, and 4% bought buildings or land, both down from October. That points to softer demand for small-bay and flex space. What would change the picture: cheaper diesel if Gulf shipping normalizes, a Fed pause, or a rebound in sales expectations, which sit at their lowest since May.</p>",
+    "kicker": "Industrial",
+    "title": "Warehouses are filling up just as money gets dearer",
+    "dek": "The industrial recovery is real, but rising cap rates and a thin cushion over Treasuries make the math harder, especially for small bay.",
+    "body": "<p>The warehouse slump is over. The Logistics Managers' Index for November, released Dec. 1, put warehouse capacity at <b>41.1</b>, down 2.4 points in a month and the tightest since summer 2022, per DistributionStrategy. Its warehouse price index rose to <b>82.2</b>, up 19.3 points from a year earlier, and respondents' expected prices a year out hit 84.7, the highest in four years.</p><p>Brokers see the same thing. Colliers puts Q3 net absorption at 82.6 million square feet, up 34.4% from a year earlier, with demand in the top 25 markets beating new deliveries by 21.9 msf over 12 months (CRE Daily, Dec. 9). Cushman &amp; Wakefield had national vacancy at 6.8% in Q3, 20 basis points below its late-2025 peak, with asking rents up 4%. Savills counted a record $93.3 billion of warehouse sales in the first nine months of 2026.</p><p>The catch is the cost of money. Northmarq says single-tenant industrial cap rates rose 16 basis points in Q3 and 47 from a year earlier, with regional averages from 6.44% in the West to 7.45% in the Midwest. Savills says top-quartile cap rates sit about 120 basis points below their 10-year average spread over Treasuries. With the 10-year at 4.88% on Dec. 11, even the West's 6.44% average leaves only about 156 basis points of cushion before any rent growth, thin for a buyer financing at today's rates. And the recovery is lopsided: big boxes are leading, while Savills shows vacancy in 50,000–200,000 sq ft buildings up 60 basis points from a year ago, and Colliers shows vacancy outside the top 25 markets up 55 to 7.8%. Concessions are growing too, with free rent on large leases averaging 4.8 months.</p><p>Supply is coming back. Colliers counts 329.2 msf under construction, up 19.5% from the Q4 2025 low. What would change the picture: a lower 10-year would restore the spread; a faster construction rebound or a pullback in imports would stall rent growth by 2027.</p>",
     "table": {
-      "cap": "Small business under 4% fed funds",
+      "cap": "Industrial real estate, late 2026",
       "cols": [
         "Measure",
-        "Nov 2026",
+        "Latest",
         "Comparison"
       ],
       "rows": [
         [
-          "NFIB Optimism Index",
-          "95.2",
-          "97.8 Oct; 99.0 Nov '25"
+          "LMI warehouse prices",
+          "82.2 (Nov)",
+          "+19.3 pts y/y"
         ],
         [
-          "Avg short-term loan rate",
-          "8.9%",
-          "8.5% Oct; 7.9% Nov '25"
+          "LMI warehouse capacity",
+          "41.1 (Nov)",
+          "Tightest since summer 2022"
         ],
         [
-          "Uncertainty Index",
-          "89",
-          "84 Oct; 68 long-run avg"
+          "National vacancy (C&W)",
+          "6.8% (Q3)",
+          "7.0% late-2025 peak"
         ],
         [
-          "Plan capex, next 6 months",
-          "19%",
-          "21% Oct; 9 pts below avg"
+          "Net absorption (Colliers)",
+          "82.6 msf (Q3)",
+          "+34.4% y/y"
         ],
         [
-          "Net % raising prices",
-          "30%",
-          "33% Oct; 14% long-run avg"
+          "Under construction (Colliers)",
+          "329.2 msf (Q3)",
+          "274 msf Q4 '25 low"
         ],
         [
-          "Subchapter V elections (Epiq/ABI)",
-          "314",
-          "197 Nov '25 (+59%)"
+          "Single-tenant cap rates (Northmarq)",
+          "+16 bp q/q (Q3)",
+          "+47 bp y/y"
         ]
       ]
     },
     "watch": [
-      "Mid-January: NFIB's December survey",
-      "Early January: Epiq/ABI December bankruptcy filings",
-      "Fridays: Fed H.8 data on bank business loans"
+      "Early January: December Logistics Managers' Index",
+      "Early-to-mid January: Q4 broker reports from C&W, CBRE, Colliers, JLL",
+      "Jan. 26–27: FOMC, and what it means for the 10-year"
     ],
-    "src": "Sources: NFIB Small Business Economic Trends, November 2026 (Dec 8); ABA Banking Journal (Dec 8); ABI/Epiq bankruptcy statistics (Dec 4)."
+    "src": "Sources: DistributionStrategy and FreightWaves (LMI, Dec 2); Colliers via CRE Daily (Dec 9); Cushman & Wakefield (Oct 12); Savills via Propmodo (Nov 8); Northmarq (Oct 28)."
   },
   "focus": {
     "items": [
       {
         "tag": "Inflation",
-        "title": "November CPI held at 3.7% a year as gasoline fell 8.6%, while core rose to 2.9%",
-        "rel": "Consumer price index, Nov",
-        "act": "3.7%",
-        "cons": "3.8%",
-        "prior": "3.7% (Sep)",
-        "good": null,
-        "body": "<p>Consumer prices fell 0.1% in November after rising 0.4% in October, the first monthly drop in five months, the Bureau of Labor Statistics said Dec. 10. Gasoline fell 8.6% and was the largest contributor; energy overall fell 4.6% but is still up 13.9% from a year ago. Annual inflation held at 3.7%, matching September, the last month with a year-over-year reading. Trading Economics had expected 3.8%.</p><p>Core prices, excluding food and energy, rose 0.2% on the month after three straight 0.3% gains, but the annual rate climbed to 2.9% from 2.6% in September. Shelter rose 0.4% and is up 3.7% from a year earlier, and food rose 0.5%. Used cars fell 1.6%. The Cleveland Fed's median CPI rose to 3.0%.</p><p>Treasury yields barely moved: the 2-year held at 4.78% and the 10-year ended at 4.93%. Former St. Louis Fed President James Bullard put market odds of a January hike at 60% to 70%.</p>",
+        "title": "Import prices rose 1.1% in October for a second straight month, up 8.8% so far this year",
+        "rel": "Import price index, Oct",
+        "act": "1.1%",
+        "cons": "0.7%",
+        "prior": "1.1%",
+        "good": false,
+        "body": "<p>U.S. import prices rose 1.1% in October, matching September's gain and beating the 0.7% consensus tracked by Trading Economics, the BLS reported. That leaves import prices up 8.8% in the first ten months of 2026, after being unchanged from December 2024 to December 2025. The year-over-year rate reached 8.1% in September; October's annual figure was not published.</p><p>Fuel drove much of it. Fuel import prices rose 3.6% in October after 6.3% in September, following spikes of 10.2% in March and 18.9% in April as Gulf supply was disrupted. Nonfuel prices also climbed: all-commodity import prices rose in eight of ten months this year, with the only declines in June and July (−0.3% each).</p><p>Upstream, October producer prices were up 6.5% from a year earlier, and core PPI excluding food, energy and trade rose 0.5% on the month to 4.9% a year. November import prices are due Thursday.</p>",
         "experts": [
           {
-            "who": "Joe Brusuelas, RSM chief economist",
-            "view": "He sees inflation broadening across goods and services despite cheaper fuel, and expects hikes in January and March.",
-            "url": "https://finance.yahoo.com/economy/policy/article/sticky-core-inflation-reading-for-november-keeps-feds-focus-on-further-rate-hikes-135209385.html",
-            "src": "Yahoo Finance"
+            "who": "Tom Barkin, Richmond Fed president",
+            "view": "He expects broad business cost increases to show up in first-quarter inflation as firms pass them on, but favors a slow-and-steady pace and calls more hikes a judgment call.",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/fed-policymakers-express-concerns-about-inflation-path",
+            "src": "Reuters via Kitco (Dec 11)"
           },
           {
-            "who": "Phil Camporeale, JPMorgan Wealth Management",
-            "view": "He argues lower oil, falling stocks and wider credit spreads have tightened conditions enough for the Fed to be patient.",
-            "url": "https://finance.yahoo.com/economy/policy/article/sticky-core-inflation-reading-for-november-keeps-feds-focus-on-further-rate-hikes-135209385.html",
-            "src": "Yahoo Finance"
-          },
-          {
-            "who": "James Bullard, former St. Louis Fed president",
-            "view": "He called the report in line with expectations and a January hike a close call, with one more CPI report due first.",
-            "url": "https://finance.yahoo.com/economy/policy/articles/us-cpi-falls-november-gas-144324576.html",
-            "src": "Yahoo Finance/Benzinga"
+            "who": "Austan Goolsbee, Chicago Fed president",
+            "view": "He called recent inflation, especially in services, borderline disturbing, cited excess demand, and said the Fed may need to tighten faster.",
+            "url": "https://www.kitco.com/news/off-the-wire/2026-12-11/fed-policymakers-express-concerns-about-inflation-path",
+            "src": "Reuters via Kitco (Dec 11)"
           }
         ],
-        "lean": "RSM's Brusuelas and Capital Economics' Saunders expect more hikes; JPMorgan's Camporeale and Glenmede's Pride see room to wait, and Bullard calls January a close call (Yahoo Finance, Dec 10).",
-        "src": "Sources: BLS CPI release (Dec 10); Trading Economics CPI and core inflation pages; Yahoo Finance (Dec 10); U.S. Treasury."
+        "lean": "Goolsbee leans toward faster tightening; Barkin prefers a slower pace, with more hikes a judgment call (Reuters, Dec 11).",
+        "src": "Sources: BLS TED (Dec 8); Trading Economics import price and PPI pages; Reuters via Kitco (Dec 11)."
       }
     ]
   },
   "world": {
     "lead": {
-      "kicker": "Iran · Israel · Congress",
-      "title": "Peace signals in Washington and Jerusalem knock Brent to a four-month low",
-      "body": "<p>Oil markets got two de-escalation signals at once. The U.S. House narrowly passed a non-binding resolution opposing military action against Iran without congressional approval, and Israel's Knesset backed a minority government led by Gadi Eisenkot, seen as less hawkish than Netanyahu's. Brent fell nearly 6% Friday to about $85, its lowest since Aug. 10, according to Trading Economics.</p><p>The attacks themselves haven't stopped. The JMIC counted six Iranian strikes on ships in the Gulf of Oman in two weeks, and Qatar's December LNG shipments are running at about two-thirds of prewar levels, per Kpler (Dec. 9). The IEA said Dec. 11 that world oil supply fell 2.3 million barrels a day in November and cut its 2027 supply forecast by 1.3 million, citing tanker attacks and Ukrainian strikes on Russian refineries, yet still sees the market moving into surplus this quarter.</p>",
-      "reach": "Through oil and energy costs: Brent settled at $90.18 on Dec. 10 (Xinhua) before Friday's slide, and Europe's TTF gas price was near €78/MWh on Dec. 9, down from €104 at the end of October (Insurance Journal).",
+      "kicker": "Iran · Kuwait · Washington",
+      "title": "Iran strikes a U.S. base in Kuwait, and Friday's peace trade unravels",
+      "body": "<p>Iran's Revolutionary Guards said Monday they hit Kuwait's Ali Al Salem air base with missiles and drones, claiming to destroy a communications center used to guide U.S. drones. They called it retaliation for a U.S.-Israeli strike on Hengam Island Sunday night. Washington has not confirmed damage, no casualties were reported, and the GCC called it a dangerous escalation. It is the first reported Iranian attack on Kuwait since Nov. 26.</p><p>Washington is pushing back on Friday's de-escalation signals too. President Trump said Sunday he would likely veto a defense bill that limits offensive operations against Iran, two days after the House passed a non-binding resolution opposing military action without Congress's approval. He also said he was not happy about Houthi attacks on Saudi Arabia.</p>",
+      "reach": "Through oil: Brent settled at $84.77 on Dec. 11, its lowest since Aug. 7, then rose 1.2% to $85.88 early Monday in Asia (The National), as the war-risk premium crept back.",
       "views": [
         {
-          "who": "Arran Kennedy, Control Risks (Dec 9)",
-          "view": "He expects more Iranian attacks and says Gulf producers have few alternative ports, with Oman's constrained and exposed.",
-          "url": "https://insurancejournal.com/news/international/2026/12/09/895103.htm",
-          "src": "Insurance Journal/Bloomberg"
+          "who": "John Oh, Commonwealth Bank of Australia (Dec 14)",
+          "view": "He argues Iran has reason to escalate because the stalemate favors the U.S., sees Brent rebounding to $100–115, and expects a deal within three to six months that would then pull oil sharply lower.",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/",
+          "src": "The National"
         },
         {
-          "who": "John Evans, PVM (Dec 4)",
-          "view": "He argues supply tends to find a way around disruptions, which with rival producers' output should keep oil from triple digits next year.",
-          "url": "https://www.nst.com.my/amp/business/economy/2026/12/1591947/oil-settles-us2-barrel-lower-market-weighs-mounting-supply-and",
-          "src": "Reuters via NST"
+          "who": "Simon Mabon, Lancaster University (Dec 14)",
+          "view": "He reads the Kuwait strike as aimed at U.S. intelligence and drone operations, part of Iran's push to assert control over the Strait of Hormuz rather than simple retaliation.",
+          "url": "https://aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+          "src": "Al Jazeera"
         }
       ]
     },
     "hot": [
       {
-        "r": "Gulf of Oman / Fujairah",
-        "chg": "Dec 9: threat level raised to substantial after six attacks in two weeks; at least two ships turned away.",
+        "r": "Strait of Hormuz",
+        "chg": "Dec 13–14: Iran claims mine hits on several tankers, which CENTCOM disputes; a tanker was hit and caught fire off Limah, Oman.",
         "trend": "Escalating at sea",
         "tc": "esc",
-        "ch": "Tanker insurance, LNG flows",
-        "next": "Daily JMIC and UKMTO advisories"
+        "ch": "Tanker rates, war-risk insurance",
+        "next": "Daily UKMTO advisories"
+      },
+      {
+        "r": "Red Sea / Saudi Arabia",
+        "chg": "Dec 13: Houthis claim attacks on Jeddah port and an East-West pipeline pumping station after Dec. 11 evacuation warnings.",
+        "trend": "Escalating",
+        "tc": "esc",
+        "ch": "Saudi bypass exports, Red Sea freight",
+        "next": "G20 summit in Florida next week"
       },
       {
         "r": "Russia / Ukraine",
-        "chg": "Dec 11: IEA cites Ukrainian strikes on Russian refineries as a drag on November supply.",
-        "trend": "Escalating",
+        "chg": "Dec 13: Russia says it struck three cargo ships near Odesa; Zelenskiy counts about 1,740 Russian drones in a week.",
+        "trend": "Escalating; talks stalled",
         "tc": "esc",
-        "ch": "Diesel and refined products",
-        "next": "EIA diesel update, Dec 15"
-      },
-      {
-        "r": "Euro area",
-        "chg": "Dec 1: November flash inflation 3.7%, core 2.4%; most ECB policymakers back a December hike.",
-        "trend": "Tightening",
-        "tc": "esc",
-        "ch": "Euro, Bund yields, the dollar",
-        "next": "Final CPI and ECB, Dec 17"
+        "ch": "Black Sea freight, diesel, EU gas",
+        "next": "EIA diesel update, Dec 14"
       },
       {
         "r": "China",
-        "chg": "Dec 9: November CPI rose just 0.6%; loan prime rate held for an 18th straight month in November.",
-        "trend": "Steady",
+        "chg": "Dec 8: November exports rose 30.2% y/y; the 11-month trade surplus hit $1.16 trillion, a record pace.",
+        "trend": "Steady; exports strong",
         "tc": "std",
-        "ch": "Commodity demand, the yuan",
+        "ch": "Yuan, tariffs, metals",
         "next": "Loan prime rate, Dec 21"
       }
     ],
@@ -193,7 +187,7 @@
         "d": "2026-12-17",
         "bank": "Bank of England",
         "rate": "4.00%",
-        "exp": "TE forecast: hold at 4.00%"
+        "exp": "TE sees 4.25% by quarter-end, a hike lean"
       },
       {
         "d": "2026-12-17",
@@ -251,24 +245,20 @@
         ]
       ]
     },
-    "src": "Sources: Trading Economics (Brent, central bank and CPI pages, Dec 11); Insurance Journal/Bloomberg (Dec 9); Reuters via NST (Dec 4); Xinhua via The Star (Dec 10 settles)."
+    "src": "Sources: Al Jazeera, Gulf News, The National (Dec 14); FinanceFeeds (Brent settle Dec 11); U.S. News/Reuters (Dec 13); SCMP (Dec 8); Trading Economics central bank pages (Dec 14; PBoC and 'real' inputs Dec 11)."
   },
   "reading": {
-    "kind": "Story",
-    "who": "Barry Sternlicht",
-    "title": "The Clearance-Rack Hotelier",
-    "dek": "How a laid-off real estate analyst turned the S&L wreckage into the world's biggest hotel company, and what a rule change taught him.",
-    "body": "<p>In 1989, Barry Sternlicht, a Brown grad and ex-Wall Street arbitrage trader with a fresh Harvard MBA, was working for Chicago's JMB Realty, right up until the savings and loan crisis cost him his job. Banks were failing, property values were cratering, and the government's Resolution Trust Corporation was stuck holding apartment buildings nobody wanted. Most investors saw a wreck and ran. Sternlicht saw a clearance rack.</p><p>In 1991, at 31, he co-founded Starwood Capital with Bob Faith, backed by the Ziff and Burden families, and started scooping up RTC apartments in unglamorous markets like San Antonio and Colorado Springs. His bet: the buildings were fine; it was the sellers who were broken, and they needed cash more than a good price. Investors reportedly tripled their money in about 18 months, and Sternlicht later swapped the portfolio for roughly a fifth of Sam Zell's Equity Residential.</p><p>Then he ran the same play on hotels. Around 1994 he took control of Hotel Investors Trust, a nearly bankrupt REIT, for $5 million in cash plus nine hotels. The real prize wasn't the buildings but the plumbing: a rare, grandfathered \"paired-share\" structure that let one company both own and operate hotels with REIT tax perks. Renamed Starwood Lodging, it teamed with Goldman Sachs to buy Westin for more than half a billion dollars, went on a buying spree, and grew its market value from about $12 million to over $800 million.</p><p>The big swing came in late 1997. Hilton made an unsolicited $70-a-share offer for ITT, the owner of Sheraton. Sternlicht opened talks with a famously blunt note to ITT's CEO, then outbid Hilton for a company about seven times Starwood's size. Valued at $14.6 billion when it closed in February 1998, the deal made Starwood the world's largest hotel operator, with 650-plus hotels in over 70 countries. Under his watch, it later gave travelers the <i>W</i> brand and the Westin Heavenly Bed.</p><p>The footnote is the lesson. About six months after the ITT purchase, Congress rewrote the rules and Starwood lost the tax edge baked into its structure. The hotels kept running, but the cheap-capital advantage was gone. Sternlicht's run teaches two things at once: the best bargains come from forced sellers in a panic, and any edge handed to you by a rulebook can be taken back by the people who write it. Higher rates squeezing overleveraged owners is exactly when that playbook matters. <b>Buy the asset, not the loophole.</b></p>",
-    "quote": {
-      "text": "We have to talk.",
-      "src": "Barry Sternlicht, in his note to ITT's CEO, 1997 (via FundingUniverse company history)"
-    },
+    "kind": "Thoughts",
+    "who": "Peter Lynch",
+    "title": "Invest in What You Know (Then Actually Know It)",
+    "dek": "Peter Lynch's most famous rule is also his most misread, and a shaky market week shows why the homework part matters.",
+    "body": "<p>Peter Lynch ran Fidelity's Magellan Fund from 1977 to 1990, and in those 13 years it grew from about $18 million to more than $14 billion in assets. Along the way it averaged roughly 29% a year, nearly double the S&amp;P 500 over the same stretch. Then he wrote the playbook for regular people in <i>One Up on Wall Street</i> (1989) and <i>Beating the Street</i> (1993). His most famous idea fits on a bumper sticker: <b>invest in what you know.</b></p><p>It's also his most misunderstood. Lynch never meant: love the latte, buy the stock, take a nap. Spotting a product you love is where the research starts, not where it ends. His point was that everyday life gives regular investors an edge: you might notice a hit store or a must-have gadget before Wall Street does. Then you pop the hood and check earnings growth, the balance sheet, and whether the price already assumes a decade of perfection.</p><p>To keep himself honest, Lynch sorted stocks into six buckets: <b>slow growers</b> (mature, often dividend payers), <b>stalwarts</b> (big, steady earners), <b>fast growers</b> (smaller companies with big earnings potential, his favorite hunting ground), <b>cyclicals</b> (they rise and fall with the economy), <b>turnarounds</b> (troubled companies that might recover, or might not), and <b>asset plays</b> (sitting on something valuable the market overlooks). The label matters because each comes with different expectations. A stalwart up 30% may be done; a fast grower down 30% may be on sale, or broken.</p><p>Which brings us to this month. After the Fed's hike to a 4.00–4.25% target range, and with investors asking pointed questions about how all that AI spending gets financed, stocks slid about 3% on Dec. 10. Days like that are when Lynch's idea earns its keep. Owning an AI name because you use the chatbot daily is a fine starting point. But is it a fast grower whose earnings are actually showing up, or a cyclical riding a spending boom that could cool as borrowing gets pricier? Same hype, very different holdings.</p><p>Lynch was also famously skeptical of dodging corrections, arguing that investors lose more bracing for drops than in the drops themselves. His fix wasn't predicting the next 3% slide. It was knowing your holdings well enough that a red day reads as information, not an alarm. If you can still explain simply why you own something, sit tight. If the reason has quietly changed, that's your signal, not the price.</p>",
     "takeaways": [
-      "Forced sellers create bargains; with the 10-year near 5%, watch for distressed real estate.",
-      "Buy cash flows, not loopholes: tax or rate advantages can vanish overnight.",
-      "Patient capital wins when leveraged owners must sell, as in the RTC era."
+      "Liking a product is where research starts, not where it ends.",
+      "Label each stock (stalwart, fast grower, cyclical...) so you know what to expect.",
+      "On red days, check whether your reason changed, not just the price."
     ],
-    "src": "Read more: Wikipedia, \"Barry Sternlicht\"; FundingUniverse, \"Starwood Hotels & Resorts Worldwide, Inc. History\""
+    "src": "Read more: Peter Lynch on Wikipedia (en.wikipedia.org/wiki/Peter_Lynch); One Up on Wall Street (1989)"
   },
   "econ": [
     {
@@ -278,30 +268,36 @@
       "good": false
     },
     {
+      "n": "30-yr mortgage (Freddie Mac)",
+      "v": "7.23%",
+      "d": "Dec 10; 6.22% a year ago",
+      "good": false
+    },
+    {
       "n": "30-yr Treasury",
-      "v": "5.30%",
-      "d": "Dec 10 (Treasury)",
+      "v": "5.26%",
+      "d": "Dec 11 (Treasury)",
       "good": false
     }
   ],
   "cal": [
     {
-      "d": "2026-12-11",
-      "tag": "Fed",
-      "e": "Fed's Goolsbee, Waller and Cook speak",
+      "d": "2026-12-14",
+      "tag": "Earnings",
+      "e": "Oracle earnings",
       "act": null,
       "cons": null,
       "prior": null,
       "good": null,
-      "why": "First reads on the hike"
+      "why": "Debt-funded AI spending bellwether"
     },
     {
       "d": "2026-12-15",
       "tag": "Inflation",
-      "e": "November PPI",
+      "e": "November PPI (m/m)",
       "act": null,
-      "cons": null,
-      "prior": null,
+      "cons": "0.2%",
+      "prior": "0.3%",
       "good": null,
       "why": "Pipeline price pressure"
     },
@@ -311,9 +307,29 @@
       "e": "November retail sales",
       "act": null,
       "cons": null,
-      "prior": null,
+      "prior": "0.2%",
       "good": null,
       "why": "Holiday spending check"
+    },
+    {
+      "d": "2026-12-17",
+      "tag": "Economy",
+      "e": "Weekly jobless claims",
+      "act": null,
+      "cons": "194K",
+      "prior": "193K",
+      "good": null,
+      "why": "Layoffs still low?"
+    },
+    {
+      "d": "2026-12-17",
+      "tag": "Inflation",
+      "e": "November import prices (m/m)",
+      "act": null,
+      "cons": "−0.4%",
+      "prior": "1.1%",
+      "good": null,
+      "why": "Does cheaper oil pass through?"
     },
     {
       "d": "2026-12-17",
@@ -324,6 +340,16 @@
       "prior": null,
       "good": null,
       "why": "AI memory demand"
+    },
+    {
+      "d": "2026-12-18",
+      "tag": "Economy",
+      "e": "UMich sentiment, December final",
+      "act": null,
+      "cons": null,
+      "prior": null,
+      "good": null,
+      "why": "Inflation expectations"
     },
     {
       "d": "2026-12-23",
@@ -349,146 +375,146 @@
   "tape": [
     {
       "n": "S&P 500",
-      "v": "7,046.57",
-      "c": -2.91,
-      "ctext": "−2.9%",
-      "y": 2.32,
-      "ytext": "+2.3%",
-      "why": "Nearly 95% of members fell as AI financing worries and bets on more Fed hikes hit at once.",
-      "asof": "Dec 10"
+      "v": "7,066.17",
+      "c": 0.28,
+      "ctext": "+0.3%",
+      "y": 2.39,
+      "ytext": "+2.4%",
+      "why": "Stocks won back a sliver of Thursday's 2.9% drop as oil sank and AI stocks steadied, but still lost 3.2% on the week.",
+      "asof": "Dec 11"
     },
     {
       "n": "Dow",
-      "v": "49,148.59",
-      "c": -3.13,
-      "ctext": "−3.1%",
-      "y": 2.27,
-      "ytext": "+2.3%",
-      "why": "Blue chips lost 1,587 points, the Dow's worst day since Nov. 5, as Microsoft and Apple slid more than 3%.",
-      "asof": "Dec 10"
+      "v": "48,993.88",
+      "c": -0.31,
+      "ctext": "−0.3%",
+      "y": 0.6,
+      "ytext": "+0.6%",
+      "why": "Blue chips missed the tech-led bounce and slipped late, capping a 3.5% weekly loss, their second straight.",
+      "asof": "Dec 11"
     },
     {
       "n": "Nasdaq",
-      "v": "23,334.34",
-      "c": -3.03,
-      "ctext": "−3.0%",
-      "y": -1.35,
-      "ytext": "−1.4%",
-      "why": "Chipmakers led the slide after Nvidia warned its data center partners are struggling to secure financing, land and power.",
-      "asof": "Dec 10"
+      "v": "23,587.96",
+      "c": 1.09,
+      "ctext": "+1.1%",
+      "y": -0.03,
+      "ytext": "−0.0%",
+      "why": "Tech led the rebound as AI stocks stopped sliding after Thursday's rout over data-center financing.",
+      "asof": "Dec 11"
     },
     {
       "n": "WTI crude",
-      "v": "$81.91",
-      "c": -0.12,
-      "ctext": "−0.1%",
-      "y": 40.11,
-      "ytext": "+40.1%",
-      "why": "Crude barely moved as Gulf tanker attacks offset ample supply; it slid Friday on Iran de-escalation hopes.",
-      "asof": "Dec 10",
+      "v": "$77.20",
+      "c": -5.75,
+      "ctext": "−5.7%",
+      "y": 34.03,
+      "ytext": "+34.0%",
+      "why": "Crude fell nearly 6% on hopes the Iran war will ease after the House voted against military action without Congress's approval.",
+      "asof": "Dec 11",
       "rate": true
     },
     {
       "n": "Dollar index",
-      "v": "105.67",
-      "c": 1.0,
-      "ctext": "+1.0%",
-      "y": 6.83,
-      "ytext": "+6.8%",
-      "why": "The dollar jumped to its highest since March 2025 as the global selloff sent investors to safety.",
-      "asof": "Dec 10"
+      "v": "105.51",
+      "c": -0.15,
+      "ctext": "−0.2%",
+      "y": 7.29,
+      "ytext": "+7.3%",
+      "why": "The dollar gave back part of Thursday's safe-haven jump as stocks steadied, yet still posted a seventh straight weekly gain.",
+      "asof": "Dec 11"
     }
   ],
   "key": [
     {
       "n": "SOFR",
-      "cur": 3.91,
-      "d1m": 3,
-      "d6m": 31,
-      "d1y": -2,
-      "asof": "Dec 9"
+      "cur": 4.15,
+      "d1m": 26,
+      "d6m": 56,
+      "d1y": 25,
+      "asof": "Dec 10"
     },
     {
       "n": "2Y Treasury",
-      "cur": 4.78,
-      "d1m": 5,
-      "d6m": 65,
-      "d1y": 124,
-      "asof": "Dec 10"
+      "cur": 4.74,
+      "d1m": 1,
+      "d6m": 69,
+      "d1y": 122,
+      "asof": "Dec 11"
     },
     {
       "n": "5Y Treasury",
-      "cur": 4.78,
-      "d1m": -3,
-      "d6m": 51,
-      "d1y": 106,
-      "asof": "Dec 10"
+      "cur": 4.73,
+      "d1m": -8,
+      "d6m": 55,
+      "d1y": 101,
+      "asof": "Dec 11"
     },
     {
       "n": "10Y Treasury",
-      "cur": 4.93,
-      "d1m": -5,
-      "d6m": 38,
-      "d1y": 80,
-      "asof": "Dec 10"
+      "cur": 4.88,
+      "d1m": -10,
+      "d6m": 43,
+      "d1y": 74,
+      "asof": "Dec 11"
     }
   ],
   "rcols": [
-    "Dec 10 '26",
+    "Dec 11 '26",
     "Nov 10 '26",
-    "Jun 10 '26",
-    "Dec 10 '25"
+    "Jun 11 '26",
+    "Dec 11 '25"
   ],
   "rtab": [
     {
       "n": "2Y UST",
       "key": true,
       "v": [
-        "4.78",
+        "4.74",
         "4.73",
-        "4.13",
-        "3.54"
+        "4.05",
+        "3.52"
       ],
-      "d1m": 5,
-      "d1y": 124
+      "d1m": 1,
+      "d1y": 122
     },
     {
       "n": "5Y UST",
       "key": true,
       "v": [
-        "4.78",
+        "4.73",
         "4.81",
-        "4.27",
+        "4.18",
         "3.72"
       ],
-      "d1m": -3,
-      "d1y": 106
+      "d1m": -8,
+      "d1y": 101
     },
     {
       "n": "10Y UST",
       "key": true,
       "v": [
-        "4.93",
+        "4.88",
         "4.98",
-        "4.55",
-        "4.13"
+        "4.45",
+        "4.14"
       ],
-      "d1m": -5,
-      "d1y": 80
+      "d1m": -10,
+      "d1y": 74
     },
     {
-      "grp": "SOFR · dates Dec 9 '26 / Nov 9 '26 / Jun 9 '26 / Dec 9 '25"
+      "grp": "SOFR · dates Dec 10 '26 / Nov 10 '26 / Jun 10 '26 / Dec 10 '25"
     },
     {
       "n": "SOFR overnight",
       "v": [
-        "3.91",
-        "3.88",
-        "3.60",
-        "3.93"
+        "4.15",
+        "3.89",
+        "3.59",
+        "3.90"
       ],
-      "d1m": 3,
-      "d1y": -2
+      "d1m": 26,
+      "d1y": 25
     }
   ],
   "freight": [
@@ -498,15 +524,15 @@
       "pl": "Week",
       "pc": "−$0.188",
       "y": "+$1.621",
-      "why": "Week of Dec 7; next update Dec 15."
+      "why": "Week of Dec 7; update due Dec 14."
     },
     {
       "n": "Baltic Dry Index",
-      "v": "3,273",
+      "v": "3,247",
       "pl": "Day",
-      "pc": "−2.5%",
-      "y": "+42.7%",
-      "why": "Dec 10; capesize rates fell 4.3%."
+      "pc": "−0.8%",
+      "y": "+47.3%",
+      "why": "Dec 11; second daily decline."
     },
     {
       "n": "Drewry WCI, 40ft",
@@ -514,12 +540,12 @@
       "pl": "Week",
       "pc": "+1%",
       "y": null,
-      "why": "Dec 10; Shanghai–Rotterdam up 6%, Shanghai–LA down 3%."
+      "why": "Dec 10; Drewry expects transpacific rates to ease next week."
     }
   ],
   "also": "",
   "sport": "",
-  "foot": "Sources: NY Fed API (SOFR Dec 9; refs Nov 9, Jun 9, Dec 9 '25); U.S. Treasury CSV (2Y/5Y/10Y/30Y Dec 10; refs from series Nov 10, Jun 10, Dec 10 '25); AP via La Nación (index closes Dec 10, 2026); Xinhua via The Star (Dec 10, 2025 index closes; WTI/Brent settles Dec 10, 2026 and Dec 10, 2025); Fox Business, UPI, Yahoo Finance (market why lines, Nvidia, Nscale, Fed forecasts, Huang hearing); Trading Economics (dollar, BDI, claims, budget, CPI, Brent, central banks, G20 CPI); CBO via StockAnalysis; Finviz (Fed speakers); EIA; Drewry via DCN; BLS; NFIB, ABA Banking Journal, ABI/Epiq (deep dive); Insurance Journal/Bloomberg, Reuters via NST (World Desk); Wikipedia, FundingUniverse, Hospitality Net (Sternlicht).<br>Notes: Dollar index close 105.67 is derived from TE's Dec 11 reading (105.12, −0.55, 'partially reversing the 1% gain' of Dec 10); 1Y +6.83% is TE's Dec 11 figure. WTI why line is context from Dec 9–11 coverage, not a Dec 10 settlement wrap. CPI consensus: TE 3.8% y/y; Morningstar preview had 3.7%. No CPI chart (no 12-month y/y series fetched; Oct 2026 y/y not published). 30-year auction result left out (could not confirm the Dec 10 auction page). Sports line left out (no Vikings–Patriots final score found on a fetched page). Calendar: PPI, retail sales and PCE dates carried from prior brief; Micron date per Vista (Dec 9); FOMC minutes date per TE; no consensus/prior found for next week's releases. Deep dive Subchapter V jump partly reflects the debt-limit restoration (Nov 10). World Desk 'real': U.S. uses 4.25% vs Nov CPI 3.7%; Japan, UK, Canada, India CPI are October; Euro area Nov flash. Hotspot Israel/Congress moved into the lead.",
+  "foot": "Sources: NY Fed API (SOFR Dec 10, first print after the Dec 9 hike; Dec 11 not yet published at run time; refs Nov 10, Jun 10, Dec 10 '25); U.S. Treasury CSV (2Y/5Y/10Y/30Y Dec 11; refs from series Nov 10 [Nov 11 holiday], Jun 11, Dec 11 '25); Freddie Mac PMMS (Dec 10); AP via La Nación and Finviz (index closes Dec 11, 2026); Briefing.com/AP snippets (Dec 11, 2025 closes: S&P 6,900.99, Dow 48,703.80, Nasdaq 23,593.89); Xinhua via The Star and FinanceFeeds (WTI/Brent settles Dec 11); Rigzone/Xinhua (WTI $57.60 Dec 11, 2025); Trading Economics (dollar, BDI, central banks, import prices, PPI, claims); CNBC; TechCrunch; Kalshi; Reuters via Kitco; Schaeffer's via Finviz (calendar); EIA; Drewry via DCN; BLS TED; LMI, Colliers, C&W, Savills, Northmarq (deep dive); Al Jazeera, Gulf News, The National, U.S. News, SCMP (World Desk); Wikipedia (Lynch).<br>Notes: Dollar index close 105.51 derived from TE's Dec 14 reading (105.749, +0.2426); 1Y vs Xinhua 3pm ET print Dec 11, 2025 (98.346). Finviz showed WTI $81.58 (rejected: inconsistent with Xinhua, FinanceFeeds, and the $81.91 Dec 10 settle less $4.71). Dec 11, 2025 S&P/Dow/Nasdaq closes from search snippets (AP copies failed). Data in focus: no fresh major non-CPI release Dec 6–13, so used import prices (pipeline gauge; release older); no chart (only 10 monthly points of 2026 fetched); experts are Fed officials on the inflation outlook, not on this release specifically. UMich prelim Dec (55.7 vs 53.0, Dec 4) not used. Calendar: retail sales consensus and UMich final consensus unverified (TE rows unlabeled), left out; PCE/GDP and FOMC minutes dates carried from prior brief. CME FedWatch reading not found; Kalshi used. World Desk 'real' carried from Dec 11 (TE G20 lists failed today): U.S. 4.25% vs Nov CPI 3.7%; Japan, UK, Canada, India CPI are October. PBoC LPR carried from Dec 11 TE. Sports line left out (no 2026 Week 15 result found on a fetched page). Lynch quote left out (attribution not confirmed on a primary source). LMI warehouse capacity: 41.1 per DistributionStrategy, 41.4 per FreightWaves.",
   "series": [
     [
       "2021-10-12",
@@ -8260,14 +8286,16 @@
       4.78,
       4.78,
       4.93
+    ],
+    [
+      "2026-12-11",
+      4.74,
+      4.73,
+      4.88
     ]
   ],
   "log": {
     "dive": [
-      {
-        "d": "2026-10-19",
-        "t": "The grid is the new bottleneck"
-      },
       {
         "d": "2026-10-20",
         "t": "Warehouses are filling faster than builders can add them"
@@ -8423,14 +8451,13 @@
       {
         "d": "2026-12-11",
         "t": "Main Street is losing its nerve"
+      },
+      {
+        "d": "2026-12-14",
+        "t": "Warehouses are filling up just as money gets dearer"
       }
     ],
     "corner": [
-      {
-        "d": "2026-10-19",
-        "who": "Benjamin Graham",
-        "kind": "Reading"
-      },
       {
         "d": "2026-10-20",
         "who": "John Templeton",
@@ -8625,13 +8652,14 @@
         "d": "2026-12-11",
         "who": "Barry Sternlicht",
         "kind": "Story"
+      },
+      {
+        "d": "2026-12-14",
+        "who": "Peter Lynch",
+        "kind": "Thoughts"
       }
     ],
     "focus": [
-      {
-        "d": "2026-10-19",
-        "t": "September CPI: gasoline pushed headline inflation to 3.7%, core edged up to 2.6%"
-      },
       {
         "d": "2026-10-20",
         "t": "September PPI: producer prices jumped 1.3%, the annual rate hit 6.3%"
@@ -8787,13 +8815,13 @@
       {
         "d": "2026-12-11",
         "t": "November CPI held at 3.7% a year as gasoline fell 8.6%, while core rose to 2.9%"
+      },
+      {
+        "d": "2026-12-14",
+        "t": "Import prices rose 1.1% in October for a second straight month, up 8.8% so far this year"
       }
     ],
     "world": [
-      {
-        "d": "2026-10-19",
-        "t": "Mines in Hormuz keep the oil risk premium alive"
-      },
       {
         "d": "2026-10-20",
         "t": "Iran widens its threats from tankers to undersea cables"
@@ -8949,6 +8977,10 @@
       {
         "d": "2026-12-11",
         "t": "Peace signals in Washington and Jerusalem knock Brent to a four-month low"
+      },
+      {
+        "d": "2026-12-14",
+        "t": "Iran strikes a U.S. base in Kuwait, and Friday's peace trade unravels"
       }
     ]
   }
