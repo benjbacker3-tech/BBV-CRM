@@ -1,215 +1,246 @@
 {
-  "headline": "Stocks slid about 1% Monday on AI-spending jitters, but Oracle's cloud beat has futures up ahead of this morning's PPI, with the dollar at a 21-month high.",
-  "dateline": "Tuesday, December 15, 2026 · closes as of Mon Dec 14",
-  "ustDate": "Dec 14, 2026",
+  "headline": "Hotter-than-expected core producer prices knocked the Dow down 1.6% Tuesday, and futures now put about an 80% chance on another Fed hike in January.",
+  "dateline": "Wednesday, December 16, 2026 · closes as of Tue Dec 15",
+  "ustDate": "Dec 15, 2026",
   "rundown": [
     {
-      "tag": "Fed",
-      "h": "Governor Cook says the Fed hasn't tightened enough.",
-      "p": "Speaking Friday, Fed Governor Lisa Cook said two or three more hikes are in order, a week after the Fed lifted rates to 4.00%–4.25% on a 12-0 vote. Chicago Fed President Austan Goolsbee said inflation progress has at best stalled. Futures priced about a 74% chance of a January 26–27 hike, so floating-rate borrowers should plan for higher, not lower, costs.",
-      "url": "https://247wallst.com/investing/2026/12/12/we-havent-done-enough-feds-lisa-cook-wants-more-rate-hikes/",
-      "src": "24/7 Wall St."
-    },
-    {
-      "tag": "Rates",
-      "h": "Wall Street now argues over two hikes or three.",
-      "p": "Morgan Stanley and the Wells Fargo Investment Institute expect three more quarter-point hikes, taking the Fed to 4.75%–5.00%. BofA, Deutsche, JPMorgan, Nomura, UBS and Barclays see about two, to 4.50%–4.75%, while Goldman and Citi expect fewer and possibly cuts later. The spread between those camps is roughly the gap between a 2027 refinance that pencils and one that doesn't.",
-      "url": "https://finimize.com/content/wall-street-sees-the-fed-back-in-hike-mode-in-2027",
-      "src": "Finimize"
-    },
-    {
       "tag": "Earnings",
-      "h": "Oracle's cloud doubled, and the AI trade exhaled.",
-      "p": "Oracle said after Monday's close that cloud infrastructure revenue more than doubled to about $10 billion, beating the roughly $9.06 billion analysts expected; shares rose as much as 7% after hours. Micron and Nike report Thursday and Lennar Wednesday, with Micron expected to earn $38.28 a share on $61.83 billion of revenue. Together they test AI demand, the consumer and housing.",
-      "url": "https://tradingeconomics.com/united-states/stock-market",
-      "src": "Trading Economics; Newsquawk"
+      "h": "Oracle soared, but so did its spending bill.",
+      "p": "Oracle jumped about 10% Tuesday after fiscal second-quarter adjusted EPS of $2.04 topped the $1.89 expected and cloud revenue grew 80%. The catch: capital spending hit about $30.8 billion, up 156% from a year earlier, and free cash flow was negative $24.4 billion. The AI build-out is now being financed, not just funded from cash flow.",
+      "url": "https://www.cnbc.com/2026/12/15/oracle-earnings-beat-estimates-analyst-price-targets.html",
+      "src": "CNBC; TradingKey"
     },
     {
-      "tag": "Banks",
-      "h": "Bank stocks have slipped into a bear market.",
-      "p": "The S&P 500 bank index fell 0.8% on Dec. 11 and stood 20.6% below its mid-August record, Reuters reported. Higher short rates help deposit margins, but they also squeeze the borrowers banks lend to, from commercial real estate to small business. A falling bank index usually shows up later as tighter loan terms and smaller check sizes.",
-      "url": "https://gvwire.com/2026/12/11/us-stocks-end-mostly-higher-and-bonds-gain-as-oil-drops/",
-      "src": "Reuters via GV Wire"
+      "tag": "Economy",
+      "h": "New York factories had their best month in a while.",
+      "p": "The Empire State manufacturing index jumped to 15.9 in December from 7.8, well above the 10.0 expected, and has been positive nine months running. Employment rose to 25.0. But prices paid leapt to 58.0 from 45.9, so the factory rebound is arriving with more cost pressure, not less.",
+      "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/15/empire-state-manufacturing-survey-december-2026",
+      "src": "Advisor Perspectives"
     },
     {
       "tag": "Credit",
-      "h": "Private credit's exit door stays narrow.",
-      "p": "Cliffwater's roughly $30 billion Corporate Lending Fund capped withdrawals for a fourth straight quarter, buying back 5% of shares against requests of about 15%, so sellers got about a third of what they asked for. S&P cut the fund's rating to A−, citing higher leverage. The industry is about $1.8 trillion, and liquidity in it is proving conditional.",
-      "url": "https://stockanalysis.com/news/cliffwater-caps-fund-withdrawals-q4-2026/",
-      "src": "StockAnalysis (Dec 3)"
+      "h": "Junk bond spreads are quietly widening.",
+      "p": "High-yield spreads widened 21 basis points in the week to Dec. 10, to 376 bp, about 56 bp wider than in mid-November; investment-grade spreads edged out to 97 bp. Wider spreads mean riskier borrowers pay more on top of already higher Treasury yields, which is how Fed hikes reach leveraged balance sheets.",
+      "url": "https://thevitoreport.substack.com/p/last-week-in-review-fixed-income-3ae",
+      "src": "The Vito Report (Dec 13)"
+    },
+    {
+      "tag": "Rates",
+      "h": "Buyers still showed up for long Treasuries.",
+      "p": "Last week's $39 billion 10-year reopening priced at 4.977% with a 2.64 bid-to-cover and 73.4% taken by indirect bidders, a proxy for foreign demand. The $22 billion 30-year sold at 5.300%, with cover improving to 2.57 from 2.36 in November. Solid auctions help keep a lid on long-term borrowing costs even as the Fed hikes.",
+      "url": "https://thevitoreport.substack.com/p/last-week-in-review-fixed-income-3ae",
+      "src": "The Vito Report (Dec 13)"
+    },
+    {
+      "tag": "Fed",
+      "h": "The Cook removal hearing happened without Cook.",
+      "p": "A White House panel held its closed-door hearing Monday on removing Fed Governor Lisa Cook; she declined to take part unless Kevin Hassett left the panel. The panel's own letter said there is no active Justice Department criminal investigation of her, which her lawyer says leaves no legal cause for removal. No decision has been reported, but Fed independence is now a live market risk.",
+      "url": "https://www.washingtonpost.com/business/2026/12/14/lisa-cook-criminal-investigation-not-active-white-house-panel-says/",
+      "src": "Washington Post"
+    },
+    {
+      "tag": "Earnings",
+      "h": "Homebuilders, chips and sneakers report this week.",
+      "p": "Lennar reports after Wednesday's close; a year ago its fourth-quarter adjusted EPS of $2.03 missed estimates as its average sales price fell to $386,000. Micron and Nike follow Thursday after the bell, with Micron having guided to about $61.5 billion of revenue. Together they test housing, AI demand and the consumer.",
+      "url": "https://stockmarketmoods.substack.com/p/week-ahead-oracle-micron-ppi-fed-hike",
+      "src": "Stockmarketmoods; Lennar"
     }
   ],
   "dive": {
-    "kicker": "CRE debt",
-    "title": "The CRE maturity wall isn't shrinking. It's getting older.",
-    "dek": "CMBS delinquencies are easing on office cures, but the special-servicing backlog is aging and most of December's maturing loans can't refinance at today's rates.",
-    "body": "<p>The headline numbers look like healing. Trepp's CMBS delinquency rate fell 14 basis points to <b>7.73%</b> in November, the second straight drop since September's 8.02% peak, per CRE Daily. Most of the improvement came from office, where delinquency fell 46 basis points to 11.87% as loans were cured or resolved. But stress is moving rather than leaving: multifamily delinquency rose to 8.25% and retail to 7.39%.</p><p>The bigger story is age. Trepp counted $71.2 billion in special servicing as of October, and <b>42.7%</b> of it had been there at least two years, up from 34.2% a year earlier. Liquidations made up 23.3% of the balance resolved in 2026, the highest share since 2022, with a median of 31 months to get there. Servicers are running out of extend-and-pretend road and starting to sell.</p><p>Rates are the problem. Of the <b>$4.88 billion</b> of CMBS hitting hard maturity in December, Trepp says 58.7% of the balance can't refinance at its current size, and closing that gap would take about $829 million of new equity. Only 28% to 40% of the September through November maturity cohorts had paid off by November's remittance. With the Fed hiking on Dec. 9 and the 10-year near 4.9%, that refinance math worsened this month, not improved. KBRA's count, which covers a different pool, put November delinquency at 7.8%, up slightly, and its office distress rate up 82 basis points from a year earlier.</p><p>Industrial is the clear exception, with delinquency of 1.07% and special servicing around 1.25%. For owners and lenders, the lesson is that the wall is now a slow grind: fewer defaults per month, but longer workouts, more forced sales, and more equity needed to roll a loan. What would change it is a sustained drop in long rates, which the Fed's guidance doesn't promise.</p>",
+    "kicker": "Power costs",
+    "title": "Cheap gas, expensive grid",
+    "dek": "Natural gas is getting cheaper, but the cost of keeping enough power plants on standby is climbing fast, and industrial users feel it most.",
+    "body": [
+      "<p>Here's a puzzle for anyone paying an industrial power bill: natural gas, the fuel that sets most U.S. electricity prices, is expected to get cheaper. The EIA's December outlook puts Henry Hub at $3.42 per MMBtu on average in 2026 and $2.91 in 2027. Yet delivered power keeps getting pricier. The U.S. industrial retail price was 9.52 cents per kWh in September, up about 7% from 8.90 cents a year earlier, faster than commercial or residential rates.</p>",
+      "<p>The answer is mostly <b>capacity</b>: what grids pay generators to be available at peak. In PJM, the biggest U.S. grid, stretching from New Jersey to Illinois, the market monitor says total wholesale cost ran $111.61 per MWh in January–September 2026, up 40.9% from a year earlier, while load rose only 3.4%. The capacity piece jumped 81%, to $19.42 per MWh. Data centers are the swing factor: the monitor estimates that without their load in the capacity market, the total would have been $101.66, meaning they added about $9.95 per MWh for everyone else.</p>",
+      "<p>That cost is locked in years ahead. PJM's 2026/27 and 2027/28 capacity auctions both cleared at the regulatory cap; the 2027/28 price, $333.44 per MW-day, takes effect June 1, 2027. The EIA says PJM's winter wholesale price is about $93 per MWh, the highest of any hub, against roughly $40 elsewhere. Demand-based charges also hit one-shift plants harder per unit than round-the-clock users, because they are set by peak use.</p>",
+      "<p>For owners of industrial and outdoor storage sites, power is turning from a utility line into a leasing issue: tenants weigh occupancy cost, and sites with cheap, available power command a premium. What would change the picture: new generation clearing faster, FERC changing how data-center load is counted, or AI demand cooling.</p>"
+    ],
     "table": {
-      "cap": "Trepp CMBS, November 2026",
+      "cap": "PJM wholesale cost, Jan–Sep ($/MWh)",
       "cols": [
-        "Sector",
-        "Delinquency",
-        "Special servicing"
+        "Component",
+        "2025",
+        "2026",
+        "Change"
       ],
       "rows": [
         [
-          "Office",
-          "11.87%",
-          "16.47%"
+          "Energy",
+          "$48.47",
+          "$70.89",
+          "+46.3%"
         ],
         [
-          "Multifamily",
-          "8.25%",
-          "9.31%"
+          "Capacity",
+          "$10.72",
+          "$19.42",
+          "+81.1%"
         ],
         [
-          "Retail",
-          "7.39%",
-          "14.04%"
+          "Transmission",
+          "$18.32",
+          "$19.16",
+          "+4.6%"
         ],
         [
-          "Lodging",
-          "5.94%",
-          "9.98%"
-        ],
-        [
-          "Industrial",
-          "1.07%",
-          "~1.25%"
-        ],
-        [
-          "All CMBS",
-          "7.73%",
-          "11.65%"
+          "Total cost ($B)",
+          "$48.60B",
+          "$70.81B",
+          "+45.7%"
         ]
       ]
     },
     "watch": [
-      "Early January: Trepp's December delinquency report, the first read on December maturities",
-      "Mid-January: Trepp and KBRA December special-servicing and distress data",
-      "Jan. 26–27: FOMC decision and its pull on the 10-year"
+      "Dec 17: responses due on consumer advocates' FERC complaint over data-center load",
+      "Dec 22: PJM 2029/30 capacity auction results",
+      "Jan 12: EIA's next Short-Term Energy Outlook"
     ],
-    "src": "Sources: Trepp via CRE Daily (Nov 25, Dec 1, Dec 2, Dec 10, 2026); KBRA (Dec 1, 2026)."
+    "src": "Sources: PJM Independent Market Monitor (Oct 28, 2026); EIA Electric Power Monthly (Nov 24) and STEO (Dec 8); Environment+Energy Leader (Dec 7–10); Utility Dive."
   },
   "focus": {
     "items": [
       {
-        "tag": "Labor",
-        "title": "Q3 unit labor costs were revised to a 2.0% drop as productivity jumped 4.9%, the fastest since 2020",
-        "rel": "Productivity and costs, Q3 2026 (revised)",
-        "act": "-2.0%",
-        "cons": "-1.5%",
-        "prior": "-0.7%",
-        "good": true,
+        "tag": "Inflation",
+        "title": "November producer prices slowed to 5.7% a year on an energy drop, while core rose 0.4% for a second month",
+        "rel": "PPI final demand, Nov 2026",
+        "act": "5.7%",
+        "cons": "5.9%",
+        "prior": "6.3%",
+        "good": null,
         "chart": {
-          "t": "Nonfarm business unit labor costs, annualized q/q %",
+          "t": "PPI final demand, % change from a year earlier",
           "unit": "%",
           "pts": [
             [
-              "Q1 '24",
+              "Oct '25",
+              2.8
+            ],
+            [
+              "Nov '25",
+              3.1
+            ],
+            [
+              "Dec '25",
+              3.1
+            ],
+            [
+              "Jan '26",
+              3.1
+            ],
+            [
+              "Feb '26",
+              3.4
+            ],
+            [
+              "Mar '26",
               4.3
             ],
             [
-              "Q2 '24",
-              0.8
+              "Apr '26",
+              5.7
             ],
             [
-              "Q3 '24",
-              1.0
+              "May '26",
+              5.9
             ],
             [
-              "Q4 '24",
-              1.8
+              "Jun '26",
+              5.6
             ],
             [
-              "Q1 '25",
-              5.2
+              "Jul '26",
+              4.9
             ],
             [
-              "Q2 '25",
-              -1.1
+              "Aug '26",
+              5.5
             ],
             [
-              "Q3 '25",
-              0.1
+              "Sep '26",
+              6.3
             ],
             [
-              "Q4 '25",
-              4.7
+              "Oct '26",
+              6.3
             ],
             [
-              "Q1 '26",
-              3.7
-            ],
-            [
-              "Q2 '26",
-              0.9
-            ],
-            [
-              "Q3 '26",
-              -2.0
+              "Nov '26",
+              5.7
             ]
           ],
-          "src": "Source: BLS Productivity and Costs, Table 2 (Dec 8, 2026)"
+          "src": "Source: BLS via FRED (PPIFID, not seasonally adjusted), y/y computed"
         },
-        "body": "<p>Nonfarm business unit labor costs fell at a 2.0% annual rate in the third quarter, the BLS said Dec. 8, revised from a first estimate of −0.7% and below the −1.5% consensus tracked by Trading Economics. Productivity was revised up to 4.9% from 3.6%, above the roughly 4.5% Reuters-polled economists expected and the fastest since 2020. Output grew 4.9% while hours were flat.</p><p>Hourly compensation rose 2.8%, and real hourly compensation 1.0%. Over the past year, unit labor costs are up 1.8% and productivity 2.4%. Manufacturing went the other way: productivity was revised to −0.5% and unit labor costs to +4.1% (+5.2% from a year earlier). Labor's share of output fell to 52.7%, the lowest since records began in 1947, while nonfinancial corporate unit profits rose 16.9% in the quarter.</p><p>The revision matches last month's upgrade of Q3 GDP growth to 4.3%. Reuters reported that it supports the view among economists and policymakers that the job market is not a source of inflation. The Fed still hiked the next day.</p>",
-        "src": "Sources: BLS (Dec 8, 2026); Trading Economics; Reuters via StockAnalysis (Dec 8)."
+        "body": [
+          "<p>Final-demand producer prices fell 0.1% in November, the first monthly decline in five months, and the annual rate eased to 5.7% from 6.3%, below the 5.9% forecast. Core prices excluding food, energy and trade services rose 0.4% for a second month, and their annual rate edged up to 4.9% from 4.8%.</p>",
+          "<p>Energy did the work: final-demand energy prices fell 6.8% and goods 1.4%, while services rose 0.5%, trade margins 0.8% and transportation and warehousing 0.9%. Upstream pressure remains high: processed intermediate goods were up 14.1% from a year earlier and intermediate services 7.5%. A year ago the headline rate was 3.1%.</p>",
+          "<p>Stocks fell after the release, with the firm core reading cited as reviving rate-hike fears.</p>"
+        ],
+        "experts": [
+          {
+            "who": "Ben Ayers, senior economist, Nationwide",
+            "view": "Inflation is ending 2026 running too hot for many Fed officials, and he expects two more hikes early next year.",
+            "url": "https://www.ttnews.com/articles/ppi-november%202026",
+            "src": "AP via Transport Topics (Dec 15)"
+          }
+        ],
+        "src": "Sources: BLS PPI release (Dec 15); Trading Economics; FRED; AP via Transport Topics."
       }
     ]
   },
   "world": {
     "lead": {
-      "kicker": "Iran · Kuwait · Hormuz",
-      "title": "The strikes keep coming, and oil keeps shrugging",
-      "body": "<p>The weekend's exchange kept going Monday. After a U.S. strike on a telecoms tower on Iran's Hengam Island late Sunday, the Revolutionary Guards said they hit a U.S. drone command center at Kuwait's Ali Al Salem air base; a U.S. official told Fox every drone was intercepted. Kuwait called it a violation of its sovereignty and invoked the UN Charter's self-defense article. Early Monday, a tanker leaving Hormuz was hit by an unknown projectile and caught fire off Limah, Oman, UKMTO reported.</p><p>Tehran's top security official, Mohsen Rezaei, said Iran is no longer optimistic about talks. President Trump, at the G20 in Miami, said he wants a deal but warned the U.S. could go back on the offensive. There is still no ceasefire or formal negotiation, and the U.S. blockade of Iranian ports continues.</p>",
-      "reach": "Through oil and shipping: Brent settled at $84.78 on Dec. 14, barely above Friday's four-month low, as expectations of a 2027 surplus outweighed the attacks; the risk is showing up in tanker routes and insurance instead.",
+      "kicker": "Iran · Strait of Hormuz",
+      "title": "Iran vows to break the U.S. blockade as Trump talks of finishing the war",
+      "body": "<p>Iran's top security official, Mohsen Rezaei, said Wednesday that steps to break the U.S. naval blockade of Iranian ports are already under way, and that forces have orders to target U.S. warships that come close, though Iran would not act hastily, AP reported. At the Miami G20 on Tuesday, President Trump said that sometimes you have to go to war to end a war, after saying a day earlier the U.S. may go on the offensive. Regional efforts toward a deal have stalled.</p><p>The attacks have not stopped: a tanker was set ablaze off Limah, Oman, on Dec. 14, Iran claimed a sixth mine strike that day, and Saudi Arabia intercepted another Houthi missile aimed at Riyadh. Yet traders are looking past them to a supply glut next year.</p>",
+      "reach": "Oil and shipping: Brent's February contract fell 1.9% to $83.17 on Dec. 15, a four-month low, and tanker rates on the Gulf of Oman–China route slid to a three-month low.",
       "views": [
         {
-          "who": "Mohsen Rezaei, Iran's Supreme National Security Council (Dec 14)",
-          "view": "He said Tehran no longer expects much from talks, will hold to its conditions including an end to the blockade, and will strike any base hosting aircraft used against Iran.",
-          "url": "https://www.foxnews.com/world/us-fends-iran-strike-american-forces-kuwait-dawn-hengam-island-attack",
-          "src": "Fox News"
+          "who": "Fawad Razaqzada, Forex.com",
+          "view": "Traders are stripping the geopolitical premium out of oil, with the muted response to tanker fires showing the focus has shifted to excess supply in 2027.",
+          "url": "https://www.rigzone.com/news/wire/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article/",
+          "src": "Rigzone/Bloomberg (Dec 15)"
         },
         {
-          "who": "Tamas Varga, PVM Oil Associates (Dec 14)",
-          "view": "He argued that with the conflict and attacks on energy infrastructure still ongoing, a risk premium in oil remains justified despite the surplus talk.",
-          "url": "https://gvwire.com/2026/12/14/oil-rebounds-from-4-month-lows-on-continued-attacks-in-middle-east/",
-          "src": "Reuters via GV Wire"
+          "who": "Scott Shelton, TP ICAP",
+          "view": "The physical oil market looks its weakest in months, pointing to the narrowest Brent prompt spread since August.",
+          "url": "https://www.rigzone.com/news/wire/oil_slides_as_glut_fears_eclipse_tanker_attacks-15-dec-2026-185322-article/",
+          "src": "Rigzone/Bloomberg (Dec 15)"
         }
       ]
     },
     "hot": [
       {
-        "r": "Strait of Hormuz",
-        "chg": "Dec 13–14: tanker set ablaze off Limah, Oman; dhow attacked near Khasab; Iran claims a sixth mine strike, which CENTCOM disputes.",
-        "trend": "Escalating at sea",
+        "r": "Iran / Hormuz",
+        "chg": "Dec 14: tanker ablaze off Oman, sixth mine strike claimed; Dec 16: Iran says moves to break U.S. blockade under way.",
+        "trend": "Escalating",
         "tc": "esc",
-        "ch": "Tanker rates, war-risk insurance",
+        "ch": "Crude, tankers, war-risk insurance",
         "next": "Daily UKMTO advisories"
       },
       {
         "r": "Kuwait / U.S. bases",
-        "chg": "Dec 14: IRGC claims Ali Al Salem strike after U.S. Hengam raid; Kuwait invokes self-defense; GCC condemns.",
+        "chg": "Dec 14: IRGC claims drone strike on Ali Al Salem after U.S. Hengam raid; U.S. says it intercepted the attack.",
         "trend": "Escalating",
         "tc": "esc",
-        "ch": "Oil premium, haven Treasuries",
-        "next": "Trump's defense-bill veto decision"
+        "ch": "Gulf risk premium",
+        "next": "Further IRGC claims"
       },
       {
-        "r": "Yemen / Saudi Arabia",
-        "chg": "Dec 14: coalition intercepts a Houthi missile aimed at Riyadh, after weekend claims on Jeddah port and a pipeline station.",
+        "r": "Saudi Arabia / Yemen",
+        "chg": "Dec 15–16: Saudis down a missile and three drones, then a cruise missile aimed at Riyadh.",
         "trend": "Escalating",
         "tc": "esc",
-        "ch": "Red Sea freight, Saudi exports",
+        "ch": "Saudi exports, Red Sea shipping",
         "next": "Further Houthi strike claims"
       },
       {
         "r": "Russia / Ukraine",
-        "chg": "Dec 14: Ukraine on the agenda at Trump's Miami G20; no new talks round announced.",
+        "chg": "Dec 14–15: Ukraine discussed at Miami G20; no breakthrough or communiqué reported.",
         "trend": "Steady; talks stalled",
         "tc": "std",
-        "ch": "European gas, Black Sea freight",
-        "next": "G20 summit wrap, Dec 15"
+        "ch": "European gas, euro",
+        "next": "New talks round, undated"
       }
     ],
     "cb": [
@@ -217,7 +248,7 @@
         "d": "2026-12-17",
         "bank": "European Central Bank",
         "rate": "2.65% (refi)",
-        "exp": "25 bp hike to 2.90% expected"
+        "exp": "Consensus: 25 bp hike to 2.90%"
       },
       {
         "d": "2026-12-17",
@@ -229,7 +260,7 @@
         "d": "2026-12-17",
         "bank": "Banxico",
         "rate": "6.25%",
-        "exp": "Consensus: hold"
+        "exp": "Hold expected"
       },
       {
         "d": "2026-12-18",
@@ -281,24 +312,30 @@
         ]
       ]
     },
-    "src": "Sources: Fox News, Gulf News, AP via KSAT (Dec 14–15); Reuters via GV Wire (Dec 14); Trading Economics central bank and CPI pages (Dec 15; PBoC LPR from Dec 11)."
+    "src": "Sources: AP via KSAT (Dec 16); Gulf News (Dec 14–15); Fox News; Rigzone/Bloomberg (Dec 15); Trading Economics country interest-rate and CPI pages."
   },
   "reading": {
-    "kind": "Reading",
-    "who": "John Templeton",
-    "title": "Templeton's 16 Rules for Investment Success",
-    "dek": "Writing in 1993, the great contrarian boiled fifty years of investing into sixteen plain rules, and most of them are about keeping your nerve.",
-    "body": "<p>In 1993, after half a century of managing money, Sir John Templeton set out his investing creed in a short article for <i>World Monitor</i>, the Christian Science Monitor's monthly magazine. Templeton (1912–2008), a Tennessee native, Yale graduate and Rhodes Scholar, was by then the model contrarian. In 1939 he had told his broker to buy 100 shares of every NYSE-listed stock trading below a dollar. Of the 104 companies, 37 were bankrupt, and the basket still repaid him many times over. He founded the Templeton Growth Fund in 1954 and was knighted in 1987.</p><p>The <b>16 Rules for Investment Success</b> open with arithmetic, not stock tips. Rule one is to aim for the maximum <i>real</i> return, after taxes and inflation. He warns against loading up on fixed income and shows that 4% inflation cuts the buying power of $100,000 to about $68,000 in a decade. Rule two is to invest rather than trade, because hopping in and out turns the market into a casino. Rule three is to stay flexible: no asset class is always best, and sometimes cash is right because it lets you strike when bargains appear.</p><p>Rules four to six are the heart of the piece. Buying low sounds obvious, he concedes, but prices bottom when investors are discouraged, and most people wait for analysts to agree on a rosy outlook before buying. By then the bargain has gone. He tells readers to hunt for bargains among <i>quality</i> companies and to buy value rather than market trends or the economic outlook. Individual stocks can rise in bear markets, he notes, and the market and the economy do not always move together.</p><p>The middle rules are about temperament. Diversify by industry, risk and country. Do your homework or hire someone who will. Watch your holdings closely, since no bull or bear market lasts forever. Rule ten, don't panic, gives a simple test after a crash: if you would buy your stocks at today's prices, sell only to swap into something cheaper. Rule eleven names one of the costliest mistakes, assuming a familiar setup is unprecedented. Another rule, reflecting his faith, suggests starting with a prayer to think more clearly.</p><p>The list ends with a warning against being fearful or negative too often. Some of the 1993 data has aged, and the reprint says so, but the principles still hold. You can read the full essay free as a short PDF on Franklin Templeton's website.</p>",
+    "kind": "Story",
+    "who": "Sam Zell",
+    "title": "The Grave Dancer Who Knew When to Leave the Party",
+    "dek": "Sam Zell got rich buying real estate nobody wanted, then sold his office empire to Blackstone just before the music stopped.",
+    "body": [
+      "Every real estate cycle produces two kinds of people: those stuck holding buildings bought at the top, and those waiting to buy them at the bottom. Sam Zell built a multibillion-dollar fortune by being the second kind, and then pulled off his most famous trade by handing a trophy portfolio to the first.",
+      "Zell got his start at the University of Michigan, managing a small apartment building in exchange for room and board. He earned a law degree there too, then lasted roughly a week as a practicing lawyer. With partner Robert Lurie, he went shopping for properties owned by developers squeezed by high interest rates, and he kept buying straight through the mid-1970s recession. Earlier, in 1969, he had picked up Arlington Towers in Reno for $9 million with backing from Jay Pritzker. He laid out the playbook in an essay titled <i>The Grave Dancer</i>, a guide to reviving properties everyone else had written off. The nickname followed him for life.",
+      "The idea is easy to describe and hard to execute: when credit dries up and sellers are forced, price beats prestige. It was patience more than genius: he waited for distress instead of chasing growth. After the savings and loan crisis, Zell went on another buying spree. In the early 1990s, with commercial property deeply out of favor, he pushed big institutions to pool money into it, helping shape the modern REIT, which his firm says is now a more than $4 trillion industry.",
+      "Then came the mirror image. In 2007, with credit cheap and buyers eager, Zell sold Equity Office, the office-tower company he had spent three decades assembling, to Blackstone for about $39 billion. It was the largest private equity deal on record at the time, and Zell personally netted roughly $1 billion. Plenty of investors know how to buy cheap; far fewer know when to sell dear, especially their own crown jewel. Blackstone sold off the portfolio in pieces, and within months the credit crisis arrived. <b>The grave dancer had sold into a party, not a funeral.</b>",
+      "He wasn't infallible. Later that same year he took control of Tribune Co. in a leveraged buyout, and the newspaper company filed for bankruptcy in December 2008, a reminder that too much debt can bury even a seasoned grave dancer. Zell died in May 2023 at 81. His enduring lesson for today's market: be the buyer when others must sell, and the seller when everyone wants in."
+    ],
     "quote": {
-      "text": "The time to sell is before the crash, not after.",
-      "src": "John Templeton, 16 Rules for Investment Success (1993)"
+      "text": "I'm a professional opportunist.",
+      "src": "Sam Zell, to the Associated Press"
     },
     "takeaways": [
-      "Bonds near 4.9% look safe, but Templeton judged returns after inflation and tax.",
-      "Two down weeks and an oil shock: ask whether you'd buy your holdings today.",
-      "Buy value, not the Fed outlook; stocks and the economy often move apart."
+      "The CRE maturity wall will create forced sellers; patient capital gets paid for waiting.",
+      "With the Fed hiking and the 10Y near 4.84%, leverage cuts both ways. Ask Tribune.",
+      "Selling into strength feels wrong in the moment; Zell's 2007 exit shows why it works."
     ],
-    "src": "Read more: \"16 Rules for Investment Success\" by Sir John Templeton, free PDF at franklintempleton.com (TL-R16); Wikipedia (John Templeton)"
+    "src": "Read more: Wikipedia's Sam Zell entry; the Associated Press obituary via PBS NewsHour (May 18, 2023)."
   },
   "econ": [
     {
@@ -316,21 +353,11 @@
     {
       "n": "30-yr Treasury",
       "v": "5.24%",
-      "d": "Dec 14 (Treasury)",
+      "d": "Dec 15 (Treasury)",
       "good": false
     }
   ],
   "cal": [
-    {
-      "d": "2026-12-15",
-      "tag": "Inflation",
-      "e": "November PPI, core (m/m)",
-      "act": null,
-      "cons": "0.2%",
-      "prior": "0.3%",
-      "good": null,
-      "why": "Pipeline price pressure"
-    },
     {
       "d": "2026-12-16",
       "tag": "Economy",
@@ -344,22 +371,22 @@
     {
       "d": "2026-12-16",
       "tag": "Economy",
+      "e": "November industrial production",
+      "act": null,
+      "cons": null,
+      "prior": null,
+      "good": null,
+      "why": "Factory output after strong surveys"
+    },
+    {
+      "d": "2026-12-16",
+      "tag": "Economy",
       "e": "December flash PMIs",
       "act": null,
       "cons": null,
       "prior": null,
       "good": null,
       "why": "First read on December activity"
-    },
-    {
-      "d": "2026-12-16",
-      "tag": "Earnings",
-      "e": "Lennar earnings",
-      "act": null,
-      "cons": null,
-      "prior": null,
-      "good": null,
-      "why": "Homebuilder margins and incentives"
     },
     {
       "d": "2026-12-17",
@@ -373,13 +400,13 @@
     },
     {
       "d": "2026-12-17",
-      "tag": "Earnings",
-      "e": "Micron and Nike earnings",
+      "tag": "Labor",
+      "e": "Weekly jobless claims",
       "act": null,
       "cons": null,
       "prior": null,
       "good": null,
-      "why": "AI memory demand; consumer"
+      "why": "Layoffs after November's payroll drop"
     },
     {
       "d": "2026-12-18",
@@ -402,16 +429,6 @@
       "why": "The Fed's preferred inflation gauge"
     },
     {
-      "d": "2026-12-30",
-      "tag": "Fed",
-      "e": "FOMC minutes (Dec 8–9 meeting)",
-      "act": null,
-      "cons": null,
-      "prior": null,
-      "good": null,
-      "why": "How many officials want faster hikes"
-    },
-    {
       "d": "2027-01-05",
       "tag": "Labor",
       "e": "November JOLTS job openings",
@@ -425,143 +442,143 @@
   "tape": [
     {
       "n": "S&P 500",
-      "v": "6,984.58",
-      "c": -1.15,
-      "ctext": "−1.2%",
-      "y": 2.3,
-      "ytext": "+2.3%",
-      "why": "An early rally faded as investors dumped AI names over spending worries ahead of Oracle and Micron results.",
-      "asof": "Dec 14"
+      "v": "6,893.46",
+      "c": -1.3,
+      "ctext": "−1.3%",
+      "y": 1.13,
+      "ytext": "+1.1%",
+      "why": "Rate-hike fears returned after November's producer-price report, outweighing the lift from Oracle's results.",
+      "asof": "Dec 15"
     },
     {
       "n": "Dow",
-      "v": "48,499.55",
-      "c": -1.01,
-      "ctext": "−1.0%",
-      "y": 0.09,
-      "ytext": "+0.1%",
-      "why": "Boeing fell 5.4% and banks and energy lagged, pulling blue chips down nearly 500 points.",
-      "asof": "Dec 14"
+      "v": "47,713.51",
+      "c": -1.62,
+      "ctext": "−1.6%",
+      "y": -1.45,
+      "ytext": "−1.5%",
+      "why": "Blue chips fell nearly 800 points as rate-sensitive stocks sold off on hike worries.",
+      "asof": "Dec 15"
     },
     {
       "n": "Nasdaq",
-      "v": "23,308.75",
-      "c": -1.18,
-      "ctext": "−1.2%",
-      "y": 0.49,
-      "ytext": "+0.5%",
-      "why": "Meta fell 4%, Nvidia 3.1% and Microsoft 2.7% as money rotated from AI stocks into bonds.",
-      "asof": "Dec 14"
+      "v": "23,106.43",
+      "c": -0.87,
+      "ctext": "−0.9%",
+      "y": 0.21,
+      "ytext": "+0.2%",
+      "why": "Chipmakers slid as Nvidia fell 3.6% on new export curbs, though tech-heavy losses were milder than the Dow's.",
+      "asof": "Dec 15"
     },
     {
       "n": "WTI crude",
-      "v": "$77.52",
-      "c": 0.41,
-      "ctext": "+0.4%",
-      "y": 34.96,
-      "ytext": "+35.0%",
-      "why": "Edged off Friday's four-month low as Gulf tanker attacks offset forecasts of a 2027 supply surplus.",
-      "asof": "Dec 14",
+      "v": "$76.08",
+      "c": -1.86,
+      "ctext": "−1.9%",
+      "y": 33.9,
+      "ytext": "+33.9%",
+      "why": "Fell to its lowest close since early August as 2027 surplus forecasts outweighed Gulf tanker attacks.",
+      "asof": "Dec 15",
       "rate": true
     },
     {
       "n": "Dollar index",
-      "v": "105.92",
-      "c": 0.39,
-      "ctext": "+0.4%",
-      "y": 8.09,
-      "ytext": "+8.1%",
-      "why": "Bets on a January Fed hike pushed the dollar to its highest since March 2025.",
-      "asof": "Dec 14"
+      "v": "105.72",
+      "c": -0.19,
+      "ctext": "−0.2%",
+      "y": 7.54,
+      "ytext": "+7.5%",
+      "why": "Eased after an eight-week rally, slipping from Monday's 21-month high.",
+      "asof": "Dec 15"
     }
   ],
   "key": [
     {
       "n": "SOFR",
-      "cur": 4.13,
+      "cur": 4.14,
       "d1m": 24,
-      "d6m": 53,
+      "d6m": 49,
       "d1y": 47,
-      "asof": "Dec 11"
+      "asof": "Dec 14"
     },
     {
       "n": "2Y Treasury",
-      "cur": 4.72,
-      "d1m": -16,
-      "d6m": 63,
-      "d1y": 120,
-      "asof": "Dec 14"
+      "cur": 4.67,
+      "d1m": -21,
+      "d6m": 60,
+      "d1y": 116,
+      "asof": "Dec 15"
     },
     {
       "n": "5Y Treasury",
-      "cur": 4.7,
-      "d1m": -28,
-      "d6m": 49,
-      "d1y": 95,
-      "asof": "Dec 14"
+      "cur": 4.66,
+      "d1m": -32,
+      "d6m": 48,
+      "d1y": 93,
+      "asof": "Dec 15"
     },
     {
       "n": "10Y Treasury",
-      "cur": 4.86,
-      "d1m": -29,
-      "d6m": 38,
-      "d1y": 67,
-      "asof": "Dec 14"
+      "cur": 4.84,
+      "d1m": -31,
+      "d6m": 37,
+      "d1y": 66,
+      "asof": "Dec 15"
     }
   ],
   "rcols": [
-    "Dec 14 '26",
+    "Dec 15 '26",
     "Nov 13 '26",
-    "Jun 12 '26",
-    "Dec 12 '25"
+    "Jun 15 '26",
+    "Dec 15 '25"
   ],
   "rtab": [
     {
       "n": "2Y UST",
       "key": true,
       "v": [
-        "4.72",
+        "4.67",
         "4.88",
-        "4.09",
-        "3.52"
+        "4.07",
+        "3.51"
       ],
-      "d1m": -16,
-      "d1y": 120
+      "d1m": -21,
+      "d1y": 116
     },
     {
       "n": "5Y UST",
       "key": true,
       "v": [
-        "4.70",
+        "4.66",
         "4.98",
-        "4.21",
-        "3.75"
+        "4.18",
+        "3.73"
       ],
-      "d1m": -28,
-      "d1y": 95
+      "d1m": -32,
+      "d1y": 93
     },
     {
       "n": "10Y UST",
       "key": true,
       "v": [
-        "4.86",
+        "4.84",
         "5.15",
-        "4.48",
-        "4.19"
+        "4.47",
+        "4.18"
       ],
-      "d1m": -29,
-      "d1y": 67
+      "d1m": -31,
+      "d1y": 66
     },
     {
-      "grp": "SOFR · dates Dec 11 '26 / Nov 10 '26 / Jun 11 '26 / Dec 11 '25"
+      "grp": "SOFR · dates Dec 14 '26 / Nov 13 '26 / Jun 12 '26 / Dec 12 '25"
     },
     {
       "n": "SOFR overnight",
       "v": [
-        "4.13",
-        "3.89",
-        "3.60",
-        "3.66"
+        "4.14",
+        "3.90",
+        "3.65",
+        "3.67"
       ],
       "d1m": 24,
       "d1y": 47
@@ -570,19 +587,19 @@
   "freight": [
     {
       "n": "Diesel, U.S. avg (EIA)",
-      "v": "$5.286/gal",
+      "v": "$5.015/gal",
       "pl": "Week",
-      "pc": "−$0.188",
-      "y": "+$1.621",
-      "why": "Week of Dec 7; Dec 14 update not yet posted."
+      "pc": "−$0.271",
+      "y": "+$1.408",
+      "why": "Week of Dec 14; tracking crude's slide to four-month lows."
     },
     {
       "n": "Baltic Dry Index",
-      "v": "3,239",
+      "v": "3,223",
       "pl": "Day",
-      "pc": "−0.2%",
-      "y": "+47.7%",
-      "why": "Dec 14; up 10.9% over the past month."
+      "pc": "−0.5%",
+      "y": "+46.2%",
+      "why": "Dec 15; still up 10.3% over the past month."
     },
     {
       "n": "Drewry WCI, 40ft",
@@ -590,12 +607,12 @@
       "pl": "Week",
       "pc": "+1%",
       "y": null,
-      "why": "Week to Dec 10; next index Dec 17."
+      "why": "Week to Dec 10; Asia–Europe lanes led; next index Dec 17."
     }
   ],
   "also": "",
-  "sport": "",
-  "foot": "Sources: NY Fed API (SOFR Dec 11; refs Nov 10 [Nov 11 holiday], Jun 11, Dec 11 '25); U.S. Treasury CSV (2Y/5Y/10Y/30Y Dec 14; refs from series Nov 13, Jun 12, Dec 12 '25); Freddie Mac PMMS (Dec 10, carried); AP via La Nación (closes Dec 14, 2026) and AP via WTOP (Dec 12, 2025 closes: S&P 6,827.41, Dow 48,458.05, Nasdaq 23,195.17); Trading Economics (market why-lines, Oracle after-hours, dollar, BDI, central banks, CPI, PPI/retail sales consensus, ULC); Kalkine/Nation Thailand search results (WTI $77.52, Brent $84.78 settles Dec 14); Xinhua via The Star (WTI $57.44 Dec 12, 2025); Reuters via GV Wire; 24/7 Wall St.; Finimize; Newsquawk; StockAnalysis; EIA; Drewry via DCN; BLS; Trepp via CRE Daily; KBRA; Fox News, Gulf News, KSAT (World Desk); Wikipedia and Franklin Templeton (Templeton).<br>Notes: Dollar index 105.92 is TE's stated previous close (Monday); day change vs the prior brief's derived 105.51 for Dec 11 (other sources showed 105.35–105.46, so the day move may be larger); 1Y is TE's 12-month change as of Dec 15 morning. WTI settle seen in search-result pages (Kalkine fetch 403). EIA diesel for week of Dec 14 not posted at run time. Rundown Cliffwater item dated Dec 3; Finimize bank calls undated. Data in focus: no named experts found reacting to the Q3 productivity revision, so the experts list is left out; market reaction not found. Calendar: claims, housing starts, flash PMI consensus not found (listed as events or omitted); PCE/GDP date carried from prior brief; FOMC minutes date estimated by usual 3-week lag. World Desk: no market-strategist views on Dec 14–15 beyond PVM's Varga; PBoC LPR carried from Dec 11; 'real' inputs: Japan, UK, India CPI are October; Canada CPI is November 2.4% per TE (was 3.1%); Euro area Nov flash. Sports line left out (no Dec 13–14, 2026 result on a fetched page). TE G20 country lists returned no table; individual pages used.",
+  "sport": "Jacksonville routed Pittsburgh 27-9 on Monday Night Football; the Steelers managed only three Chris Boswell field goals as the Jaguars improved to 9-4.",
+  "foot": "Sources: NY Fed API (SOFR Dec 14; refs Nov 13, Jun 12, Dec 12 '25); U.S. Treasury CSV (2Y/5Y/10Y/30Y Dec 15; refs from series Nov 13, Jun 15, Dec 15 '25); Freddie Mac PMMS (Dec 10, carried); AP via Yahoo Finance (closes Dec 15, 2026) and AP via WTOP (Dec 15, 2025 closes: S&P 6,816.51, Dow 48,416.56, Nasdaq 23,057.41, from search summary); Trading Economics (market why-lines, dollar, BDI, PPI, central banks, CPI); investinglive (WTI $76.08 settle Dec 15); Xinhua via The Star (WTI $56.82 and DXY 98.306 on Dec 15, 2025); EIA; Drewry via DCN; BLS; FRED; CNBC; TradingKey; Advisor Perspectives; Vito Report; Washington Post; Stockmarketmoods; PJM IMM; Environment+Energy Leader; AP via KSAT, Gulf News, Rigzone (World Desk); NBC Sports; Wikipedia and AP/PBS (Zell).<br>Notes: Dollar index 105.72 is TE's stated previous close; day change vs the prior brief's 105.92; 1Y computed vs Xinhua's 3pm NY level a year ago (TE shows +8.1% on a live quote). WTI settle from one news wrap (no CME/Rigzone confirmation; Rigzone gave Brent). January hike odds of ~80% from an iux24 report citing CME FedWatch (Dec 16). Data in focus: only one named expert reaction found; Treasury yield reaction to PPI not found; PPI consensus 5.9% y/y per TE. Calendar: TE calendar fetch failed, so most consensus figures missing; JOLTS date carried from prior brief. Drewry WCI unchanged since Dec 10 (no new print). World Desk: hotspot next dates mostly undated; Canada policy rate (2.75%) carried; Japan and India CPI are October; UK CPI is November (3.6%, Dec 16); TE G20 lists returned no table. Corner: Grave Dancer essay year and Equity Office price differ across sources ($39B AP vs $36B Wikipedia); AP figure used.",
   "series": [
     [
       "2021-10-12",
@@ -8348,14 +8365,16 @@
       4.72,
       4.7,
       4.86
+    ],
+    [
+      "2026-12-15",
+      4.67,
+      4.66,
+      4.84
     ]
   ],
   "log": {
     "dive": [
-      {
-        "d": "2026-10-21",
-        "t": "The AI buildout runs on debt, and the weak links are showing"
-      },
       {
         "d": "2026-10-22",
         "t": "The bond market is still buying. It just wants to be paid."
@@ -8511,14 +8530,13 @@
       {
         "d": "2026-12-15",
         "t": "The CRE maturity wall isn't shrinking. It's getting older."
+      },
+      {
+        "d": "2026-12-16",
+        "t": "Cheap gas, expensive grid"
       }
     ],
     "corner": [
-      {
-        "d": "2026-10-21",
-        "who": "Peter Lynch",
-        "kind": "Bio"
-      },
       {
         "d": "2026-10-22",
         "who": "Seth Klarman",
@@ -8713,13 +8731,14 @@
         "d": "2026-12-15",
         "who": "John Templeton",
         "kind": "Reading"
+      },
+      {
+        "d": "2026-12-16",
+        "who": "Sam Zell",
+        "kind": "Story"
       }
     ],
     "focus": [
-      {
-        "d": "2026-10-21",
-        "t": "September housing starts fell 5.2% to 1.221 million, a third straight drop"
-      },
       {
         "d": "2026-10-22",
         "t": "September retail sales rose 0.8%, with gasoline doing most of the lifting"
@@ -8875,13 +8894,13 @@
       {
         "d": "2026-12-15",
         "t": "Q3 unit labor costs were revised to a 2.0% drop as productivity jumped 4.9%, the fastest since 2020"
+      },
+      {
+        "d": "2026-12-16",
+        "t": "November producer prices slowed to 5.7% a year on an energy drop, while core rose 0.4% for a second month"
       }
     ],
     "world": [
-      {
-        "d": "2026-10-21",
-        "t": "Pakistan's mediation stalls as mines keep Hormuz shut"
-      },
       {
         "d": "2026-10-22",
         "t": "The war reaches Saudi oil country, and the U.S. pulls staff out"
@@ -9037,6 +9056,10 @@
       {
         "d": "2026-12-15",
         "t": "The strikes keep coming, and oil keeps shrugging"
+      },
+      {
+        "d": "2026-12-16",
+        "t": "Iran vows to break the U.S. blockade as Trump talks of finishing the war"
       }
     ]
   }
