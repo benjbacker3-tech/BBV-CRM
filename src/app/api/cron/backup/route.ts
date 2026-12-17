@@ -6,7 +6,9 @@ import { recordJob } from '@/lib/job-health';
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
 
-// Nightly Vercel cron (vercel.json): back up the database to OneDrive. Vercel sends
+// Off since Dec 17, 2026 (Ben). To turn it back on, add { "path": "/api/cron/backup",
+// "schedule": "0 9 * * *" } to vercel.json and its row in lib/job-health.ts.
+// Backs up the database to OneDrive. Vercel sends
 // "Authorization: Bearer <CRON_SECRET>".
 export async function GET(req: NextRequest) {
   const secret = process.env.CRON_SECRET;

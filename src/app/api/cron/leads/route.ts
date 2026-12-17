@@ -6,7 +6,9 @@ import { recordJob } from '@/lib/job-health';
 export const dynamic = 'force-dynamic';
 export const maxDuration = 60;
 
-// Daily Vercel cron (vercel.json): look for broker leads in new email (lib/leads.ts).
+// Off since Dec 17, 2026 (Ben): not scheduled in vercel.json. To turn it back on, add
+// { "path": "/api/cron/leads", "schedule": "15 13 * * *" } there and its row in lib/job-health.ts.
+// Looks for broker leads in new email (lib/leads.ts).
 // Vercel sends "Authorization: Bearer <CRON_SECRET>".
 export async function GET(req: NextRequest) {
   const secret = process.env.CRON_SECRET;

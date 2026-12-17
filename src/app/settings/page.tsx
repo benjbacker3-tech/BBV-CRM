@@ -38,7 +38,7 @@ function Backups() {
       <div className="flex items-center justify-between gap-3">
         <div>
           <h3 className="section-label mb-1">Backups</h3>
-          <p className="text-xs text-slate-500">Every night at 3am the whole database is saved to OneDrive (Sandpiper / Backups / CRM). The last 30 days are kept, plus one per month for a year.</p>
+          <p className="text-xs text-slate-500">Nightly backups are off (Dec 17, 2026). Back up now saves the whole database to OneDrive (Sandpiper / Backups / CRM).</p>
         </div>
         <button onClick={now} disabled={busy} className="btn-secondary shrink-0">{busy ? 'Backing up…' : 'Back up now'}</button>
       </div>

@@ -59,8 +59,6 @@ export async function jobHealth(): Promise<JobHealth[]> {
   return [
     briefJob,
     job('mail-filing', 'Email filing', 'daily, 7am MT', 'mail_filing_last_run'),
-    job('leads', 'Broker leads', 'daily, 7:15am MT', 'leads_last_run'),
-    job('backup', 'Database backup', 'daily, 3am MT', 'backup_last'),
   ];
 }
 
