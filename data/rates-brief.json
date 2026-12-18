@@ -1,254 +1,234 @@
 {
-  "headline": "Chipmakers lifted the S&P 500 1.2% Wednesday, but the 10-year yield climbed to 4.90% and the dollar hit a 21-month high as firm underlying holiday spending kept January hike bets alive.",
-  "dateline": "Thursday, December 17, 2026 · closes as of Wed Dec 16",
-  "ustDate": "Dec 16, 2026",
+  "headline": "Stocks had their second-best day of 2026 on an AI rebound, but the 10-year yield climbed to 4.99% as jobless claims tied a 57-year low and Fed officials kept a January hike in play.",
+  "dateline": "Friday, December 18, 2026 · closes as of Thu Dec 17",
+  "ustDate": "Dec 17, 2026",
   "rundown": [
     {
       "tag": "Fed",
-      "h": "Fed officials are lining up for more hikes.",
-      "p": "New York Fed President John Williams said Tuesday that some further tightening will likely be appropriate next year, calling the drop in underlying inflation AWOL. St. Louis Fed President Alberto Musalem said a few more hikes are needed. After Williams spoke, futures priced about an 80% chance of a January move, with better-than-even odds of another in March.",
-      "url": "https://pro.thestreet.com/stock-market-today/williams-sees-some-further-tightening-next-year-as-ai-has-become-a-persistent-inflation-driver",
-      "src": "TheStreet; NY Fed; Bloomberg Law"
-    },
-    {
-      "tag": "Housing",
-      "h": "Lennar's orders fell 20% and margins kept shrinking.",
-      "p": "Lennar's fiscal fourth quarter (to Nov. 30) brought 15,954 new orders, down 20% from a year earlier, and deliveries fell 16%. Home-sale gross margin was 12.2% (14.4% before $163 million of impairments) on an average price of $378,000, and it guided to about 11% next quarter. Builders are buying sales with price cuts, which caps new-home values near 7% mortgages.",
-      "url": "https://www.sec.gov/Archives/edgar/data/0000920760/000162828026079770/ex991-20261130x8kq4.htm",
-      "src": "Lennar 8-K (Dec 16)"
+      "h": "More Fed officials are signing up for January.",
+      "p": "Cleveland Fed President Beth Hammack said Thursday the Fed will need to raise rates a few more times next year, a day after Vice Chair for Supervision Michelle Bowman called containing persistent inflation a key priority. Futures put the odds of a quarter-point hike in January at roughly 82% to 84%, with another move possible in March.",
+      "url": "https://tradingeconomics.com/united-states/government-bond-yield",
+      "src": "Trading Economics (Dec 17–18)"
     },
     {
       "tag": "Earnings",
-      "h": "Micron reports tonight with a huge bar to clear.",
-      "p": "Micron guided fiscal first-quarter revenue to $61.5 billion, give or take $1.5 billion, and EPS of $38.15; consensus sits near $38.3 to $38.5 and the whisper number is $39.86. Options imply roughly a 10.5% move either way. It is the cleanest read this week on whether AI memory demand still justifies the spending boom.",
-      "url": "https://finviz.com/news/432800/microns-whisper-sits-above-its-own-guidance-as-a-battered-stock-tests-the-memory-boom",
-      "src": "Finviz; Zacks; TipRanks"
+      "h": "Micron crushed estimates, and the stock still slipped.",
+      "p": "Micron's fiscal first-quarter revenue hit $63.61 billion, up about 366% from a year earlier and above the roughly $62.2 billion expected; adjusted EPS was $39.93 versus about $38.50. It guided next quarter to $68 billion, give or take $1.5 billion, against $67.64 billion expected. After a 7% run-up Thursday, shares fell about 6% after hours: the AI bar is very high.",
+      "url": "https://www.fxleaders.com/news/2026/12/17/micron-tops-estimates-as-revenue-soars-but-mu-dives-after-earnings/",
+      "src": "FX Leaders (Dec 17)"
+    },
+    {
+      "tag": "Labor",
+      "h": "Layoffs are still nowhere to be found.",
+      "p": "Initial jobless claims fell 14,000 to 181,000 in the week ended Dec. 12, tying the 57-year low set two weeks earlier and beating the 195,000 forecast. The four-week average slipped to 187,000. Continuing claims rose 30,000 to 1.683 million. Employers aren't cutting, which is exactly what keeps the Fed leaning toward more hikes.",
+      "url": "https://tradingeconomics.com/united-states/jobless-claims",
+      "src": "Trading Economics; Labor Department (Dec 17)"
     },
     {
       "tag": "Economy",
-      "h": "Factory output slipped for a second month.",
-      "p": "Industrial production fell 0.1% in November against a 0.1% gain expected, after a 0.4% drop in October. Manufacturing output fell 0.2% and utilities 2.2%, while capacity utilization eased to 76.7% from 76.9%. Upbeat factory surveys have not shown up in actual output yet, a gap worth watching for industrial tenants.",
-      "url": "https://tradingeconomics.com/united-states/industrial-production-mom",
-      "src": "Trading Economics; Federal Reserve"
+      "h": "Factory gauges are flashing yellow.",
+      "p": "The Philadelphia Fed's manufacturing index fell for a fourth month to 2.3 in December, far below the 12 expected. New orders rebounded to 21.5, but employment slipped to 5.3 and optimism about the next six months hit its lowest since January. A day earlier, S&P Global's flash survey showed U.S. factory activity contracting for the first time in more than 1.5 years.",
+      "url": "https://tradingeconomics.com/united-states/philadelphia-fed-manufacturing-index",
+      "src": "Trading Economics (Dec 17); AP via Anchorage Daily News (Dec 16)"
     },
     {
-      "tag": "Economy",
-      "h": "Households lost $1.3 trillion of wealth in Q3.",
-      "p": "Household net worth fell about $1.3 trillion in the third quarter to $196.3 trillion, the Fed's Z.1 report showed, after a $14.3 trillion gain in the second quarter. Stocks accounted for about $1.0 trillion of the drop and bonds $435 billion, while real estate was roughly flat. Federal debt grew at a 9.0% annual rate, households' at 3.9%.",
-      "url": "https://www.federalreserve.gov/RELEASES/Z1/current/recent_developments.htm",
-      "src": "Federal Reserve Z.1 (Dec 10); Newsquawk"
+      "tag": "Crypto",
+      "h": "Bitcoin has more than halved from its 2026 high.",
+      "p": "Bitcoin briefly dropped below $43,000 on Wednesday, down from more than $50,000 a week earlier and above $95,000 earlier this year, AP reported. Coinbase fell 4.1% and Strategy 5.5%. Rising real yields and a strong dollar are draining the speculative corners of the market first.",
+      "url": "https://adn.com/business-economy/2026/12/16/wall-street-wobbles-in-mixed-trading-a-day-after-the-dow-lost-all-of-its-gain-for-2026",
+      "src": "AP via Anchorage Daily News (Dec 16)"
     }
   ],
   "dive": {
-    "kicker": "Banks",
-    "title": "Banks' paper losses are back. Their margins haven't noticed yet.",
-    "dek": "Unrealized bond losses at U.S. banks hit a two-year high in the third quarter, even as profits, margins and deposits held up.",
-    "body": "<p>Remember 2023, when underwater bond portfolios helped sink Silicon Valley Bank? The same math is back, if quieter. As the 10-year Treasury yield climbed from 4.44% at the end of June to 5.29% at the end of September, unrealized losses on bank securities rose to about <b>$486 billion</b> in the third quarter, the most since mid-2024 and up roughly 45% from a year earlier, according to Protos and American Banker. The 2023 peak was $684 billion.</p><p>The rest of the FDIC's Quarterly Banking Profile looks sturdy. Industry net income was $84.8 billion, down 5.9% from the second quarter but up 7.0% from a year earlier, for a 1.28% return on assets. The net interest margin widened 7 basis points to 3.39%. Domestic deposits rose 0.9%, a ninth straight quarterly gain, and loans grew 7.5% over the year. The FDIC said past-due and nonaccrual rates increased only slightly, and Protos reports the problem-bank list fell to 39 from 47.</p><p>Why it matters: paper losses do not hit earnings unless banks sell, but they shrink a bank's room to maneuver. They turn dangerous when deposits start leaving and the bonds must be sold at a loss. The Fed's Dec. 9 hike to 4.00%–4.25% also raises deposit costs. In September, KeyCorp's CFO said deposit betas, the share of rate moves passed to savers, could rise from the low 40s to 50%–55%, roughly neutral for margins, while Huntington said higher rates would pressure its results.</p><p>For borrowers, that's the swing factor in loan appetite. A bank sitting on paper losses and paying more for deposits has less room for new CRE and construction loans. What would change the picture: the 10-year at 4.90% now sits well below its September-end level, which should trim fourth-quarter losses if it holds. A renewed jump in long yields, a first quarterly drop in deposits, or rising noncurrent loans would make it worse.</p>",
+    "kicker": "Credit",
+    "title": "Junk bonds are splitting in two",
+    "dek": "Corporate bond spreads have widened since the Fed started hiking again, and the pain is landing almost entirely on the riskiest borrowers.",
+    "body": "<p>Companies have borrowed like never before this year. SIFMA counts <b>$2.58 trillion</b> of U.S. corporate bond issuance through November, up 19.9% from a year earlier, and Bloomberg reported in October that investment-grade sales were on pace to top 2020's record, with AI-related borrowing a major driver. Now the Fed is hiking into that supply. Its Dec. 9 move took the funds rate to 4.00%–4.25%, and the median official now sees 4.6% by the end of 2027. The bond market has responded by sorting borrowers by quality, and it is doing so fast.</p><p>The sorting is stark. On Dec. 16 the ICE BofA high-yield spread over Treasuries stood at 3.89 percentage points, about 71 basis points wider than in late October, per FRED and Reuters. Investment-grade spreads barely moved, at 1.03 points. The damage is in the basement: CCC-rated bonds traded at <b>13.70 points</b> over Treasuries, against 2.39 for BB-rated debt. Reuters reported the CCC-to-BB gap, about 11.5 points, was the widest in three years of St. Louis Fed data. In plain terms, lenders still happily fund solid companies but are demanding a steep premium from the most indebted ones, which tend to need refinancing soonest.</p><p>Why it matters: for a strong borrower, including a REIT issuing unsecured bonds, rising costs are mostly about the base rate, with a 10-year Treasury near 5%. For weaker credits the spread itself is now the problem. PIMCO's Lotfi Karoui told Reuters that CCC spreads above 10 points have lined up with the 2001 and 2007–08 recessions in the past. Breckinridge's Nick Elfner said spreads that stay that wide usually point to more defaults later.</p><p>What would change the picture: if the high-yield spread breaks well past its April 2025 peak of 4.61 points, the stress is no longer a CCC story. On the other side, a Fed that hikes less than the 2027 dot plot implies, or a pause in AI mega-deals, would ease the supply squeeze.</p>",
     "table": {
-      "cap": "U.S. banks, Q3 2026 (FDIC; losses per Protos/American Banker)",
+      "cap": "U.S. corporate credit, Dec 16, 2026 (ICE BofA option-adjusted spreads via FRED; issuance via SIFMA)",
       "cols": [
         "Measure",
-        "Q3 2026",
-        "Comparison"
+        "Latest",
+        "Note"
       ],
       "rows": [
         [
-          "Net income",
-          "$84.8B",
-          "Q2: $90.1B; +7.0% y/y"
+          "Investment-grade spread",
+          "1.03 pts",
+          "Up ~15 bp since late Oct"
         ],
         [
-          "Net interest margin",
-          "3.39%",
-          "+7 bp q/q"
+          "High-yield spread",
+          "3.89 pts",
+          "Up ~71 bp since late Oct"
         ],
         [
-          "Unrealized securities losses",
-          "$486B",
-          "Q3 2023 peak: $684B"
+          "BB spread",
+          "2.39 pts",
+          "Safer end of junk"
         ],
         [
-          "Domestic deposits",
-          "+0.9% q/q",
-          "9th straight gain"
+          "CCC & lower spread",
+          "13.70 pts",
+          "Above 10 pts: past recession signal"
         ],
         [
-          "Problem banks",
-          "39",
-          "Q2: 47"
+          "Corporate issuance, Jan–Nov",
+          "$2.58T",
+          "+19.9% y/y"
         ]
       ]
     },
     "watch": [
-      "Mid-January: big-bank Q4 earnings, the first read on deposit costs after the hike",
-      "Late January FOMC: another hike would test banks' deposit-beta math",
-      "Late February: FDIC Q4 profile, showing whether paper losses shrank"
+      "Daily FRED spread updates: does high yield push past the low 4s?",
+      "Early January: SIFMA's full-year 2026 issuance tally",
+      "Jan. 26–27 FOMC: another hike would test the weakest borrowers"
     ],
-    "src": "Sources: FDIC Quarterly Banking Profile press release (Nov 24, 2026); American Banker (Nov 24); Protos (Dec 1); S&P Global Market Intelligence (Sep 22); U.S. Treasury."
+    "src": "Sources: FRED (ICE BofA OAS series, Dec 16, 2026); Reuters via Zawya; SIFMA (Dec 11, 2026); Bloomberg via 24/7 Wall St (Oct 27, 2026)."
   },
   "focus": {
     "items": [
       {
-        "tag": "Consumer",
-        "title": "November retail sales were flat, as expected, while the control group jumped 0.7%",
-        "rel": "Retail sales, Nov 2026",
-        "act": "0.0%",
-        "cons": "0.0%",
-        "prior": "0.3%",
-        "good": null,
+        "tag": "Housing",
+        "title": "November housing starts fell 7.1% to 1.191 million, missing forecasts, as single-family building hit its lowest since 2020",
+        "rel": "Housing starts, Nov 2026",
+        "act": "1.191M",
+        "cons": "1.255M",
+        "prior": "1.282M",
+        "good": false,
         "chart": {
-          "t": "Retail and food services sales, % change from a year earlier",
-          "unit": "%",
+          "t": "Housing starts, thousands of units (SAAR)",
+          "unit": "K",
           "pts": [
             [
+              "Nov '25",
+              1319
+            ],
+            [
               "Dec '25",
-              2.1
+              1378
             ],
             [
               "Jan '26",
-              2.2
+              1385
             ],
             [
               "Feb '26",
-              3.5
+              1346
             ],
             [
               "Mar '26",
-              3.6
+              1522
             ],
             [
               "Apr '26",
-              4.1
+              1414
             ],
             [
               "May '26",
-              6.7
+              1182
             ],
             [
               "Jun '26",
-              5.9
+              1439
             ],
             [
               "Jul '26",
-              4.5
+              1369
             ],
             [
               "Aug '26",
-              5.7
+              1280
             ],
             [
               "Sep '26",
-              6.6
+              1197
             ],
             [
               "Oct '26",
-              6.9
+              1282
             ],
             [
               "Nov '26",
-              6.2
+              1191
             ]
           ],
-          "src": "Source: Census Bureau via FRED (RSAFS, seasonally adjusted), y/y computed"
+          "src": "Source: Census Bureau via FRED (HOUST)"
         },
-        "body": "<p>Retail sales were unchanged in November, matching the consensus, after October was revised up to a 0.3% gain from 0.2%. The control group, which excludes autos, gasoline, building materials and restaurants and feeds into GDP, rose 0.7% against a 0.4% forecast. Sales excluding gasoline and autos also rose 0.7%. From a year earlier, total sales were up 6.2%, down from 6.9% in October.</p><p>Gasoline stations dragged, with sales down 5.3% as pump prices fell. Elsewhere spending was broad: sporting goods rose 1.9%, clothing 1.8%, electronics 1.1%, health and personal care 1.0%, online retailers 0.9% and restaurants and bars 0.8%. Car dealers were flat after a 1.1% drop in October.</p><p>Mortgage News Daily called the report a non-event for bonds. The 10-year Treasury yield still closed at 4.90%, up from 4.84%, and the dollar index rose to a 21-month high, which Trading Economics tied to the control-group beat and last week's firm core producer prices.</p>",
+        "body": "<p>Housing starts fell 7.1% in November to a 1.191 million annual rate, the lowest in six months and below the 1.255 million consensus; October was revised down to 1.282 million from 1.309 million. Starts were almost 10% below a year earlier, per KPMG. Building permits, the pipeline for future starts, fell 8.2% to 1.191 million against a 1.315 million forecast; KPMG said total permits were the lowest since April 2020.</p><p>Single-family starts dropped 6.5% to 786,000, the lowest since 2020, and single-family permits fell 4.4% to 743,000. Multifamily starts fell 8.9% to 389,000. The South, the biggest building region, plunged 22.7% to 561,000, while the West rose 24.7% and the Northeast 44.9%. Completions fell 12.4% to 1.11 million. Builder sentiment is also weak: the NAHB index fell to 24 in December, its lowest since April 2012.</p><p>Treasuries looked past the report: yields rose Thursday anyway, and Trading Economics tied the move to the labor data, higher oil and Fed hike expectations rather than housing. KPMG noted the 30-year mortgage rate averaged 7.23% in the week ended Dec. 10, against 6.22% a year earlier.</p>",
         "experts": [
           {
-            "who": "Mortgage News Daily (bond market commentary)",
-            "view": "Bond traders largely looked past the retail report, reacting more to a weaker S&P Global PMI that morning.",
-            "url": "https://www.mortgagenewsdaily.com/markets/mbs-morning-12162026",
-            "src": "Mortgage News Daily (Dec 16)"
-          },
-          {
-            "who": "Trading Economics (market analysis)",
-            "view": "The strong control-group reading, together with hot core PPI, lifted the odds of further Fed hikes and pushed the dollar higher.",
-            "url": "https://tradingeconomics.com/united-states/currency",
-            "src": "Trading Economics (Dec 16)"
+            "who": "Yelena Maleyev, senior economist, KPMG",
+            "view": "Single-family building is ending the year at its weakest pace since May 2020, falling permits point to a thinner 2027 pipeline, and the Fed's signaled hikes push mortgage relief further out, keeping housing a drag on growth.",
+            "url": "https://kpmg.com/us/en/articles/2026/november-2026-housing-starts.html",
+            "src": "KPMG (Dec 17)"
           }
         ],
-        "src": "Sources: Census Bureau via Trading Economics and FRED; U.S. Treasury; Mortgage News Daily; Trading Economics."
+        "src": "Sources: Trading Economics (housing starts, building permits, Dec 17); KPMG (Dec 17); FRED HOUST; TheStreet (NAHB, Dec 2026); U.S. Treasury; Freddie Mac PMMS (Dec 17)."
       }
     ]
   },
   "world": {
     "lead": {
-      "kicker": "Gulf · Red Sea",
-      "title": "The tanker war spreads from Basra to Bab el-Mandeb",
-      "body": "<p>The attacks on Gulf shipping are spreading beyond Hormuz. On Wednesday drones struck two tankers near Iraq's Basra port, setting one ablaze and forcing both crews off, Iraqi officials said, and a tanker was hit by an unknown projectile east of Saudi Arabia's Ras Al Khafji. UKMTO reported a tanker sank about 33 nautical miles northeast of Djibouti, near the Red Sea's Bab el-Mandeb strait, with four crew missing and no claim of responsibility.</p><p>Diplomacy is not moving. Iran's President Pezeshkian said Tehran is open to talks but will not submit to U.S. demands, while Treasury Secretary Scott Bessent said in Florida that the regime is finished. President Trump says the U.S. blockade has cut Iran's seaborne exports to zero; Iran's acting oil minister says it keeps selling. Despite the strikes, Saudi Gulf loadings reportedly hit a three-week high.</p>",
-      "reach": "Oil and shipping: Brent's February contract settled at $86.18 on Dec. 16, up 3.6% from Tuesday's four-month low, yet is still down more than 25% since late October.",
+      "kicker": "Europe · Japan · UK",
+      "title": "The world's central banks join the Fed in tightening",
+      "body": "<p>The Fed isn't hiking alone. On Thursday the European Central Bank raised rates a quarter point for the third time this year, taking its deposit rate to 2.75% and its main refinancing rate to 2.90%, and lifted its 2027 inflation forecast to 3.1% from 2.5%, Reuters reported. It no longer sees inflation back at 2% until 2029. Christine Lagarde, who leaves in early February, called the deposit rate borderline restrictive. The Bank of England held at 4.00% on a 5–4 vote, with four members wanting a hike, and left February open.</p><p>On Friday the Bank of Japan hiked a quarter point to 1.50%, its highest since April 1995, on a 7–2 vote, citing persistent inflation, a weak yen and high U.S. rates. Governor Ueda signaled no rush to move again. Mexico's Banxico held at 6.25% and said it would stay there for a prolonged period.</p>",
+      "reach": "Global yields and the dollar: Japan's 10-year yield rose to about 2.70% on Dec. 18, up about 67 bp in a year, yet the yen sat near 161.5 per dollar and the euro near $1.07, down 8.6% in a year. Higher yields abroad compete with Treasuries for buyers.",
       "views": [
         {
-          "who": "Emily Ashford, head of energy research, Standard Chartered",
-          "view": "With year-end liquidity thinning, oil is reacting more sharply to each individual headline, so attacks can move prices more than fundamentals justify.",
-          "url": "https://www.rigzone.com/news/oil_rises_on_oversold_signals_and_supply_risk-16-dec-2026-185333-article",
-          "src": "Rigzone/Bloomberg (Dec 16)"
+          "who": "Simon Dangoor, Goldman Sachs Asset Management",
+          "view": "Another ECB hike in March is possible because inflation worries remain high despite softer growth and jobs data, with energy prices the swing factor.",
+          "url": "https://live.euronext.com/en/financial-news/ecb-hike-rates-again-investors-look-ahead-2027",
+          "src": "Reuters via Euronext (Dec 17)"
         },
         {
-          "who": "Haitham Al-Ghais, OPEC secretary-general",
-          "view": "He rejected the idea that a supply surplus is coming, pushing back on the 2027 glut forecasts that drove oil to its recent lows.",
-          "url": "https://www.rigzone.com/news/oil_rises_on_oversold_signals_and_supply_risk-16-dec-2026-185333-article",
-          "src": "Rigzone, citing Al Jazeera (Dec 16)"
+          "who": "Konstantin Veit, PIMCO",
+          "view": "The case for an ECB pause is building, and he expects the bank to keep its options open rather than commit to more hikes.",
+          "url": "https://live.euronext.com/en/financial-news/ecb-hike-rates-again-investors-look-ahead-2027",
+          "src": "Reuters via Euronext (Dec 17)"
         }
       ]
     },
     "hot": [
       {
         "r": "Iraq / Gulf",
-        "chg": "Dec 16: drones hit two tankers off Basra and one off Khafji; Iran threatens U.S. warships near its ports.",
+        "chg": "Dec 15–16: drones hit tankers near Basra; Dec 17 reports describe Iran's most aggressive strikes on commercial ships since the war began.",
         "trend": "Escalating",
         "tc": "esc",
-        "ch": "Crude, tanker rates, insurance",
-        "next": "Daily UKMTO advisories"
+        "ch": "Oil risk premium, tanker insurance",
+        "next": "Basra loadings, blockade enforcement"
       },
       {
         "r": "Red Sea / Bab el-Mandeb",
-        "chg": "Reported Dec 17: a tanker sank off Djibouti after a projectile strike; four crew missing, no claim.",
+        "chg": "Dec 16: a tanker sank after a projectile strike 33 nm northeast of Djibouti, with casualties; a Saudi tanker burned off Yanbu.",
         "trend": "Escalating at sea",
         "tc": "esc",
-        "ch": "Suez routing, container and tanker freight",
-        "next": "Drewry WCI, Dec 17"
-      },
-      {
-        "r": "Saudi Arabia / Yemen",
-        "chg": "Dec 16: Saudis downed a Houthi cruise missile aimed at Riyadh; Houthis claim a strike on a Jazan power site.",
-        "trend": "Escalating",
-        "tc": "esc",
-        "ch": "Saudi supply risk premium",
-        "next": "Further Houthi strike claims"
+        "ch": "Suez routing, freight rates",
+        "next": "UKMTO advisories, Houthi claims"
       },
       {
         "r": "U.S. / China",
-        "chg": "Dec 16–17: Trump reportedly told Xi the U.S. will allow more AI chip exports; Taiwan stocks jumped 3.8%.",
+        "chg": "Dec 16: China's leader said Trump told him the U.S. is willing to export more computing chips to China.",
         "trend": "Easing",
         "tc": "eas",
         "ch": "Chips, yuan, Asian stocks",
         "next": "PBoC loan prime rate, Dec 21"
+      },
+      {
+        "r": "Euro area",
+        "chg": "Dec 17: the euro hovered near $1.07, close to its weakest since Feb 2025, after the ECB's third hike.",
+        "trend": "Steady",
+        "tc": "std",
+        "ch": "Euro, Bund–Treasury spreads",
+        "next": "ECB handover, early February"
       }
     ],
     "cb": [
       {
-        "d": "2026-12-17",
-        "bank": "European Central Bank",
-        "rate": "2.65% (refi)",
-        "exp": "Consensus: 25 bp hike to 2.90%"
-      },
-      {
-        "d": "2026-12-17",
-        "bank": "Bank of England",
-        "rate": "4.00%",
-        "exp": "Held 5–4; four voted to hike; February possible"
-      },
-      {
-        "d": "2026-12-17",
-        "bank": "Banxico",
-        "rate": "6.25%",
-        "exp": "TE forecast: hold at 6.25%"
-      },
-      {
         "d": "2026-12-18",
         "bank": "Bank of Japan",
-        "rate": "1.25%",
-        "exp": "Consensus: hike to 1.50%"
+        "rate": "1.50%",
+        "exp": "Hiked 25 bp today; TE sees a hold next"
       },
       {
         "d": "2026-12-21",
@@ -286,28 +266,34 @@
         ],
         [
           "Euro area",
-          -1.05
+          -0.8
         ],
         [
           "Japan",
-          -1.05
+          -1.0
         ]
       ]
     },
-    "src": "Sources: Gulf News (Dec 17); Rigzone/Bloomberg (Dec 16); AP via KSAT (Dec 17); Trading Economics country interest-rate and CPI pages."
+    "src": "Sources: Reuters via Euronext (Dec 17); Trading Economics country interest-rate, CPI, bond and currency pages (Dec 17–18); gCaptain; Al-Monitor; AP via Anchorage Daily News (Dec 16)."
   },
   "reading": {
-    "kind": "Thoughts",
-    "who": "Joel Greenblatt",
-    "title": "The Magic Formula: Good, Cheap, and Hard to Stick With",
-    "dek": "Joel Greenblatt boiled value investing down to two ratios, and the hard part turned out to be living with the bad years, not doing the math.",
-    "body": "<p>Joel Greenblatt's big idea fits on an index card: buy good businesses, but only when they're cheap. Every value investor says that. Greenblatt, who founded Gotham Capital in 1985 and taught value investing at Columbia Business School for more than two decades, turned it into arithmetic and published the recipe in <i>The Little Book That Beats the Market</i> (2005).</p><p>The \"magic formula\" runs on two numbers. <b>Earnings yield</b> (EBIT divided by enterprise value) asks how much operating profit you get per dollar paid for the whole company, debt included. <b>Return on capital</b> (EBIT divided by net working capital plus net fixed assets) asks how much profit the business squeezes out of the stuff it actually needs to operate. Example: a company earning $10 of EBIT on a $100 enterprise value yields 10%; if it needs only $40 of capital to do that, its return on capital is 25%. That combo is what the formula hunts. Rank eligible stocks on both, combine the ranks, buy the 20 to 30 best, hold about a year, repeat. Banks and utilities sit this one out, since their balance sheets don't play nicely with the math.</p><p>Why insist on both? Cheapness alone fills your portfolio with companies that are cheap for a reason. Quality alone has you paying nosebleed multiples for the pretty ones. Demanding both is a built-in screen against value traps and hype. And using EBIT and enterprise value, rather than net income and share price, means a heavy debt load can't hide behind a low P/E, a detail that matters a lot more when borrowing gets expensive.</p><p>The catch is behavioral, not mathematical. The formula can lag the market for years at a stretch, and independent backtests show it: one U.S. study found it trailed the S&P 500 from 2007 to 2011, with a bumpier ride along the way. That is the logic of the thing. If a simple, public strategy won every single year, everyone would pile in until it stopped working. The excess return is your payment for sitting through the stretches when it looks dumb.</p><p>That's the real lesson, even if you never run a screen. A sensible process you will actually stick with beats a brilliant one you abandon after the first ugly year. Greenblatt's own record suggests discipline pays: Gotham reportedly compounded around 30% a year net of fees from 1985 to 1994 before handing outside money back. The formula is less magic than it sounds. Patience is the expensive ingredient.</p>",
-    "takeaways": [
-      "With the 10-year near 4.9%, check a stock's earnings yield against Treasuries.",
-      "Junk spreads are widening, and EV-based math shows debt that a low P/E hides.",
-      "Falling oil may make energy look cheap. Check return on capital before you buy."
+    "kind": "Bio",
+    "who": "Stanley Druckenmiller",
+    "title": "The Man Who Helped Break the Bank of England",
+    "dek": "How a Pittsburgh grad-school dropout became the macro trader behind one of history's most famous currency bets.",
+    "body": [
+      "<p>Every macro trader has a favorite war story, and Stanley Druckenmiller owns the one the rest of them keep retelling: the 1992 bet against the British pound. The man behind it, though, didn't start out chasing currency markets. Born in Pittsburgh on June 14, 1953, he earned a degree in English and economics from Bowdoin College in 1975, then enrolled in an economics Ph.D. program at the University of Michigan. He never finished. Markets turned out to be more interesting than a dissertation.</p>",
+      "<p>He dropped out to become an oil analyst, joining Pittsburgh National Bank as a management trainee in 1977. Roughly a year later he was running the bank's equity research group, a quick climb for someone fresh out of grad school. In 1981 he struck out on his own and founded <b>Duquesne Capital Management</b>, the firm that would eventually carry his reputation.</p>",
+      "<p>In 1988 George Soros came calling. Druckenmiller took over as lead portfolio manager of the <b>Quantum Fund</b>, replacing Victor Niederhoffer, and held the job until 2000. His defining moment arrived on <i>Black Wednesday</i> in 1992. He and Soros concluded that the Bank of England lacked the reserves to defend sterling, and that hiking rates high enough to prop it up would be politically impossible. So they shorted the pound in a big way. The trade reputedly made more than $1 billion and turned a macro call into Wall Street legend.</p>",
+      "<p>Not every chapter was a victory lap. He left Soros in 2000 after heavy losses in technology stocks, proof that even macro legends can get swept up in a bubble. Duquesne, however, is the stat sheet that made his name: roughly 30% average annual returns over decades, with no losing year until a dip of about 5% in 2010. That August, with more than $12 billion under management, he announced he was closing the fund, citing the stress of running that much capital. He now oversees his own fortune through Duquesne Family Office.</p>",
+      "<p>Off the trading desk, he's a major philanthropist. In 2009 he gave $705 million to foundations, including $100 million to launch a neuroscience institute at NYU's medical school, and he chairs the board of Harlem Children's Zone and gave the group $25 million in 2006. The through line of his career is simple to describe and hard to copy: figure out where policymakers are boxed in, bet big when the odds tilt your way, and get out fast when you're wrong.</p>"
     ],
-    "src": "Read more: Joel Greenblatt, The Little Book That Beats the Market (2005); Wikipedia, \"Joel Greenblatt\" and \"Magic formula investing.\""
+    "takeaways": [
+      "His big win came from spotting a central bank boxed in. Watch the ECB and BoJ.",
+      "A 4.99% 10-year and a strong dollar reward thinking in currencies, not just stocks.",
+      "Oil whipsaws on Gulf headlines: size up when right, cut fast when wrong."
+    ],
+    "src": "Read more: Wikipedia, \"Stanley Druckenmiller\"; InvestmentNews and Reuters coverage of Duquesne's 2010 closing."
   },
   "econ": [
     {
@@ -318,67 +304,37 @@
     },
     {
       "n": "30-yr mortgage (Freddie Mac)",
-      "v": "7.23%",
-      "d": "Dec 10; next survey Dec 17",
+      "v": "7.15%",
+      "d": "Dec 17; down from 7.23%",
       "good": false
     },
     {
       "n": "30-yr Treasury",
-      "v": "5.30%",
-      "d": "Dec 16 (Treasury)",
+      "v": "5.38%",
+      "d": "Dec 17 (Treasury)",
       "good": false
     }
   ],
   "cal": [
-    {
-      "d": "2026-12-17",
-      "tag": "Housing",
-      "e": "November housing starts",
-      "act": null,
-      "cons": "1.255M",
-      "prior": "1.309M",
-      "good": null,
-      "why": "Construction pipeline under 7% mortgages"
-    },
-    {
-      "d": "2026-12-17",
-      "tag": "Labor",
-      "e": "Weekly jobless claims",
-      "act": null,
-      "cons": "194K",
-      "prior": "193K",
-      "good": null,
-      "why": "Layoffs still low?"
-    },
-    {
-      "d": "2026-12-17",
-      "tag": "Earnings",
-      "e": "Micron and Nike results, after the close",
-      "act": null,
-      "cons": null,
-      "prior": null,
-      "good": null,
-      "why": "AI memory demand and the consumer"
-    },
     {
       "d": "2026-12-18",
       "tag": "Economy",
       "e": "UMich sentiment, December final",
       "act": null,
       "cons": null,
-      "prior": "55.7 (prelim)",
+      "prior": null,
       "good": null,
-      "why": "Inflation expectations"
+      "why": "Preliminary read was 55.7"
     },
     {
       "d": "2026-12-23",
       "tag": "Inflation",
-      "e": "November personal spending and PCE",
+      "e": "November personal income, spending and PCE",
       "act": null,
-      "cons": "0.1%",
-      "prior": "0.3%",
+      "cons": null,
+      "prior": null,
       "good": null,
-      "why": "The Fed's preferred inflation gauge"
+      "why": "October core PCE was 3.3%"
     },
     {
       "d": "2026-12-23",
@@ -391,159 +347,179 @@
       "why": "Second estimate was 4.3%"
     },
     {
-      "d": "2027-01-05",
-      "tag": "Labor",
-      "e": "November JOLTS job openings",
+      "d": "2026-12-23",
+      "tag": "Economy",
+      "e": "November durable goods orders",
       "act": null,
       "cons": null,
       "prior": null,
       "good": null,
-      "why": "Labor demand cooling?"
+      "why": "Business investment appetite"
+    },
+    {
+      "d": "2026-12-30",
+      "tag": "Fed",
+      "e": "FOMC minutes, Dec 8–9 meeting (expected)",
+      "act": null,
+      "cons": null,
+      "prior": null,
+      "good": null,
+      "why": "How many more hikes?"
+    },
+    {
+      "d": "2027-01-08",
+      "tag": "Labor",
+      "e": "December jobs report (expected)",
+      "act": null,
+      "cons": null,
+      "prior": null,
+      "good": null,
+      "why": "November payrolls fell 6,000"
     }
   ],
   "tape": [
     {
       "n": "S&P 500",
-      "v": "6,974.08",
-      "c": 1.17,
-      "ctext": "+1.2%",
-      "y": 2.56,
-      "ytext": "+2.6%",
-      "why": "Chipmakers led a rebound after reports the U.S. will allow more AI chip exports to China; Micron jumped 5.8% on an expanded Apple deal.",
-      "asof": "Dec 16"
+      "v": "7,196.60",
+      "c": 3.19,
+      "ctext": "+3.2%",
+      "y": 7.07,
+      "ytext": "+7.1%",
+      "why": "AI stocks powered the index's second-best day of 2026, leaving it within 8% of its record high.",
+      "asof": "Dec 17"
     },
     {
       "n": "Dow",
-      "v": "47,916.42",
-      "c": 0.43,
-      "ctext": "+0.4%",
-      "y": -0.41,
-      "ytext": "−0.4%",
-      "why": "Blue chips gained 203 points, snapping a five-session losing streak, but lagged the tech-led rally.",
-      "asof": "Dec 16"
+      "v": "48,973.79",
+      "c": 2.21,
+      "ctext": "+2.2%",
+      "y": 2.27,
+      "ytext": "+2.3%",
+      "why": "Blue chips jumped 1,057 points in the broad rally, though the Dow still finished the week roughly flat.",
+      "asof": "Dec 17"
     },
     {
       "n": "Nasdaq",
-      "v": "23,448.50",
-      "c": 1.48,
-      "ctext": "+1.5%",
-      "y": 1.46,
-      "ytext": "+1.5%",
-      "why": "Chip stocks such as AMD and Micron powered the tech index after weak early business-activity data faded.",
-      "asof": "Dec 16"
+      "v": "24,420.18",
+      "c": 4.14,
+      "ctext": "+4.1%",
+      "y": 7.61,
+      "ytext": "+7.6%",
+      "why": "Tech led with a 4.1% jump, putting the index up 3.5% for the week, as Nvidia did the heavy lifting.",
+      "asof": "Dec 17"
     },
     {
       "n": "WTI crude",
-      "v": "$78.34",
-      "c": 2.97,
-      "ctext": "+3.0%",
-      "y": 41.74,
-      "ytext": "+41.7%",
-      "why": "Bounced from a four-month low on oversold signals, new Gulf tanker strikes and the first U.S. crude stock draw in six weeks.",
-      "asof": "Dec 16",
+      "v": "$81.51",
+      "c": 4.05,
+      "ctext": "+4.0%",
+      "y": 45.71,
+      "ytext": "+45.7%",
+      "why": "Rose about 4% as Iran's most aggressive strikes on commercial ships since the war began revived Gulf supply fears.",
+      "asof": "Dec 17",
       "rate": true
     },
     {
       "n": "Dollar index",
-      "v": "106.62",
-      "c": 0.85,
-      "ctext": "+0.9%",
-      "y": 8.02,
-      "ytext": "+8.0%",
-      "why": "Climbed to a 21-month high as strong core retail spending and hot producer prices raised odds of more Fed hikes.",
-      "asof": "Dec 16"
+      "v": "106.05",
+      "c": -0.53,
+      "ctext": "−0.5%",
+      "y": 7.64,
+      "ytext": "+7.6%",
+      "why": "Eased from a 21-month high after the ECB hiked and the BoE held, while January Fed-hike bets kept it near the top.",
+      "asof": "Dec 17"
     }
   ],
   "key": [
     {
       "n": "SOFR",
-      "cur": 4.2,
-      "d1m": 30,
-      "d6m": 51,
-      "d1y": 45,
-      "asof": "Dec 15"
+      "cur": 4.18,
+      "d1m": 25,
+      "d6m": 55,
+      "d1y": 49,
+      "asof": "Dec 16"
     },
     {
       "n": "2Y Treasury",
-      "cur": 4.71,
-      "d1m": -12,
-      "d6m": 66,
-      "d1y": 123,
-      "asof": "Dec 16"
+      "cur": 4.81,
+      "d1m": 1,
+      "d6m": 61,
+      "d1y": 132,
+      "asof": "Dec 17"
     },
     {
       "n": "5Y Treasury",
-      "cur": 4.73,
-      "d1m": -20,
-      "d6m": 57,
-      "d1y": 104,
-      "asof": "Dec 16"
+      "cur": 4.82,
+      "d1m": -8,
+      "d6m": 55,
+      "d1y": 112,
+      "asof": "Dec 17"
     },
     {
       "n": "10Y Treasury",
-      "cur": 4.9,
-      "d1m": -22,
-      "d6m": 47,
-      "d1y": 75,
-      "asof": "Dec 16"
+      "cur": 4.99,
+      "d1m": -11,
+      "d6m": 50,
+      "d1y": 83,
+      "asof": "Dec 17"
     }
   ],
   "rcols": [
-    "Dec 16 '26",
-    "Nov 16 '26",
-    "Jun 16 '26",
-    "Dec 16 '25"
+    "Dec 17 '26",
+    "Nov 17 '26",
+    "Jun 17 '26",
+    "Dec 17 '25"
   ],
   "rtab": [
     {
       "n": "2Y UST",
       "key": true,
       "v": [
-        "4.71",
-        "4.83",
-        "4.05",
-        "3.48"
+        "4.81",
+        "4.80",
+        "4.20",
+        "3.49"
       ],
-      "d1m": -12,
-      "d1y": 123
+      "d1m": 1,
+      "d1y": 132
     },
     {
       "n": "5Y UST",
       "key": true,
       "v": [
-        "4.73",
-        "4.93",
-        "4.16",
-        "3.69"
+        "4.82",
+        "4.90",
+        "4.27",
+        "3.70"
       ],
-      "d1m": -20,
-      "d1y": 104
+      "d1m": -8,
+      "d1y": 112
     },
     {
       "n": "10Y UST",
       "key": true,
       "v": [
-        "4.90",
-        "5.12",
-        "4.43",
-        "4.15"
+        "4.99",
+        "5.10",
+        "4.49",
+        "4.16"
       ],
-      "d1m": -22,
-      "d1y": 75
+      "d1m": -11,
+      "d1y": 83
     },
     {
-      "grp": "SOFR · dates Dec 15 '26 / Nov 13 '26 / Jun 15 '26 / Dec 15 '25"
+      "grp": "SOFR · dates Dec 16 '26 / Nov 16 '26 / Jun 16 '26 / Dec 16 '25"
     },
     {
       "n": "SOFR overnight",
       "v": [
-        "4.20",
-        "3.90",
-        "3.69",
-        "3.75"
+        "4.18",
+        "3.93",
+        "3.63",
+        "3.69"
       ],
-      "d1m": 30,
-      "d1y": 45
+      "d1m": 25,
+      "d1y": 49
     }
   ],
   "freight": [
@@ -553,28 +529,28 @@
       "pl": "Week",
       "pc": "−$0.271",
       "y": "+$1.408",
-      "why": "Week of Dec 14; seventh straight weekly drop as crude slid."
+      "why": "Week of Dec 14; seventh straight drop. Next print Dec 21."
     },
     {
-      "n": "DAT dry van spot (linehaul)",
-      "v": "$2.53/mi",
+      "n": "Drewry World Container Index",
+      "v": "$4,609/FEU",
       "pl": "Week",
-      "pc": "+3.1%",
+      "pc": "+6%",
       "y": null,
-      "why": "Dec 5–11; up 15% since Nov 1, most in 10 years."
+      "why": "Dec 17; third weekly gain, Asia–Europe up 15%."
     },
     {
       "n": "Baltic Dry Index",
-      "v": "3,193",
+      "v": "3,173",
       "pl": "Month",
-      "pc": "+10.4%",
-      "y": "+50.5%",
-      "why": "Dec 16; dry-bulk rates near their highest of the year."
+      "pc": "+8.9%",
+      "y": "+53.2%",
+      "why": "Dec 17; sixth straight daily dip, lowest since Dec 2."
     }
   ],
   "also": "",
-  "sport": "Victor Wembanyama scored 15 of San Antonio's final 16 points, finishing with 39 and 12 rebounds, as the Spurs won 117-113 in Cleveland on Tuesday.",
-  "foot": "Sources: NY Fed API (SOFR Dec 15; refs Nov 13, Jun 15, Dec 15 '25); U.S. Treasury CSV (2Y/5Y/10Y/30Y Dec 16; refs from series Nov 16, Jun 16, Dec 16 '25); Freddie Mac PMMS (Dec 10, carried; Dec 17 survey not yet out); AP via La Nacion (closes Dec 16, 2026) and AP via InsuranceNewsNet (Dec 16, 2025: S&P 6,800.26, Dow 48,114.26, Nasdaq 23,111.46); AP midday via KRMG; Rigzone (WTI $78.34 and Brent $86.18 settles Dec 16); Trading Economics (dollar, retail sales, industrial production, BDI, central banks, CPI, calendar rows); FRED RSAFS; Mortgage News Daily; TheStreet; Bloomberg Law; Lennar 8-K; Finviz; Fed Z.1; FDIC; American Banker; Protos; S&P Global MI; DAT via AJOT; EIA (diesel, carried from Dec 14 print); Gulf News; AP via KSAT; NBA.com; Wikipedia (Greenblatt).<br>Notes: Dollar 106.62 is TE's stated previous close; day change vs prior brief's 105.72; 1Y +8.0% is TE's stated 12-month change on its Dec 17 quote. WTI 1Y vs $55.27 Dec 16, 2025 settle from a search snippet citing Reuters (TE shows +43.9% on a live quote). January hike odds (~80%) from TheStreet (Dec 15); no CME FedWatch reading found for Dec 16. Data in focus: no named economist reaction to retail sales found; views are from Mortgage News Daily and TE; flash PMI figures not found. Dive: $486B unrealized losses, 39 problem banks and 10Y path from Protos (FDIC release gives no dollar figure); y/y rise 45% (AB text) vs 48% (AB headline). BDI: TE headline 3,193 conflicts with a same-page news item (3,239). Drewry WCI Dec 17 not yet out. Calendar: TE calendar fetch failed; Philly Fed, permits, existing/new home sales, durable goods, confidence omitted for lack of consensus; GDP consensus unlabeled on TE; JOLTS date carried. World Desk: real-rate chart unchanged from Dec 16 (Canada and Mexico CPI carried; Japan and India CPI are October); PBoC LPR carried; ECB and Banxico decisions pending at build. Sport: no confirmed Dec 16 scores; used Tuesday's game.",
+  "sport": "",
+  "foot": "Sources: NY Fed API (SOFR Dec 16; refs Nov 16, Jun 16, Dec 16 '25); U.S. Treasury CSV (2Y/5Y/10Y/30Y Dec 17; refs from series Nov 17, Jun 17, Dec 17 '25); Freddie Mac PMMS (Dec 17); AP via La Nacion (closes Dec 17, 2026); The Star/Xinhua (Dec 17, 2025: S&P 6,721.43, Dow 47,885.97, Nasdaq 22,693.32); Trading Economics (WTI, dollar, 10Y, claims, Philly Fed, housing starts, permits, central banks, CPI); FX Leaders (Micron); AP via Anchorage Daily News (Dec 16); KPMG; TheStreet (NAHB); FRED (HOUST, ICE BofA OAS); Reuters via Zawya and Euronext; SIFMA; 24/7 Wall St; EIA; DCN (Drewry); gCaptain; Al-Monitor; Wikipedia (Druckenmiller).<br>Notes: No dated WTI settle found for Dec 17; $81.51 is Trading Economics' stated previous close; 1Y vs $55.94 Dec 17, 2025 settle from a search summary of Reuters/Sprague (TE shows +42.7% on its live quote). Dollar 106.05 is TE's stated previous close; 1Y +7.6% is TE's stated 12-month change on its Dec 18 quote. SOFR for Dec 17 not yet published. Jan hike odds 82–84% from Trading Economics (no CME FedWatch reading found). Data in focus: only one named economist reaction found (KPMG). Nike results not found; no Rundown item. Dive: spreads are Dec 16 (latest FRED); CCC-BB gap 1,150 bp per Reuters vs ~1,130 bp computed from FRED. DAT weekly spot not retrieved (AJOT 403). Calendar: TE calendar returned no rows; consensus for PCE, GDP, durable goods, UMich final not found; new home sales and claims omitted; FOMC minutes date inferred (three weeks after Dec 9) and jobs report date assumed. World Desk: India CPI is October; ECB real rate uses the 2.90% refi rate as before; BoJ is decided (Dec 18). Sport: no confirmed Dec 17 result found.",
   "series": [
     [
       "2021-10-12",
@@ -8339,14 +8315,16 @@
       4.71,
       4.73,
       4.9
+    ],
+    [
+      "2026-12-17",
+      4.81,
+      4.82,
+      4.99
     ]
   ],
   "log": {
     "dive": [
-      {
-        "d": "2026-10-23",
-        "t": "Apartments are now the problem child in CMBS"
-      },
       {
         "d": "2026-10-26",
         "t": "Imports just had a record month. The hangover is next."
@@ -8502,14 +8480,13 @@
       {
         "d": "2026-12-17",
         "t": "Banks' paper losses are back. Their margins haven't noticed yet."
+      },
+      {
+        "d": "2026-12-18",
+        "t": "Junk bonds are splitting in two"
       }
     ],
     "corner": [
-      {
-        "d": "2026-10-23",
-        "who": "John Bogle",
-        "kind": "Story"
-      },
       {
         "d": "2026-10-26",
         "who": "Jeremy Grantham",
@@ -8704,13 +8681,14 @@
         "d": "2026-12-17",
         "who": "Joel Greenblatt",
         "kind": "Thoughts"
+      },
+      {
+        "d": "2026-12-18",
+        "who": "Stanley Druckenmiller",
+        "kind": "Bio"
       }
     ],
     "focus": [
-      {
-        "d": "2026-10-23",
-        "t": "October Philly Fed: activity cooled to 20.9, but factories raised their own prices faster"
-      },
       {
         "d": "2026-10-26",
         "t": "October UMich sentiment: 48.0, as year-ahead inflation expectations rose to 4.7%"
@@ -8866,13 +8844,13 @@
       {
         "d": "2026-12-17",
         "t": "November retail sales were flat, as expected, while the control group jumped 0.7%"
+      },
+      {
+        "d": "2026-12-18",
+        "t": "November housing starts fell 7.1% to 1.191 million, missing forecasts, as single-family building hit its lowest since 2020"
       }
     ],
     "world": [
-      {
-        "d": "2026-10-23",
-        "t": "Washington talks of a long war as Iran claims new tanker hits"
-      },
       {
         "d": "2026-10-26",
         "t": "Qatar steps in as Houthi strikes widen the war's oil front"
@@ -9028,6 +9006,10 @@
       {
         "d": "2026-12-17",
         "t": "The tanker war spreads from Basra to Bab el-Mandeb"
+      },
+      {
+        "d": "2026-12-18",
+        "t": "The world's central banks join the Fed in tightening"
       }
     ]
   }
