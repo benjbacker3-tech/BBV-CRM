@@ -1,5 +1,12 @@
 {
   "crons": [
-    { "path": "/api/cron/mail-filing", "schedule": "0 13 * * *" }
+    {
+      "path": "/api/cron/mail-filing",
+      "schedule": "0 13 * * *"
+    },
+    {
+      "path": "/api/cron/file-approved",
+      "schedule": "30 17 * * *"
+    }
   ]
 }

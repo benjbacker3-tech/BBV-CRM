@@ -3,7 +3,7 @@
 import { all, run } from './db';
 import brief from '../../data/rates-brief.json';
 
-export type JobName = 'mail-filing' | 'leads' | 'backup';
+export type JobName = 'mail-filing' | 'file-approved' | 'leads' | 'backup';
 export interface JobRun { at: string; ok: boolean; detail?: string }
 export interface JobHealth { name: string; label: string; schedule: string; last: JobRun | null; lastOk: string | null; stale: boolean; note?: string }
 
