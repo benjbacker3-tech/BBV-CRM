@@ -1,289 +1,288 @@
 {
-  "headline": "Stocks just had their best three days since April 2025, but with the 10-year at 4.98% and the New York Fed's John Williams calling for higher rates, Wednesday's inflation data sets the tone for January.",
-  "dateline": "Monday, December 21, 2026 · closes as of Fri Dec 18",
-  "ustDate": "Dec 18, 2026",
+  "headline": "The 10-year closed back above 5% as stocks strung together a fourth straight gain, and with futures pricing a January hike, Wednesday's PCE inflation report is the week's real test.",
+  "dateline": "Tuesday, December 22, 2026 · closes as of Mon Dec 21",
+  "ustDate": "Dec 21, 2026",
   "rundown": [
     {
       "tag": "Fed",
-      "h": "The Fed's No. 2 voter wants rates higher still.",
-      "p": "New York Fed President John Williams, the FOMC's vice chair, told CNBC on Friday that AI investment is a significant and more persistent demand shock that will add to inflation over the next couple of years, and that his outlook points to higher rates. He still sees growth near 2.5% next year and no recession signal in markets. That makes three hawkish voices in a week.",
-      "url": "https://www.newsquawk.com/headlines/feds-williams-voter-says-we-are-seeing-more-demand-factors-hitting-inflation-via-cnbc-interview",
-      "src": "Newsquawk (Dec 18)"
+      "h": "Futures now put a January hike at about 85%.",
+      "p": "Futures pricing gives roughly an 85% chance that the Fed lifts its range to 4.25%–4.50% at its January meeting, VistaP Global reported Monday. December's hike was the second of 2026, and the median official's projection of 4.6% by the end of 2027 implies about two more. For borrowers, that means floating-rate debt likely gets dearer before it gets cheaper.",
+      "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/",
+      "src": "VistaP Global (Dec 21)"
+    },
+    {
+      "tag": "Policy",
+      "h": "The Senate moved to choke off AI chip sales to rivals.",
+      "p": "The Senate unanimously passed a bill over the weekend to curb shipments of advanced AI chips to foreign adversaries, and the House is expected to act quickly. Congress is also investigating whether Nvidia and CEO Jensen Huang endangered national security after advanced chips reached China. Nvidia ended up 0.2% Monday, still about 50% below its October record, and Beijing accused Washington of abusing export controls.",
+      "url": "https://www.wptf.com/2026/12/21/20158/",
+      "src": "AP via WPTF; VistaP Global (Dec 21)"
+    },
+    {
+      "tag": "Policy",
+      "h": "The defense bill stalled in the Senate over Iran.",
+      "p": "The Senate voted 56–42 on Sunday and failed to advance the $1.15 trillion defense policy and spending bill; most Democrats opposed it because it had no language limiting military operations against Iran. Al Jazeera says it is the first time in 65 years Congress has not passed annual defense funding. Trump said Democrats had handed Iran a \"Hope Certificate.\" Watch defense contractors and war-funding headlines.",
+      "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails",
+      "src": "Al Jazeera (Dec 21)"
+    },
+    {
+      "tag": "Banks",
+      "h": "Capital One is buying Cars.com for $993 million.",
+      "p": "Capital One agreed to pay $17 a share in cash for the auto marketplace, valuing it at about $993 million. Cars.com shares soared 32% Monday while Capital One slipped 0.3%. The deal hands one of the biggest auto lenders a direct line to car shoppers, a sign that banks with strong balance sheets are still shopping even as rates climb.",
+      "url": "https://www.wptf.com/2026/12/21/20158/",
+      "src": "AP via WPTF (Dec 21)"
+    },
+    {
+      "tag": "Energy",
+      "h": "Vistra is weighing new nuclear power, possibly for Amazon.",
+      "p": "Vistra rose 6.5% after saying it is studying whether to add nuclear generation at its Shippingport, Pennsylvania, plant, with the electricity potentially going to Amazon. X-Energy, the advanced-reactor designer in the agreement, jumped 9.3%. Data-center demand keeps pushing power producers toward long-term deals with tech buyers, and those contracts are increasingly setting where new capacity gets built.",
+      "url": "https://www.wptf.com/2026/12/21/20158/",
+      "src": "AP via WPTF (Dec 21)"
     },
     {
       "tag": "Markets",
-      "h": "Anthropic joins the Nasdaq-100 before today's open.",
-      "p": "Shares jumped 12.78% on Friday as investors positioned for index-fund buying ahead of the inclusion. At about $2.1 trillion, Anthropic became the eighth U.S. company worth more than $2 trillion. For anyone in an index fund, one more AI giant now carries real weight in the benchmark, which raises concentration risk.",
-      "url": "https://mbiz.heraldcorp.com/article/10974578",
-      "src": "Herald Corp (Dec 19)"
-    },
-    {
-      "tag": "Trade",
-      "h": "America's IOU to the world grew faster than expected.",
-      "p": "The U.S. current-account deficit widened to $361.4 billion in the third quarter, above the $325 billion expected, from a revised $260 billion. That is 4.4% of GDP, up from 3.2%. A wider gap means the U.S. leans harder on foreign buyers of its bonds and stocks, at a time when yields abroad are rising too.",
-      "url": "https://tradingeconomics.com/united-states/current-account",
-      "src": "Trading Economics (Dec 18)"
-    },
-    {
-      "tag": "Earnings",
-      "h": "Nike's sales slide hit double digits.",
-      "p": "Nike's fiscal second-quarter revenue fell 11% to $11.0 billion, and diluted EPS came in at $0.37. Gross margin edged up 20 basis points to 40.8%. The company said the declines came mainly from Greater China, North America and EMEA. The world's biggest sportswear brand is still shrinking with the holidays in full swing.",
-      "url": "https://about.nike.com/newsroom/releases/nike-inc-reports-fiscal-2027-second-quarter-results",
-      "src": "Nike (Dec 17)"
-    },
-    {
-      "tag": "Economy",
-      "h": "Christmas week crams the big data into Wednesday.",
-      "p": "Third-quarter GDP, November PCE inflation, personal income and spending, durable goods and new home sales all land Wednesday, Dec. 23. Markets close early Thursday and are shut Friday for Christmas. Holiday trading volume is thin, so a surprise in core PCE could move yields more than usual just as futures lean toward a January hike.",
-      "url": "https://tradingeconomics.com/articles/12182026183700.htm",
-      "src": "Trading Economics (Dec 18)"
+      "h": "Berkshire keeps buying Delta.",
+      "p": "Berkshire Hathaway bought about $308.4 million of Delta Air Lines stock last week, regulatory filings show, lifting its stake to roughly 10.6%. It is a notable vote for a fuel-hungry airline at a time when jet fuel costs are tied to an active Gulf war, and a reminder that the Omaha buyer is still putting cash to work.",
+      "url": "https://vistapglobal.com/wall-street-opens-christmas-week-higher-as-tech-rebound-extends-and-the-10-year-yield-holds-above-5-ant-apo-asts-eprx-googl-hack-modd-nvda-ser-spcx/",
+      "src": "VistaP Global (Dec 21)"
     }
   ],
   "dive": {
-    "kicker": "Deals",
-    "title": "Record dollars, fewer deals",
-    "dek": "Wall Street's 2026 deal boom ran on a handful of megadeals, and the number of transactions is ending the year at a crawl.",
-    "body": "<p>By the dollars, 2026 was a banner year for dealmakers. Renaissance Capital counts <b>125 U.S. IPOs raising $230.3 billion</b>, a record for proceeds, in a Dec. 18 review. Mergermarket puts global M&A at <b>$5.61 trillion</b>, up 9% and second only to 2021. But the totals hide how few deals carried them. Three listings, Anthropic ($81 billion by Renaissance's count), SpaceX ($75 billion) and SK hynix ($27 billion), supplied about four-fifths of U.S. IPO proceeds.</p><p>Count the deals instead and the picture flips. Global M&A volume fell 5% to 41,868 transactions, Mergermarket said Dec. 17. A&O Shearman found the average deal size, at $263 million through mid-November, was nearly 30% above the prior record, while the deal count was on track for its lowest year since 2020. ION Analytics tallied just 15 U.S. IPOs in the fourth quarter as of Dec. 11, down 73% from the third quarter. If nothing else prices, it will be the weakest quarter by count since early 2016.</p><p>Why it matters: the Fed went back to hiking and the 10-year neared 5%, and the business that depends on borrowed money stalled first. Corporate buyers with big balance sheets did most of the buying; private equity sat out, squeezed by pricier buyout debt and a stubborn gap between what sellers want and buyers will pay. Fewer sponsor exits mean slower distributions to pension funds and endowments, which limits what they can commit to new funds, real estate included. A&O Shearman also flags pressure on data center valuations from debt, power and tenancy risk.</p><p>What would change the picture: a Fed pause or a 10-year well under 5% would revive leveraged buyouts first. A strong debut by a big pending AI listing would reopen the door for mid-sized tech names. Wider credit spreads on the AI giants, which ION says rose about 15 basis points in three months, would close it.</p>",
+    "kicker": "Trade",
+    "title": "The tariff rush is back, and it's landing in warehouses",
+    "dek": "Importers are pulling cargo forward again ahead of the proposed Section 301 tariffs, and the goods are eating up warehouse space.",
+    "body": "<p>For the second time in two years, importers are racing a tariff deadline. On Nov. 25 the U.S. Trade Representative proposed Section 301 tariffs on 14 economies: up to 35% on Vietnam, 25% on India, 20% on China and Singapore, and 18% on five more Southeast Asian exporters, with no effective date set. Within two weeks, the National Retail Federation raised its December import forecast to <b>2.32 million TEU, up 15.5% from a year earlier</b>, from 2.03 million a month before. Its 2026 total rose to 26.6 million TEU, up 4.4%.</p><p>The ports show it. Los Angeles handled <b>974,089 TEU in November, up 25%</b>, its busiest November on record, and passed 10 million TEU in 11 months for the first time. Loaded imports were 27% above the five-year November average. Long Beach's imports rose 10.7%, while its loaded exports fell 25.7% and empties rose 21.4%: boxes are coming in full and going back empty.</p><p>Why it matters: front-loaded goods need somewhere to sit. The Logistics Managers' Index for November put warehouse capacity at <b>41.1</b>, the fastest contraction since summer 2022, and warehouse prices at <b>82.2</b>, about a four-year high. Inventory levels rose more slowly, to 57.9, which says goods are arriving faster than they are being drawn down. For industrial landlords near the ports, that is pricing power arriving just as borrowing costs climb, and it argues for longer leases signed now. The catch is that pull-forward demand borrows from the future. NRF already pencils in a 6.7% year-over-year drop in March 2027 imports, after gains through February.</p><p>What would change the picture: final tariff rates below the proposed caps, or trade deals with Vietnam and India, would shrink the rush. A firm effective date would intensify it, then leave a hangover of full warehouses and soft spring orders. Los Angeles port chief Gene Seroka expects strong imports at least through February.</p>",
     "table": {
-      "cap": "Capital markets in 2026 (latest available tallies)",
+      "cap": "The pre-tariff import surge",
       "cols": [
         "Measure",
-        "2026",
-        "Source"
+        "Latest",
+        "Change"
       ],
       "rows": [
         [
-          "U.S. IPO proceeds",
-          "$230.3B (125 deals)",
-          "Renaissance, Dec 18"
+          "NRF U.S. imports, Dec forecast",
+          "2.32M TEU",
+          "+15.5% y/y"
         ],
         [
-          "Global IPO issuance",
-          "$385.3B, 2nd-best year",
-          "ION Analytics, Dec 14"
+          "Port of LA, Nov loaded imports",
+          "497,253 TEU",
+          "+22% y/y"
         ],
         [
-          "U.S. IPOs in Q4 (to Dec 11)",
-          "15, −73% vs Q3",
-          "ION Analytics, Dec 14"
+          "Long Beach, Nov loaded imports",
+          "443,179 TEU",
+          "+10.7% y/y"
         ],
         [
-          "Global M&A value",
-          "$5.61T, +9% y/y",
-          "Mergermarket, Dec 17"
+          "Long Beach, Nov loaded exports",
+          "81,876 TEU",
+          "−25.7% y/y"
         ],
         [
-          "Global M&A deal count",
-          "41,868, −5% y/y",
-          "Mergermarket, Dec 17"
+          "LMI warehouse capacity, Nov",
+          "41.1",
+          "−2.4 pts"
         ],
         [
-          "Average M&A deal size",
-          "$263M, ~30% above record",
-          "A&O Shearman (to Nov 17)"
+          "LMI warehouse prices, Nov",
+          "82.2",
+          "+1.5 pts"
         ]
       ]
     },
     "watch": [
-      "January: whether the IPO window reopens after earnings blackouts",
-      "Jan. 26–27 FOMC: another hike raises buyout financing costs",
-      "Hyperscaler credit spreads and CDS as a read on AI funding appetite"
+      "Jan 5: comments due on the Section 301 proposal; hearings start Jan 25.",
+      "Early January: December LMI. Does warehouse capacity sink further below 41?",
+      "Mid-January: December port counts, and whether NRF still sees a March dip."
     ],
-    "src": "Sources: Renaissance Capital (Dec 18, 2026); ION Analytics/Mergermarket ECM Pulse (Dec 14) and FY26 M&A Highlights (Dec 17); A&O Shearman (Dec 8); Fortune (Dec 8)."
+    "src": "Sources: NRF/Hackett Global Port Tracker (Dec 9); FreightWaves (Dec 10, Dec 18); gCaptain (Dec 10); Flexport (USTR proposal, Nov 25); DistributionStrategy (LMI, Dec 2)."
   },
   "focus": {
     "items": [
       {
-        "tag": "Consumer",
-        "title": "December consumer sentiment rose to 56.4, beating forecasts, as year-ahead inflation expectations eased to 3.5%",
-        "rel": "UMich consumer sentiment, Dec final",
-        "act": "56.4",
-        "cons": "55.8",
-        "prior": "51.5",
-        "good": true,
+        "tag": "Factories",
+        "title": "December Philly Fed activity slowed to 2.3, far under forecasts, as factories' prices received more than halved",
+        "rel": "Philadelphia Fed manufacturing index, Dec",
+        "act": "2.3",
+        "cons": "12",
+        "prior": "6.3",
+        "good": null,
         "chart": {
-          "t": "UMich consumer sentiment index",
+          "t": "Philly Fed prices paid index (diffusion, SA)",
           "unit": "",
           "pts": [
             [
               "Jan '25",
-              71.7
+              34.6
             ],
             [
               "Feb '25",
-              64.7
+              41.0
             ],
             [
               "Mar '25",
-              57.0
+              46.9
             ],
             [
               "Apr '25",
-              52.2
+              50.4
             ],
             [
               "May '25",
-              52.2
+              58.1
             ],
             [
               "Jun '25",
-              60.7
+              39.2
             ],
             [
               "Jul '25",
-              61.7
+              56.0
             ],
             [
               "Aug '25",
-              58.2
+              64.3
             ],
             [
               "Sep '25",
-              55.1
+              47.9
             ],
             [
               "Oct '25",
-              53.6
+              51.3
             ],
             [
               "Nov '25",
-              51.0
+              58.9
             ],
             [
               "Dec '25",
-              52.9
+              49.3
             ],
             [
               "Jan '26",
-              56.4
+              46.9
             ],
             [
               "Feb '26",
-              56.6
+              38.9
             ],
             [
               "Mar '26",
-              53.3
+              44.7
             ],
             [
               "Apr '26",
-              49.8
+              59.3
             ],
             [
               "May '26",
-              44.8
+              47.9
             ],
             [
               "Jun '26",
-              49.5
+              53.2
             ],
             [
               "Jul '26",
-              55.2
+              53.9
             ],
             [
               "Aug '26",
-              51.7
+              40.9
             ],
             [
               "Sep '26",
-              48.1
+              48.6
             ],
             [
               "Oct '26",
-              48.0
+              43.2
             ],
             [
               "Nov '26",
-              51.5
+              58.2
             ],
             [
               "Dec '26",
-              56.4
+              51.3
             ]
           ],
-          "src": "Source: University of Michigan via FRED (UMCSENT); Dec '26 from Trading Economics"
+          "src": "Source: Federal Reserve Bank of Philadelphia via FRED (PPCDFSA066MSFRBPHI)"
         },
-        "body": "<p>The University of Michigan's final December sentiment index rose to 56.4 from 51.5 in November, above the 55.8 consensus and the preliminary 55.7, per Trading Economics. It was the second straight monthly gain and the highest reading since February's 56.6. The index bottomed at 44.8 in May and stood at 52.9 a year earlier.</p><p>Both halves improved: current conditions rose to 52.9 from 49.4, and expectations to 58.7 from 52.9. Year-ahead inflation expectations eased to 3.5% from 3.7%, matching forecasts and the lowest since February; five-year expectations slipped to 3.2% from 3.3%. At least 65% of consumers expected interest rates to rise, the fourth straight month at that level. Only 8% expected good business times in the year ahead, unchanged from November. The survey ran Nov. 17 to Dec. 14.</p>",
-        "experts": [
-          {
-            "who": "Joanne Hsu, director, University of Michigan Surveys of Consumers",
-            "view": "Sentiment is improving but remains subdued and below its pre-conflict February level, and consumers still expect inflation, more than unemployment, to cause the most hardship over the next year or two.",
-            "url": "https://www.cfodive.com/news/consumer-sentiment-hits-10-month-high-holiday-shopping-peak-umichigan-fed-inflation/886365/",
-            "src": "CFO Dive (Dec 18)"
-          },
-          {
-            "who": "John Williams, president, New York Fed",
-            "view": "Easing energy prices and fading tariff effects should help cool inflation, even as AI spending adds to demand.",
-            "url": "https://www.newsquawk.com/headlines/feds-williams-voter-says-we-are-seeing-more-demand-factors-hitting-inflation-via-cnbc-interview",
-            "src": "Newsquawk (Dec 18)"
-          }
-        ],
-        "src": "Sources: Trading Economics (Dec 18–21); University of Michigan via StockAnalysis and CFO Dive (Dec 18); Newsquawk; FRED UMCSENT."
+        "body": "<p>The Philadelphia Fed's general activity index slipped to 2.3 in December from 6.3, far below the 12 consensus and its fourth straight decline, in a survey released Dec. 17. Underneath, demand looked firmer: new orders jumped to 21.5 from −0.4, and shipments edged up to 26.7 from 25.7. Employment cooled to 5.3 from 11.6.</p><p>The price gauges moved most. Prices paid fell 7 points to 51.3, still above its 49.3 reading a year earlier. Prices received dropped by more than half, to 23.2 from 47.0, meaning fewer factories passed costs on to customers. Looking six months out, firms expect input costs to keep rising (future prices paid 63.7, from 63.3) but expect less room to raise their own prices (future prices received 46.2, from 62.9). Planned capital spending rose to 35.1 from 18.9, and 65% of firms called labor supply at least a slight constraint.</p>",
+        "src": "Sources: Philadelphia Fed Manufacturing Business Outlook Survey (Dec 17); Newsquawk (consensus); FRED."
       }
     ]
   },
   "world": {
     "lead": {
       "kicker": "Iran · Strait of Hormuz",
-      "title": "Gulf tanker strikes hit a record pace, and insurers raise the price of passage",
-      "body": "<p>Iran's campaign against Gulf shipping reached its most intense stretch of the war last week. On Dec. 17 it hit at least eight tankers in 24 hours, the most in a single day since the conflict began, most of them carrying non-Iranian crude on the Omani side of the Strait of Hormuz, Al Jazeera reported. Orbital Risk Intelligence counted 14 ships hit over four days. Tehran frames the attacks as retaliation for the U.S. blockade of its oil, which remained in place on Dec. 21.</p><p>The fighting kept spreading over the weekend. Trading Economics reported that Iran intensified attacks near Iraq and Hormuz on Dec. 20, and that the Houthis struck Saudi Arabia's Red Sea port of Jazan the same day. No ceasefire talks were reported.</p>",
-      "reach": "Shipping costs and insurance: war-risk cover for a Hormuz transit rose to about 7% of a ship's value from about 5%, roughly $7 million for a $100 million tanker (Bloomberg via gCaptain, Dec. 18). Yet Middle East shipments still ran near 23 million barrels a day in early December, close to prewar levels (Kpler).",
+      "title": "Ships keep burning in Hormuz as Washington says a deal is no closer",
+      "body": "<p>The tanker war showed no holiday pause. A tanker and a bulk carrier were hit by projectiles in the Strait of Hormuz on Dec. 20 and caught fire, and UKMTO reported another tanker struck off Sohar, Oman, on Dec. 21. On Dec. 22 Iran's Revolutionary Guard claimed two more tankers hit mines; CENTCOM has often disputed such claims. The U.S. says its blockade has redirected 174 commercial ships.</p><p>Diplomacy is stuck. Secretary of State Marco Rubio said the U.S. is no closer to a resolution, and Foreign Minister Abbas Araghchi said Iranians will not kneel. Iran's military chief said it has replaced nearly all the weapons fired since the war began Feb. 28, while Tehran announced gas rationing at home.</p>",
+      "reach": "Oil and shipping costs: Brent settled at $90.61 on Dec. 21, up 0.66%, after briefly turning negative (CNBC), and Goldman Sachs expects shipping costs to stay high until the conflict ends. Offsetting supply: Saudi crude exports rose to 6.27 million barrels a day in October, the most since February.",
       "views": [
         {
-          "who": "David Smith, head of marine, McGill and Partners",
-          "view": "The war-risk market still has plenty of capacity and appetite, and some regular operators pay only a quarter to a third of the headline rate.",
-          "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/",
-          "src": "Bloomberg via gCaptain (Dec 18)"
+          "who": "Josh Young, CIO, Bison Interests",
+          "view": "Brent's brief intraday dip reflected a year-end pile of bearish 2027 forecasts more than any easing of the war.",
+          "url": "https://www.cnbc.com/2026/12/21/oil-price-today-wti-brent-hormuz.html",
+          "src": "CNBC (Dec 21)"
         },
         {
-          "who": "Marcus Baker, global head of marine, Marsh",
-          "view": "The latest attacks will make underwriters more nervous about how much Gulf risk they take on, and premiums have generally been rising.",
-          "url": "https://gcaptain.com/hormuz-war-insurance-costs-rise-after-latest-wave-of-attacks/",
-          "src": "Bloomberg via gCaptain (Dec 18)"
+          "who": "Mukesh Sahdev, chief oil analyst, XAnalysts",
+          "view": "Oil departures through Hormuz remain erratic and below October and November levels, keeping supply risk alive.",
+          "url": "https://www.cnbc.com/2026/12/21/oil-price-today-wti-brent-hormuz.html",
+          "src": "CNBC (Dec 21)"
         }
       ]
     },
     "hot": [
       {
         "r": "Iran / Hormuz",
-        "chg": "Dec 17: at least eight tankers hit in 24 hours, a war record; attacks intensified near Hormuz on Dec 20.",
+        "chg": "Dec 20–22: ships hit near Hormuz and off Oman; Iran claims two mine strikes Tuesday; Rubio sees no deal.",
         "trend": "Escalating",
         "tc": "esc",
-        "ch": "Oil, war-risk premiums, tanker rates",
-        "next": "Insurer and UKMTO advisories"
+        "ch": "Oil, tanker rates, insurance",
+        "next": "UKMTO incident reports, daily"
       },
       {
-        "r": "Iraq / Basra",
-        "chg": "Dec 16–17: drones hit tankers at Basra; Iraq is courting Exxon and Chevron on pipelines bypassing Hormuz.",
+        "r": "Iraq",
+        "chg": "Dec 21: a drone strike killed four; Iran vowed revenge, and Axios reported a U.S. strike on Iranian elements (unconfirmed).",
         "trend": "Escalating",
         "tc": "esc",
-        "ch": "Iraqi exports, Brent spreads",
-        "next": "Basra loadings, pipeline talks"
+        "ch": "Basra exports, risk premium",
+        "next": "Iranian retaliation, Basra loadings"
       },
       {
-        "r": "Red Sea / Saudi",
-        "chg": "Dec 20: the Houthis attacked Saudi Arabia's Red Sea port of Jazan, per Trading Economics.",
-        "trend": "Escalating at sea",
-        "tc": "esc",
-        "ch": "Suez routing, container rates",
-        "next": "Houthi claims, Saudi response"
+        "r": "Russia / Ukraine",
+        "chg": "Russia announced three 48-hour holiday ceasefires; Zelensky proposed a continuous truce from Dec. 24 to Jan. 8.",
+        "trend": "Easing",
+        "tc": "eas",
+        "ch": "European gas, grain",
+        "next": "Proposed truce starts Dec 24"
       },
       {
         "r": "U.S. / China",
-        "chg": "Dec 18: China said Trump and Xi held constructive talks on outstanding issues, including semiconductors.",
-        "trend": "Easing",
-        "tc": "eas",
+        "chg": "Dec 21: China accused the U.S. of abusing export controls after the Senate passed AI-chip curbs.",
+        "trend": "Escalating",
+        "tc": "esc",
         "ch": "Chips, yuan, Asian stocks",
-        "next": "PBoC loan prime rate, Jan 20"
+        "next": "Trade truce expires Jan 10"
       }
     ],
     "cb": [
       {
-        "d": "2026-12-21",
-        "bank": "PBoC (1Y loan prime rate)",
-        "rate": "3.00%",
-        "exp": "Held today, 19th straight month; next fixing Jan 20"
+        "d": "2027-01-21",
+        "bank": "Central Bank of Turkey",
+        "rate": "36.00%",
+        "exp": "Hold; TE sees 28% during 2027"
+      },
+      {
+        "d": "2027-01-22",
+        "bank": "Bank of Japan",
+        "rate": "1.50%",
+        "exp": "Hold after Dec 18 hike; TE sees 1.75%"
       }
     ],
     "real": {
@@ -323,30 +322,30 @@
         ]
       ]
     },
-    "src": "Sources: Al Jazeera (Dec 17); gCaptain/Bloomberg (Dec 18); The War Zone; Trading Economics Brent, China interest-rate and Japan CPI pages (Dec 21); Kpler; Herald Corp (Dec 19)."
+    "src": "Sources: Al Jazeera (Dec 21); CNBC (Dec 21); finscans (Dec 22); pomegra (Dec 22); Kyiv Independent; ADN/AP (Dec 14); VistaP Global (Dec 21); Trading Economics Japan and Turkey interest-rate pages (Dec 22)."
   },
   "reading": {
-    "kind": "Reading",
-    "who": "Jeremy Grantham",
-    "title": "Reinvesting When Terrified: Grantham's plan for panics",
-    "dek": "Grantham's March 2009 GMO essay argued that a crash is best handled with a written plan, made in advance, rather than with courage in the moment.",
+    "kind": "Story",
+    "who": "Bill Ackman",
+    "title": "The $27 Million Insurance Policy That Paid $2.6 Billion",
+    "dek": "In March 2020, Bill Ackman bought cheap credit protection instead of selling the stocks he loved, then used the windfall to buy more of them at panic prices.",
     "body": [
-      "<p>In early March 2009, with the global financial crisis at its most frightening, Jeremy Grantham published a short essay that has since become one of the most cited pieces of the era. <i>\"Reinvesting When Terrified,\"</i> dated March 10, 2009 in GMO's research library, with views as of March 4, was aimed at investment committees watching portfolios shrink and cash piles grow, unsure whether to move at all.</p>",
-      "<p>Grantham was well placed to write it. Born in England in 1938, he co-founded GMO in Boston in 1977 with Dick Mayo and Eijk van Otterloo, and built a reputation as a student of bubbles. He sidestepped Japanese stocks and property during that country's late-1980s mania, avoided technology shares through the 1990s internet boom, and limited his exposure to the housing bubble, which he warned in a 2007 <i>Fortune</i> article would break. He remains GMO's co-founder and chief investment strategist.</p>",
-      "<p>The essay's central argument is that the biggest danger in a crash is not a bad entry price but <b>paralysis</b>. As cash builds and headlines darken, fear can freeze investors so completely that they sit out the recovery. Grantham's remedy is procedural: agree on a written reinvestment plan before panic peaks, define in advance what full reinvestment would look like, and then follow it. He favored <b>a few large steps over many small ones</b>, with further purchases triggered by further declines. The point was to make the hard decisions while still thinking clearly, so that the plan, not the mood of the moment, does the work.</p>",
-      "<p>He was candid that nobody times the bottom. Value investors, he noted, tend to sell too early in bubbles and buy too early in busts, and that is acceptable because buying cheap assets still lifts long-run returns while lowering average risk. Both mistakes, buying too soon or holding back after a rally, bring regret, so a clear, simple plan beats the search for a perfect one. At the time GMO judged the S&P 500's fair value near 900, roughly 30% above where it traded, with global equities cheaper still.</p>",
-      "<p>His view of turning points is the part most worth remembering: markets tend to bottom amid gloom, not once a recovery is visible, so waiting for clarity usually means paying more. The essay's lasting value is less any single forecast than its discipline, which applies to any drawdown: decide while calm, write it down, and act while frightened. The full text is free in GMO's research library, under its Viewpoints series.</p>"
+      "In February 2020, Bill Ackman, who founded Pershing Square Capital Management in 2004, faced a problem every concentrated investor knows. A new virus was spreading, and after consulting scientists, including Nicholas Christakis, he became convinced it would hit the U.S. economy hard. But his portfolio held a handful of businesses he admired, among them Hilton, Lowe's and Restaurant Brands. Selling them meant giving up long-term compounders and betting he could time the way back in.",
+      "So he bought insurance instead. Pershing Square purchased <b>credit protection on investment-grade and high-yield credit indexes</b>, contracts that gain value when corporate borrowing costs jump. The key was price: credit spreads were near all-time tights, so protection was cheap. Premiums and commissions came to roughly <b>$27 million</b>, a sliver of a multibillion-dollar fund. The firm disclosed the hedge on March 3, arguing it was better than dumping strong businesses. In effect, he was betting on fear, not against his own companies.",
+      "Within weeks, spreads exploded as markets panicked. On March 18, Ackman phoned into CNBC in an emotional interview, urging a 30-day national shutdown and warning that hotel stocks could go to zero. Critics later noted he had already realized about half his hedge gains before going on air, and that he then bought shares in companies he had warned could fail. By March 23, the fund had fully exited. The take: <b>$2.6 billion</b> on a $27 million outlay, nearly a hundredfold.",
+      "The second half of the trade mattered as much as the first. Ackman judged the shock would be massive but temporary, and that Washington's response had changed the outlook within days. He put the proceeds into stocks, adding to Agilent, Berkshire Hathaway, Hilton, Lowe's and Restaurant Brands, and reopening a Starbucks position the fund had closed only in January. The hedge didn't just cushion losses; it handed him dry powder at the very bottom.",
+      "The lesson is about <i>when</i> to buy protection and <i>what</i> to do with it. Insurance is cheapest when nobody wants it, and a small, asymmetric hedge can protect a portfolio without forcing a sale of great businesses. Equally important is having a plan to redeploy the payoff while others are selling. The episode also carries a caution: loud public alarm from someone positioned to profit invites scrutiny, so let the trade speak for itself. For investors, the question is rarely whether to hedge, but whether the price of protection is right."
     ],
     "quote": {
-      "text": "It turns when all looks black",
-      "src": "Jeremy Grantham, \"Reinvesting When Terrified,\" GMO, 2009"
+      "text": "redeploying our capital in companies we love at bargain prices",
+      "src": "Bill Ackman, Pershing Square letter, March 2020 (via CNBC)"
     },
     "takeaways": [
-      "Write your buy-the-dip rules now, while markets are calm enough to think.",
-      "With 10-year Treasuries near 5%, decide what valuations would pull you out of bonds.",
-      "After a sharp rebound, plan a few large rebalancing steps rather than constant trimming."
+      "Stocks near records with a Gulf war on: price tail protection now, not later.",
+      "With the Fed hiking and the 10-year above 5%, watch credit spreads as an early alarm.",
+      "Write the redeployment plan before the hedge pays off."
     ],
-    "src": "Read more: \"Reinvesting When Terrified,\" GMO Viewpoints, March 10, 2009, free at gmo.com/americas/research-library/reinvesting-when-terrified/"
+    "src": "Read more: CNBC, \"Bill Ackman exits market hedges, uses $2 billion he made to buy more stocks including Hilton\" (March 25, 2020); Wikipedia, Bill Ackman."
   },
   "econ": [
     {
@@ -358,13 +357,13 @@
     {
       "n": "30-yr mortgage (Freddie Mac)",
       "v": "7.15%",
-      "d": "Dec 17; next print Dec 24",
+      "d": "Dec 17; next print this week",
       "good": false
     },
     {
       "n": "30-yr Treasury",
-      "v": "5.37%",
-      "d": "Dec 18 (Treasury)",
+      "v": "5.41%",
+      "d": "Dec 21 (Treasury)",
       "good": false
     }
   ],
@@ -382,10 +381,10 @@
     {
       "d": "2026-12-23",
       "tag": "Inflation",
-      "e": "November core PCE, y/y",
+      "e": "November core PCE prices, m/m",
       "act": null,
-      "cons": "3.4%",
-      "prior": "3.3%",
+      "cons": "0.2%",
+      "prior": "0.3%",
       "good": null,
       "why": "The Fed's preferred inflation gauge"
     },
@@ -402,20 +401,20 @@
     {
       "d": "2026-12-23",
       "tag": "Consumer",
-      "e": "November personal spending",
+      "e": "November personal income",
       "act": null,
       "cons": "0.3%",
-      "prior": null,
+      "prior": "0.7%",
       "good": null,
-      "why": "Holiday-season demand check"
+      "why": "Fuel for holiday spending"
     },
     {
       "d": "2026-12-23",
       "tag": "Economy",
       "e": "November durable goods orders",
       "act": null,
-      "cons": null,
-      "prior": null,
+      "cons": "−0.5%",
+      "prior": "0.2%",
       "good": null,
       "why": "Business investment appetite"
     },
@@ -435,9 +434,9 @@
       "e": "Weekly jobless claims (early close)",
       "act": null,
       "cons": null,
-      "prior": "181K",
+      "prior": null,
       "good": null,
-      "why": "Layoffs near 57-year lows"
+      "why": "Layoffs still near record lows"
     },
     {
       "d": "2026-12-30",
@@ -460,159 +459,169 @@
       "why": "November payrolls fell 6,000"
     },
     {
-      "d": "2027-01-08",
-      "tag": "Consumer",
-      "e": "UMich sentiment, January preliminary",
+      "d": "2027-01-10",
+      "tag": "Trade",
+      "e": "U.S.–China trade truce expires",
       "act": null,
       "cons": null,
       "prior": null,
       "good": null,
-      "why": "Inflation expectations trend"
+      "why": "Chips fight puts extension at risk"
+    },
+    {
+      "d": "2027-01-12",
+      "tag": "Housing",
+      "e": "December existing home sales",
+      "act": null,
+      "cons": null,
+      "prior": null,
+      "good": null,
+      "why": "November hit lowest since 2010"
     }
   ],
   "tape": [
     {
       "n": "S&P 500",
-      "v": "7,301.33",
-      "c": 1.46,
-      "ctext": "+1.5%",
-      "y": 7.77,
-      "ytext": "+7.8%",
-      "why": "All 11 sectors rose, led by energy and consumer discretionary, for a 3.3% weekly gain, its first of December.",
-      "asof": "Dec 18"
+      "v": "7,349.16",
+      "c": 0.66,
+      "ctext": "+0.7%",
+      "y": 7.53,
+      "ytext": "+7.5%",
+      "why": "AI-linked tech led a fourth straight gain, the longest streak since October's record; GM jumped 7.4% after joining the Nasdaq-100.",
+      "asof": "Dec 21"
     },
     {
       "n": "Dow",
-      "v": "49,574.63",
-      "c": 1.23,
-      "ctext": "+1.2%",
-      "y": 3.38,
-      "ytext": "+3.4%",
-      "why": "Added 600 points for a third straight gain and 1.2% on the week; Darden jumped 6% on earnings.",
-      "asof": "Dec 18"
+      "v": "49,799.83",
+      "c": 0.45,
+      "ctext": "+0.5%",
+      "y": 3.46,
+      "ytext": "+3.5%",
+      "why": "Added 225 points to open the holiday week, extending Friday's rebound even as the 10-year climbed back above 5%.",
+      "asof": "Dec 21"
     },
     {
       "n": "Nasdaq",
-      "v": "24,888.18",
-      "c": 1.92,
-      "ctext": "+1.9%",
-      "y": 8.18,
-      "ytext": "+8.2%",
-      "why": "Cybersecurity stocks jumped after hacks hit banks, outweighing Micron's 6.2% slide; the index rose 5.5% on the week.",
-      "asof": "Dec 18"
+      "v": "25,017.28",
+      "c": 0.52,
+      "ctext": "+0.5%",
+      "y": 7.34,
+      "ytext": "+7.3%",
+      "why": "Closed above 25,000 as Broadcom rose 2.4%, offsetting Anthropic's 4.2% drop on its first day in the Nasdaq-100.",
+      "asof": "Dec 21"
     },
     {
       "n": "WTI crude",
-      "v": "$81.50",
-      "c": -0.2,
-      "ctext": "−0.2%",
-      "y": 45.15,
-      "ytext": "+45.2%",
-      "why": "Took a breather after Thursday's tanker-attack spike but still gained about 4.5% for the week.",
-      "asof": "Dec 18",
+      "v": "$81.94",
+      "c": 0.85,
+      "ctext": "+0.8%",
+      "y": 44.62,
+      "ytext": "+44.6%",
+      "why": "The expiring January contract rose 69 cents as Iran stepped up tanker attacks near Hormuz, outweighing forecasts of a 2027 glut.",
+      "asof": "Dec 21",
       "rate": true
     },
     {
       "n": "Dollar index",
-      "v": "106.29",
-      "c": 0.23,
-      "ctext": "+0.2%",
-      "y": 7.97,
-      "ytext": "+8.0%",
-      "why": "Held near a 21-month high on bets that the Fed keeps hiking into 2027.",
-      "asof": "Dec 18"
+      "v": "106.16",
+      "c": -0.12,
+      "ctext": "−0.1%",
+      "y": 8.35,
+      "ytext": "+8.4%",
+      "why": "Dipped slightly but held near 106 on bets the Fed keeps tightening, ahead of Wednesday's inflation data.",
+      "asof": "Dec 21"
     }
   ],
   "key": [
     {
       "n": "SOFR",
-      "cur": 4.17,
-      "d1m": 25,
-      "d6m": 54,
-      "d1y": 48,
-      "asof": "Dec 17"
+      "cur": 4.18,
+      "d1m": 28,
+      "d6m": 56,
+      "d1y": 52,
+      "asof": "Dec 18"
     },
     {
       "n": "2Y Treasury",
-      "cur": 4.81,
-      "d1m": 1,
-      "d6m": 62,
-      "d1y": 135,
-      "asof": "Dec 18"
+      "cur": 4.86,
+      "d1m": 23,
+      "d6m": 67,
+      "d1y": 138,
+      "asof": "Dec 21"
     },
     {
       "n": "5Y Treasury",
-      "cur": 4.82,
-      "d1m": -7,
-      "d6m": 59,
+      "cur": 4.86,
+      "d1m": 15,
+      "d6m": 63,
       "d1y": 116,
-      "asof": "Dec 18"
+      "asof": "Dec 21"
     },
     {
       "n": "10Y Treasury",
-      "cur": 4.98,
-      "d1m": -9,
-      "d6m": 52,
+      "cur": 5.02,
+      "d1m": 10,
+      "d6m": 56,
       "d1y": 86,
-      "asof": "Dec 18"
+      "asof": "Dec 21"
     }
   ],
   "rcols": [
-    "Dec 18 '26",
-    "Nov 18 '26",
+    "Dec 21 '26",
+    "Nov 20 '26",
     "Jun 18 '26",
-    "Dec 18 '25"
+    "Dec 19 '25"
   ],
   "rtab": [
     {
       "n": "2Y UST",
       "key": true,
       "v": [
-        "4.81",
-        "4.80",
+        "4.86",
+        "4.63",
         "4.19",
-        "3.46"
+        "3.48"
       ],
-      "d1m": 1,
-      "d1y": 135
+      "d1m": 23,
+      "d1y": 138
     },
     {
       "n": "5Y UST",
       "key": true,
       "v": [
-        "4.82",
-        "4.89",
+        "4.86",
+        "4.71",
         "4.23",
-        "3.66"
+        "3.70"
       ],
-      "d1m": -7,
+      "d1m": 15,
       "d1y": 116
     },
     {
       "n": "10Y UST",
       "key": true,
       "v": [
-        "4.98",
-        "5.07",
+        "5.02",
+        "4.92",
         "4.46",
-        "4.12"
+        "4.16"
       ],
-      "d1m": -9,
+      "d1m": 10,
       "d1y": 86
     },
     {
-      "grp": "SOFR · dates Dec 17 '26 / Nov 17 '26 / Jun 17 '26 / Dec 17 '25"
+      "grp": "SOFR · dates Dec 18 '26 / Nov 18 '26 / Jun 18 '26 / Dec 18 '25"
     },
     {
       "n": "SOFR overnight",
       "v": [
-        "4.17",
-        "3.92",
-        "3.63",
-        "3.69"
+        "4.18",
+        "3.90",
+        "3.62",
+        "3.66"
       ],
-      "d1m": 25,
-      "d1y": 48
+      "d1m": 28,
+      "d1y": 52
     }
   ],
   "freight": [
@@ -622,7 +631,7 @@
       "pl": "Week",
       "pc": "−$0.271",
       "y": "+$1.408",
-      "why": "Week of Dec 14; seventh straight drop. Next print today."
+      "why": "Week of Dec 14; holiday-delayed Dec 21 print due today."
     },
     {
       "n": "Drewry World Container Index",
@@ -630,20 +639,20 @@
       "pl": "Week",
       "pc": "+6%",
       "y": null,
-      "why": "Dec 17; highest since July. Shanghai–New York up 4%."
+      "why": "Dec 17; third weekly rise, Shanghai–Rotterdam up 15%."
     },
     {
       "n": "Baltic Dry Index",
-      "v": "3,172",
+      "v": "3,251",
       "pl": "Month",
-      "pc": "+9.3%",
-      "y": "+56.8%",
-      "why": "Dec 18; seventh straight daily dip, down 2.1% on the week."
+      "pc": "+8.4%",
+      "y": "+64.3%",
+      "why": "Dec 21; up 2.5% on the day, ending a seven-session slide."
     }
   ],
   "also": "",
-  "sport": "The Rams beat the Cowboys 30-23 Sunday, knocking Dallas out of playoff contention, while the Ravens and Steelers played to a 13-13 overtime tie.",
-  "foot": "Sources: NY Fed API (SOFR Dec 17; refs Nov 17, Jun 17, Dec 17 '25); U.S. Treasury CSV (2Y/5Y/10Y/30Y Dec 18; refs from series Nov 18, Jun 18, Dec 18 '25); Freddie Mac PMMS (Dec 17, carried); AP via La Nacion (closes Dec 18, 2026); AP via InsuranceNewsNet (Dec 18, 2025: S&P 6,774.76, Dow 47,951.85, Nasdaq 23,006.36); The Star/Xinhua and Investopedia via Finviz (Dec 18 market color, WTI); Xinhua via The Star (WTI $56.15, Dec 18, 2025); Trading Economics (dollar, UMich, current account, BDI, PBoC, Brent, Japan CPI, week ahead); Herald Corp; Newsquawk; CFO Dive; StockAnalysis; Nike; Renaissance Capital; ION Analytics/Mergermarket; A&O Shearman; Al Jazeera; gCaptain; EIA; ShipUniverse (Drewry); ESPN; GMO; Wikipedia (Grantham).<br>Notes: WTI $81.50 is Investopedia's stated January-contract settle (down 0.2%); Trading Economics' continuous quote shows $80.69 (February contract after the roll), so treat the level as approximate. Dollar 106.29 is TE's stated previous close (implied Dec 18); 1Y +8.0% is TE's 12-month change as of Dec 21. SOFR for Dec 18 not yet published. No CME FedWatch reading dated Dec 18–21 found; January hike odds left out. Data in focus: no market reaction tied to the release found; Williams view is from his Dec 18 CNBC interview, not specific to UMich. Calendar: consensus for durable goods (TE pages conflict), new home sales, claims not confirmed; personal spending prior not found; Conference Board confidence date not confirmed and omitted; FOMC minutes date inferred from the three-week rule. Diesel and Drewry are the same prints as Friday (Dec 21 diesel posts this afternoon). World Desk: no wire stories dated Dec 19–21; weekend developments from Trading Economics' Brent page only. Real rates carried from Dec 18 TE pages (G20 list tables did not load today); Japan CPI re-confirmed at 2.5% (Nov); PBoC unchanged. Only one central bank decision abroad found in the next three weeks. Investor's Corner quote from GMO's page summary.",
+  "sport": "",
+  "foot": "Sources: NY Fed API (SOFR Dec 18; refs Nov 18, Jun 18, Dec 18 '25); U.S. Treasury CSV (2Y/5Y/10Y/30Y Dec 21; refs from series Nov 20, Jun 18, Dec 19 '25); Freddie Mac PMMS via Morningstar (Dec 17, carried); AP Closing Bell via WPTF (closes Dec 21); 1Y-ago closes for Dec 19, 2025 (S&P 6,834.50, Dow 48,134.89, Nasdaq 23,307.62) from search-result copies of Trading Economics/The Star/Yahoo, not opened directly; CNBC and Eurasia Business News (WTI Jan contract $81.94, +$0.69, Dec 21); Yahoo/Reuters ($56.66, Dec 19, 2025); Trading Economics (dollar previous close 106.16, 12-month +8.35% as of Dec 22; BDI); VistaP Global; Al Jazeera; EIA; DCN (Drewry); NRF; FreightWaves; gCaptain; Flexport; DistributionStrategy; Philadelphia Fed; FRED; Newsquawk; CNBC (Ackman, 2020); Wikipedia.<br>Notes: WTI uses the expiring January contract; its implied Dec 18 settle ($81.25) differs from the $81.50 shown Friday, so the day change is against $81.25. February contract settled $81.64. Dollar 106.16 is TE's stated previous close (implied Dec 21). SOFR for Dec 21 not yet published. Fed odds (85%) from VistaP Global, provider unnamed; no dated CME FedWatch reading found. Data in focus: no named economist or Fed official commentary on the Philly Fed survey found, so experts and lean left out; no market reaction found. Calendar: core PCE y/y consensus conflicting (3.3% vs 3.4%), so m/m used; personal spending prior, new home sales and claims consensus not confirmed; FOMC minutes date inferred; jobs report date Jan 8 per BLS empsit page (BLS 2027 calendar shows a conflict). EIA diesel for Dec 21 not yet posted (next release Dec 22). Sports: no confirmed Monday Night Football result found; left out. World Desk: no central bank decisions abroad found before Jan 12; listed Turkey (Jan 21) and BoJ (Jan 22). Real rates carried from the Dec 21 brief (TE G20 list tables did not load). No war-risk insurance figure dated Dec 20–22 found.",
   "series": [
     [
       "2021-10-12",
@@ -8420,14 +8429,16 @@
       4.81,
       4.82,
       4.98
+    ],
+    [
+      "2026-12-21",
+      4.86,
+      4.86,
+      5.02
     ]
   ],
   "log": {
     "dive": [
-      {
-        "d": "2026-10-27",
-        "t": "The freight market is tight because the trucks are leaving"
-      },
       {
         "d": "2026-10-28",
         "t": "Housing found its inventory. Then it lost its buyers."
@@ -8583,14 +8594,13 @@
       {
         "d": "2026-12-21",
         "t": "Record dollars, fewer deals"
+      },
+      {
+        "d": "2026-12-22",
+        "t": "The tariff rush is back, and it's landing in warehouses"
       }
     ],
     "corner": [
-      {
-        "d": "2026-10-27",
-        "who": "Warren Buffett",
-        "kind": "Reading"
-      },
       {
         "d": "2026-10-28",
         "who": "Ray Dalio",
@@ -8785,13 +8795,14 @@
         "d": "2026-12-21",
         "who": "Jeremy Grantham",
         "kind": "Reading"
+      },
+      {
+        "d": "2026-12-22",
+        "who": "Bill Ackman",
+        "kind": "Story"
       }
     ],
     "focus": [
-      {
-        "d": "2026-10-27",
-        "t": "October Dallas Fed survey: Texas factories' raw-material prices index hit 55.3, highest in two years"
-      },
       {
         "d": "2026-10-28",
         "t": "October consumer confidence jumped to 91.7, crushing the 81 forecast"
@@ -8947,13 +8958,13 @@
       {
         "d": "2026-12-21",
         "t": "December consumer sentiment rose to 56.4, beating forecasts, as year-ahead inflation expectations eased to 3.5%"
+      },
+      {
+        "d": "2026-12-22",
+        "t": "December Philly Fed activity slowed to 2.3, far under forecasts, as factories' prices received more than halved"
       }
     ],
     "world": [
-      {
-        "d": "2026-10-27",
-        "t": "Envoys converge on Tehran as Oman floats a Hormuz outline"
-      },
       {
         "d": "2026-10-28",
         "t": "Tehran restates its terms as Washington weighs a post-midterm strike"
@@ -9109,6 +9120,10 @@
       {
         "d": "2026-12-21",
         "t": "Gulf tanker strikes hit a record pace, and insurers raise the price of passage"
+      },
+      {
+        "d": "2026-12-22",
+        "t": "Ships keep burning in Hormuz as Washington says a deal is no closer"
       }
     ]
   }
