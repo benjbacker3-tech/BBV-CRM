@@ -1,164 +1,297 @@
 {
-  "headline": "The U.S. and China bought six more months of tariff peace, and stocks rose for a second day even with the 10-year Treasury yield above 5%.",
-  "dateline": "Friday, December 25, 2026 · closes as of Thu Dec 24",
+  "headline": "Markets come back from Christmas betting the Fed hikes again next month, with Wednesday's minutes up next and the 10-year Treasury still near 5%.",
+  "dateline": "Monday, December 28, 2026 · closes as of Thu Dec 24",
   "ustDate": "Dec 24, 2026",
   "rundown": [
     {
-      "tag": "Trade",
-      "h": "The U.S.–China tariff truce now runs to July 10.",
-      "p": "Treasury Secretary Scott Bessent said Wednesday the two sides agreed to extend the Busan truce six months, freezing tariffs at current levels instead of letting it lapse Jan. 10. It follows Trump's fourth face-to-face meeting with Xi Jinping, at the Miami G20. Beijing had not immediately confirmed. For importers, it takes a January tariff cliff off the table through midyear.",
-      "url": "https://freemalaysiatoday.com/category/highlight/2026/12/24/us-china-extend-trade-truce-until-july-10-says-bessent",
-      "src": "Free Malaysia Today / AFP (Dec 24)"
-    },
-    {
-      "tag": "Retail",
-      "h": "Holiday shoppers spent more than anyone expected.",
-      "p": "Mastercard SpendingPulse says U.S. retail sales from Nov. 1 to Dec. 20 rose 5.7% from a year earlier, beating its 5.5% forecast and the strongest season since 2022. Online sales jumped 13.7% versus 2.9% in stores, and electronics rose 18.4%. The figures aren't adjusted for inflation, but they show a consumer still spending despite 7% mortgages and sagging confidence.",
-      "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html",
-      "src": "Mastercard SpendingPulse (Dec 22)"
-    },
-    {
       "tag": "Fed",
-      "h": "Next week's Fed minutes will show how many more hikes are coming.",
-      "p": "Minutes of the Dec. 8–9 meeting, which lifted rates to 4.00%–4.25%, are expected around Dec. 30. New York Fed President John Williams said Dec. 18 that rates likely have to move higher. CME FedWatch put the odds of a quarter-point hike on Jan. 27 at 83.8% as of Dec. 21, up from 80.4% on Dec. 16.",
-      "url": "https://coinpaper.com/40925/markets-price-in-an-83-chance-of-a-january-fed-rate-hike-what-s-driving-it",
-      "src": "Coinpaper / CME FedWatch (Dec 21); Bloomberg Government (Dec 18)"
+      "h": "Wednesday's minutes show how hawkish December really was.",
+      "p": "Minutes of the Dec. 8–9 meeting, which raised rates to 4.00%–4.25% unanimously, land Wednesday at 2 p.m. ET. The median dot now sees 4.625% by end-2027, up from 4.125%: nine of 18 officials pencil in 50bp more next year, eight see 75bp, one sees cuts. Governor Waller argued for a bigger move before backing a quarter point.",
+      "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est",
+      "src": "Newsquawk (Dec 24)"
     },
     {
-      "tag": "Deals",
-      "h": "Buyers wrote two billion-dollar checks before the holiday.",
-      "p": "Defense contractor CACI agreed to buy ARKA Group from Blackstone funds for $2.6 billion in cash, announced Dec. 22. A day earlier DuPont agreed to pay $1.625 billion in cash for Kohlberg-owned Nelipak, a health care packaging maker, with closing expected in the second half of 2027. Private equity sellers are finding exits even as borrowing costs climb.",
-      "url": "https://intelligencecommunitynews.com/caci-to-acquire-arka-group/",
-      "src": "Intelligence Community News (Dec 22); Kalkine (Dec 23)"
+      "tag": "Rates",
+      "h": "Bonds face $139 billion of supply in a thin holiday week.",
+      "p": "Treasury auctions $69 billion of 2-year and $70 billion of 5-year notes this week. Early Monday the 10-year was about 5.02%, on track for its sharpest annual rise since 2022, and money markets priced about an 87% chance of a January hike (LSEG). Weak demand at the auctions would add to borrowing costs heading into 2027.",
+      "url": "https://cnbc.com/2026/12/28/treasury-yields-holiday-week.html",
+      "src": "CNBC (Dec 28)"
     },
     {
-      "tag": "Energy",
-      "h": "Gasoline keeps getting cheaper, though it's still up on the year.",
-      "p": "The EIA's U.S. average for regular gasoline fell 6.9 cents to $3.324 a gallon in the week of Dec. 21, though that is still 48.3 cents above a year ago. Commercial crude stocks rose 828,000 barrels to 423.3 million in the week to Dec. 18, when a draw had been expected. Cheaper pump prices help consumers into January.",
-      "url": "https://www.eia.gov/petroleum/gasdiesel/",
-      "src": "EIA (Dec 21); Trading Economics (Dec 24)"
+      "tag": "Policy",
+      "h": "China chip curbs become law by Jan. 2, signature or not.",
+      "p": "Trump told NBC on Dec. 24 he will sign the bill blocking advanced chips and chipmaking tools from China, calling it one that “can cause lots of problems.” It passed the House 331–0 and the Senate unanimously, and with Congress in pro forma sessions it becomes law Jan. 2 regardless. It requires chip tracking and presses allies to tighten equipment exports.",
+      "url": "https://www.theweek.in/news/world/2026/12/25/trump-decides-to-yield-to-congress-on-semiconductor-curbs.amp.html",
+      "src": "The Week / Washington Times (Dec 24–25)"
+    },
+    {
+      "tag": "Economy",
+      "h": "Business equipment orders fell the most since April 2025.",
+      "p": "November durable goods orders dropped 1.6%, worse than the 0.6% decline expected, as aircraft orders sank 20.2%. The cleaner signal was core capital goods orders, a proxy for business investment, down 1.5% after October's 1.1% gain; machinery fell 2%. With borrowing costs rising, it's a hint that companies are getting choosier about capex.",
+      "url": "https://tradingeconomics.com/united-states/durable-goods-orders",
+      "src": "Trading Economics (fetched Dec 28)"
+    },
+    {
+      "tag": "Markets",
+      "h": "Stocks need one more good week to lock in a solid year.",
+      "p": "The S&P 500 enters the final four sessions up 8.6% for 2026 after a 1.8% gain last week, per AP. That's about 6% above its Dec. 15 close of 6,984.58, when it sat 10.7% under its Oct. 6 record. Bond markets close early Thursday and everything shuts for New Year's Day.",
+      "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/",
+      "src": "AP via La Nación (Dec 24); Reuters via Kitco (Dec 15)"
     }
   ],
   "dive": {
-    "kicker": "Private credit",
-    "title": "Private credit's exits are calming down. Its loans aren't.",
-    "dek": "Fewer investors are rushing for the door at the big private credit funds, but the loans inside them are being patched with IOUs and extensions.",
+    "kicker": "2027 outlook",
+    "title": "Wall Street still sees stocks higher in 2027. The Fed is now its biggest fear.",
+    "dek": "Strategists are trimming S&P 500 targets and penciling in more rate hikes, but almost none of them are calling for a down year.",
     "body": [
-      "<p>Private credit ends 2026 with two stories running in opposite directions. The money side is calming. Withdrawal requests at Blackstone's $74.5 billion BCRED fund fell to about 9% of shares in the fourth quarter from about 10%, and Apollo Debt Solutions' fell to 13.3% from 14.7%, its second straight decline. TD Cowen estimates new requests across Apollo, Blackstone, HPS and Cliffwater fell 10% in the quarter after a 63% drop in the third. Both funds still pay out only up to their 5% caps, so queues remain.</p>",
-      "<p>The loan side is not calming. Fitch's U.S. private credit default rate eased to 5.8% in November from 6.2%, its first reading under 6% since March, but mostly because older defaults rolled out of the 12-month window; default events rose to eight from six. Nearly all of them are soft: 44% were interest paid in kind (PIK) and 40% were distressed maturity extensions. Octus counted 50 borrowers with $2.93 billion of loans moving to at least partial PIK in the third quarter, up from 32 and $1.34 billion in the first, while average recoveries slipped to 51% from 53.9%.</p>",
-      "<p>The pain is concentrated close to home for industrial investors. Fitch puts building and materials defaults at 9.4%, up from 8.2% in October, and industrials and manufacturing at 9.0%, against just 1.1% for software. Small borrowers, under $25 million of EBITDA, defaulted at 9.2%, versus 2.4% above $100 million. Those are the tenants, suppliers and sale-leaseback counterparties behind a lot of industrial real estate. Public markets have noticed: 26 of 45 listed BDCs traded below 70% of net asset value in early December, against three at the start of 2025 (Morningstar DBRS).</p>",
-      "<p>What would change the picture: Fed cuts would ease interest coverage on floating-rate loans, and a reopening of M&A would give lenders exits. Instead the Fed is hiking. The worse path is PIK turning into hard defaults and recoveries falling below 50%.</p>"
+      "<p>Every December, Wall Street publishes its guesses for the year ahead, and this year's batch is changing shape fast. When Reuters tallied 11 brokerages on Dec. 1, the average end-2027 target for the S&P 500 was about <b>8,591</b>, roughly 17% above the market at the time, with Deutsche Bank and Jefferies at 9,000 and Goldman Sachs, Morgan Stanley and Barclays at 8,700. Two weeks and one Fed hike later, the numbers were coming down.</p>",
+      "<p>On Dec. 15, J.P. Morgan cut its target to <b>7,700</b> from 8,200, less than three weeks after setting it, and trimmed its 2027 earnings estimate to $415 a share. Jefferies cut to 8,200 from 9,000 the same week, leaving the median of 16 brokerages Reuters tracks at 8,350. By Dec. 22, Bloomberg's survey of 22 strategists averaged <b>8,250</b>, a 13% gain, while bottom-up analyst estimates sat near 8,980. A wider Reuters poll of 42 firms put the median at 8,150, and noted the forward P/E had fallen to about 17.5 times, back to its 30-year average.</p>",
+      "<p>The reason is the Fed. J.P. Morgan's Dubravko Lakos-Bujas called monetary policy the biggest risk to the bank's equity outlook and warned a correction could deepen toward a 20% drop if the Fed keeps tightening, as in late 2018. The rate calls have turned with him: BofA, Deutsche Bank, J.P. Morgan and UBS see hikes in January and March to 4.50%–4.75%; Barclays and Morgan Stanley see one; Citi alone sees three cuts. For bonds, UBS thinks the 10-year has <i>probably peaked</i> and will settle at 4.5%–5%, Goldman Sachs Asset Management sees 4.6% by end-2027, and Desjardins expects it to average 4.94%.</p>",
+      "<p>For borrowers, the message is that even the optimists aren't counting on relief. Stocks can rise in 2027 on earnings and cheaper valuations, but the consensus path for financing costs is flat to higher for at least the first half. What would change it: a Fed that stops after one more move, or AI spending cuts that hit the earnings forecasts. In BofA's survey, 52% of fund managers expect the big cloud companies to trim capex within six months.</p>"
     ],
     "table": {
-      "cap": "Calmer exits, shakier loans",
+      "cap": "End-2027 S&P 500 targets vs. the Dec 24 close of 7,430.93",
       "cols": [
-        "Measure",
-        "Latest",
-        "Prior"
+        "Forecaster",
+        "Target",
+        "Implied move",
+        "As of"
       ],
       "rows": [
         [
-          "Fitch U.S. private credit default rate (TTM)",
-          "5.8% (Nov)",
-          "6.2% (Oct)"
+          "Deutsche Bank",
+          "9,000",
+          "+21%",
+          "Dec 1"
         ],
         [
-          "Building and materials default rate (Fitch)",
-          "9.4% (Nov)",
-          "8.2% (Oct)"
+          "Goldman / Morgan Stanley / Barclays",
+          "8,700",
+          "+17%",
+          "Dec 1"
         ],
         [
-          "Borrowers shifting to PIK (Octus)",
-          "50 / $2.93B (Q3)",
-          "32 / $1.34B (Q1)"
+          "Reuters median, 16 brokerages",
+          "8,350",
+          "+12%",
+          "Dec 15"
         ],
         [
-          "Median non-accruals, non-perpetual BDCs (KBRA)",
-          "3.3% (Q3 '26)",
-          "2.5% (Q3 '25)"
+          "Bloomberg average, 22 strategists",
+          "8,250",
+          "+11%",
+          "Dec 22"
         ],
         [
-          "BCRED redemption requests",
-          "~9% of shares (Q4)",
-          "~10% (Q3)"
+          "Jefferies (cut from 9,000)",
+          "8,200",
+          "+10%",
+          "Dec 15"
+        ],
+        [
+          "J.P. Morgan (cut from 8,200)",
+          "7,700",
+          "+4%",
+          "Dec 15"
         ]
       ]
     },
     "watch": [
-      "Mid-January: Fitch's December default rate, and whether it stays under 6%.",
-      "Late February: listed BDCs' Q4 results: non-accruals, NAV marks, PIK income, dividends.",
-      "Late Q1: first-quarter tender requests at BCRED, Apollo and HPS."
+      "Dec 30 FOMC minutes: how many officials want to keep hiking.",
+      "Jan 27 Fed decision: most big banks forecast a quarter-point hike.",
+      "Mid-January bank earnings: the first test of the $415 EPS estimates."
     ],
-    "src": "Sources: Fitch via Global Finance (Dec 18); Reuters via Kitco, citing Octus, TD Cowen and Morningstar DBRS (Dec 24); KBRA (Dec 2); Reuters via Jamaica Gleaner (Dec 6)."
+    "src": "Sources: Reuters via BNN Bloomberg (Dec 1) and Kitco (Dec 15); Bloomberg via The Star (Dec 22); Reuters/Zawya (Mike Dolan column); The Wealth Advisor (Dec 15); Mortgage Professional America (Dec 1, Dec 14); investingLive (Dec 9, Dec 17); AP via La Nación (Dec 24). Implied moves are our arithmetic."
   },
   "focus": {
     "items": [
       {
-        "tag": "Supply",
-        "title": "The NY Fed's global supply chain pressure index eased to 1.08 in November from 1.26, still well above normal",
-        "rel": "NY Fed Global Supply Chain Pressure Index, Nov",
+        "tag": "Labor",
+        "title": "Jobless claims held at 181,000, under forecasts and tied for the lowest since 1969, as hacked state systems cloud the data",
+        "rel": "Initial jobless claims, week ended Dec 19",
+        "act": "181K",
+        "cons": "190K",
+        "prior": "181K",
         "good": true,
+        "chart": {
+          "t": "Initial jobless claims, weekly, seasonally adjusted (thousands)",
+          "unit": "K",
+          "pts": [
+            [
+              "Jul 11",
+              209
+            ],
+            [
+              "Jul 18",
+              189
+            ],
+            [
+              "Jul 25",
+              198
+            ],
+            [
+              "Aug 1",
+              200
+            ],
+            [
+              "Aug 8",
+              212
+            ],
+            [
+              "Aug 15",
+              207
+            ],
+            [
+              "Aug 22",
+              204
+            ],
+            [
+              "Aug 29",
+              207
+            ],
+            [
+              "Sep 5",
+              207
+            ],
+            [
+              "Sep 12",
+              198
+            ],
+            [
+              "Sep 19",
+              198
+            ],
+            [
+              "Sep 26",
+              199
+            ],
+            [
+              "Oct 3",
+              198
+            ],
+            [
+              "Oct 10",
+              200
+            ],
+            [
+              "Oct 17",
+              195
+            ],
+            [
+              "Oct 24",
+              195
+            ],
+            [
+              "Oct 31",
+              191
+            ],
+            [
+              "Nov 7",
+              202
+            ],
+            [
+              "Nov 14",
+              202
+            ],
+            [
+              "Nov 21",
+              191
+            ],
+            [
+              "Nov 28",
+              181
+            ],
+            [
+              "Dec 5",
+              195
+            ],
+            [
+              "Dec 12",
+              181
+            ],
+            [
+              "Dec 19",
+              181
+            ]
+          ],
+          "src": "Source: U.S. Labor Department via FRED (ICSA), weeks ending Jul 11–Dec 19, 2026"
+        },
         "body": [
-          "<p>The New York Fed's Global Supply Chain Pressure Index fell to 1.08 in November from 1.26 in October, according to Trading Economics; October was revised up from 1.24, and September read 1.36. The index is measured in standard deviations from its long-run average, which has been 0.01 since 1997. Its record is 4.43 in December 2021 and its low is -1.56 in May 2023. There is no consensus forecast; Trading Economics' model sees 1.10 at the end of the quarter and about 0.60 in 2027.</p>",
-          "<p>The trend has been down since the spring shock. The index hit its highest level since 2022 in April, as the Iran war disrupted Strait of Hormuz traffic and lifted fuel costs, and was 1.81 in May before falling to 1.25 in June, PYMNTS reported July 6. Since then it has held between roughly 1.1 and 1.4, about a full standard deviation above normal. The index is a single composite of shipping costs and factory survey measures, so the NY Fed publishes no component breakdown.</p>"
+          "<p>Initial claims for unemployment benefits were unchanged at 181,000 in the week ended Dec. 19, below the 190,000 economists polled by Reuters expected (Bloomberg's survey had 188,000). The four-week average fell to 184,500 from 187,000. Continuing claims dropped 19,000 to 1.652 million in the week ended Dec. 12, the survey week for December's unemployment rate.</p>",
+          "<p>Claims have drifted down since peaking at 230,000 in early June and were 215,000 in the same week of 2025. The catch is the plumbing: cyberattacks hit nearly 40 state unemployment systems, at least 17 states were affected and some shut their portals, and the Labor Department has opened a criminal investigation. Texas claims fell more than 53% in the week ended Dec. 12. Separately, the unemployment rate was 4.0% in November versus 4.5% a year earlier, a drop Reuters tied largely to a smaller labor force. The next report is Thursday, with 185,000 expected.</p>"
         ],
-        "src": "Sources: Trading Economics, World Supply Chain Pressure Index (fetched Dec 25); PYMNTS (Jul 6), citing the New York Fed."
+        "experts": [
+          {
+            "who": "Economists polled by Reuters",
+            "view": "The labor market looks stable, though claims should rise once hacked state portals are fixed and holidays add noise.",
+            "url": "https://gvwire.com/2026/12/23/us-weekly-jobless-claims-unchanged-at-historically-low-levels/",
+            "src": "Reuters via GV Wire (Dec 23)"
+          },
+          {
+            "who": "Economists at Oxford Economics and Citigroup",
+            "view": "Delayed applications from states whose systems were offline will push claims higher when those systems come back.",
+            "url": "https://beinsure.com/news/us-jobless-claims-hit-57-year-low-as-cyberattacks-target-nearly-40-state-insurance-systems/",
+            "src": "Beinsure (Dec 18)"
+          }
+        ],
+        "lean": "Economists quoted see a steady job market but expect the record-low claims to drift up as state backlogs clear.",
+        "src": "Sources: Trading Economics jobless claims page (fetched Dec 28); FRED ICSA; Reuters via GV Wire (Dec 23); Finimize (Dec 23); Beinsure (Dec 18)."
       }
     ]
   },
   "world": {
     "lead": {
-      "kicker": "Iran · Gulf oil",
-      "title": "Gulf oil exports climb back even as tankers keep getting hit",
-      "body": "<p>Two more tankers were struck by drones in Iraqi waters on Dec. 23, the Flora south of Basra and the Wildebeest about an hour later, Seatrade Maritime reported, extending nine days of intensified attacks around Iraq. Iran's Revolutionary Guards also warned that ships doing unauthorized ship-to-ship transfers face tighter monitoring and enforcement.</p><p>Yet the oil is still moving. Middle East exports ran about 22.9 million barrels a day in the week to Dec. 7, close to the 23.3 million pre-war pace (Bloomberg via Gulf News). The cost is in the passage: Hormuz saw 174 transits in the seven days to Dec. 16, about 80% below pre-war levels, per UKMTO. Iran's own exports are shut: no crude has loaded at Kharg since August, and nine laden tankers sit at anchor (UANI, Dec. 22).</p>",
-      "reach": "Through oil and shipping costs: Brent was $90.80 on Dec. 24, up about 51% from a year earlier (Trading Economics), and tanker charters have run near $1 million a day (FT via Gulf News, Dec 24).",
+      "kicker": "Iran · Strait of Hormuz",
+      "title": "Iran brushes off a U.S. offer of direct talks as Hormuz attacks run through Christmas",
+      "body": "<p>Iran's foreign minister, Abbas Araghchi, said there is no serious negotiating process with Washington and the Strait of Hormuz won't reopen until Tehran's demands are met, state-run Nour News reported. That came after Vice President JD Vance and Treasury Secretary Scott Bessent sent Tehran a letter seeking direct talks without intermediaries and without immediate sanctions relief; a senior Iranian official told Reuters it had arrived but had not been answered.</p><p>The shooting hasn't paused. UKMTO, the British maritime agency, reported attacks on vessels in the strait on Dec. 25 and Dec. 27. Over the weekend Iranian media said tankers it accused of carrying smuggled oil hit mines and burned, four on Sunday by one count; Iran's army claimed 11 in two days. Neither count has been independently verified, and the U.S. blockade of Iranian ports remains in place.</p>",
+      "reach": "Through oil: Brent February futures were $89.98 early Dec 28 (Investing.com), headed for their biggest annual gain since 2021, while the IEA's projected surplus of about 2.5 million barrels a day keeps a lid on prices.",
       "views": [
         {
-          "who": "Barun Gupta, maritime intelligence analyst, Vanguard Tech",
-          "view": "The evidence points to Iran itself, not Iraqi militias, behind the Iraqi-waters attacks, a sign Tehran is squeezing Baghdad's exports.",
-          "url": "https://www.dawn.com/news/2053057",
-          "src": "Dawn / AFP (Dec)"
+          "who": "Abbas Araghchi, Iran's foreign minister",
+          "view": "No real talks with Washington are under way, and Hormuz stays shut until Iran's conditions are met.",
+          "url": "https://uk.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5052293",
+          "src": "Investing.com, citing Nour News (Dec 28)"
         },
         {
-          "who": "International Energy Agency",
-          "view": "Sees 2027 supply of about 106.9 million barrels a day against demand of 104.4 million, a roughly 2.5 million-barrel cushion.",
-          "url": "https://gulfnews.com/business/energy/gulf-oil-exports-recover-despite-tanker-attacks-but-hormuz-shipping-comes-at-a-price-1.500793699",
-          "src": "Gulf News, citing WSJ (Dec 24)"
+          "who": "President Donald Trump, in a Fox News interview",
+          "view": "The U.S. campaign is about Iran's economy, even as Iranian military activity in the Gulf has picked up.",
+          "url": "https://uk.investing.com/news/commodities-news/oil-slips-below-90-as-iran-rules-out-talks-hormuz-attacks-persist-5052293",
+          "src": "Investing.com (Dec 28)"
         }
       ]
     },
     "hot": [
       {
-        "r": "Iran / U.S.",
-        "chg": "Dec 23: Trump said no immediate plans for new strikes after talks with Israel; U.S. blockade stays; decision due in January.",
-        "trend": "Pause, not peace",
-        "tc": "std",
-        "ch": "Oil, war-risk insurance",
-        "next": "Trump's January Iran decision"
+        "r": "Iran / Hormuz",
+        "chg": "UKMTO reported attacks Dec 25 and 27; U.S. letter seeking direct talks still unanswered.",
+        "trend": "Escalating at sea",
+        "tc": "esc",
+        "ch": "Oil, tanker rates, insurance",
+        "next": "Iran's reply to the U.S. letter"
       },
       {
         "r": "Russia / Ukraine",
-        "chg": "First 48-hour holiday truce began Dec 23 and runs through Dec 25; Russia warns of a large-scale response to violations.",
-        "trend": "Easing",
-        "tc": "eas",
-        "ch": "European gas, grain",
-        "next": "Next truces Dec 31 and Jan 6"
+        "chg": "48-hour Christmas truce ended Dec 26 with blasts in Kyiv; Lavrov ruled out a permanent ceasefire (TASS, Dec 28).",
+        "trend": "Escalating",
+        "tc": "esc",
+        "ch": "European gas, defense, euro",
+        "next": "Planned truces Dec 31, Jan 6"
       },
       {
         "r": "Japan / yen",
-        "chg": "BoJ hiked to 1.50% Dec 18, 7–2, highest since 1995, and signaled more hikes in 2027.",
-        "trend": "Tightening",
+        "chg": "Yen hit 162.39 per dollar Dec 28, weakest since July's joint U.S.–Japan intervention; BoJ summary flagged weak-yen inflation risk.",
+        "trend": "Intervention risk",
         "tc": "esc",
-        "ch": "JGB yields, yen carry trade",
-        "next": "BoJ opinions summary Dec 27"
+        "ch": "Yen, JGBs, carry trades",
+        "next": "BoJ decision Jan 22"
       },
       {
-        "r": "U.S. / China chips",
-        "chg": "Dec 24: Trump says he will sign the bill curbing China's access to advanced U.S. computing chips.",
+        "r": "China / U.S. chips",
+        "chg": "Beijing vows resolute countermeasures; Reuters says it weighs rare-earth curbs, even a ban. KOSPI fell 2% Dec 28.",
         "trend": "Escalating",
         "tc": "esc",
         "ch": "Chip stocks, rare earths",
-        "next": "Bill signing"
+        "next": "Chip law takes effect Jan 2"
       }
     ],
     "cb": [
@@ -178,7 +311,7 @@
         "d": "2027-01-20",
         "bank": "People's Bank of China (1-yr LPR)",
         "rate": "3.00%",
-        "exp": "Hold for a 20th month; TE sees 3.00%"
+        "exp": "Hold; TE sees 3.00% at quarter-end"
       },
       {
         "d": "2027-01-20",
@@ -242,26 +375,26 @@
         ]
       ]
     },
-    "src": "Sources: Seatrade Maritime (Dec 23); Gulf News (Dec 24); UANI (Dec 22); Dawn/AFP; Trading Economics (Brent, country rate and CPI pages, Dec 25); Anadolu Agency (Dec 23); AP via CTV News (Dec 24)."
+    "src": "Sources: Investing.com (Dec 28); Palestine Chronicle; Rio Times (Dec 28); Grafa/Reuters (Dec 28); Moscow Times (Dec 28); India TV News (Dec 26); Business Today Malaysia (Dec 28); Investing.com Asia FX (Dec 28); Dawn (Dec 25); Trading Economics country rate and CPI pages (Dec 25, Dec 28)."
   },
   "reading": {
-    "kind": "Story",
-    "who": "Julian Robertson",
-    "title": "Right About the Bubble, Out of the Game: Julian Robertson's Last Stand at Tiger",
-    "dek": "Tiger Management's founder refused to chase the dot-com mania and closed his fund instead, which is a lesson in conviction, sizing and survival.",
+    "kind": "Thoughts",
+    "who": "Benjamin Graham",
+    "title": "Mr. Market proposes, the margin of safety disposes",
+    "dek": "Graham's two best-known ideas: one explains where bargains come from, the other is the rule for when to act on them.",
     "body": [
-      "<p>In 1980, Julian Robertson, a North Carolina native, launched <b>Tiger Management</b> with $8 million raised from family, friends and his own savings. His method was easy to describe and hard to execute: own the best businesses he could find, bet against the weakest, and do enough homework to know the difference. For nearly two decades it worked brilliantly. From 1980 to its 1998 peak, Tiger compounded at <b>31.7% a year after fees</b>, against 12.7% for the S&P 500, and posted losses in only four of its 21 years. By 1998 the firm was running $22 billion.</p>",
-      "<p>Then the late 1990s turned on him. During the Russian financial crisis and the near-collapse of Long-Term Capital Management in 1998, Tiger gave back most of roughly $2 billion in gains on a yen position when the currency lurched violently in a single day. Its largest stock holding, US Airways, in which Tiger controlled about a quarter of the company, became a persistent drag. Meanwhile, the market was lavishly rewarding exactly what his discipline told him to avoid.</p>",
-      "<p>That tension is the heart of the story. As internet shares soared, Tiger deliberately kept its technology exposure light. Robertson saw the mania as irrational and refused to chase it, even as some of his own staff wanted a piece of the boom. Being early on a bubble can look identical to being wrong, and for a painful stretch Tiger looked wrong while the fund struggled to recover.</p>",
-      "<p>In March 2000, rather than abandon his approach, Robertson closed the fund and handed outside capital back to investors. Not long afterward the dot-com bubble burst, vindicating his read on valuations, though too late to save Tiger. He kept managing his own fortune and later said he made 76.7% in 2007 by shorting subprime securities. He also seeded and mentored a generation of managers, the so-called <b>Tiger Cubs</b>, including Stephen Mandel of Lone Pine, Lee Ainslie of Maverick and Chase Coleman III.</p>",
-      "<p>The lesson cuts two ways. Robertson was right about the bubble, yet a concentrated book, a currency bet gone wrong and one stubborn holding nearly sank him first; sizing and survival matter as much as conviction. And he chose the integrity of his process over chasing performance, a choice that history, and his protégés, ultimately validated. When valuations stretch and money gets more expensive, patience is a position, but only if your portfolio is built to survive the wait.</p>"
+      "<p><b>Benjamin Graham</b> (1894–1976) was born in London, graduated from Columbia at 20, and later taught investing at Columbia Business School, where Warren Buffett was among his students. With David Dodd he wrote <i>Security Analysis</i> (1934), and he followed it with <i>The Intelligent Investor</i> in 1949. From 1936 to 1956 he ran Graham-Newman with Jerome Newman; the fund's 1948 purchase of half of GEICO for $712,500 became one of the great investments of the century. Two of his ideas still anchor value investing, and they work best as a pair.</p>",
+      "<p>The first is <b>Mr. Market</b>. Graham asked readers to picture owning a stake in a private business alongside an excitable partner who shows up every day naming a price at which he will buy you out or sell you more. Some days he is euphoric and his price is absurd; other days he is gloomy and practically giving shares away. The business underneath changes slowly, while his mood changes daily. Crucially, you are never obliged to trade. His quotes are an option you hold, not instructions you must follow.</p>",
+      "<p>The second is the <b>margin of safety</b>, a discipline about price. Buy only when a security trades well below a sober estimate of its intrinsic value, and treat the gap as a cushion. Valuations are always imprecise: earnings disappoint, rates move, forecasts miss. A wide enough discount means you can be partly wrong and still avoid serious harm. It is less a tool for maximizing gains than a defense against permanent loss.</p>",
+      "<p>The two ideas fit together neatly. Mr. Market explains where bargains come from; the margin of safety tells you what to do when he offers one. Without his mood swings, prices would hug value and discounts would be rare. Without a valuation anchor, his moods are just noise, or worse, contagious. Combined, they turn volatility from a threat into an opportunity: estimate value, wait, and act only when pessimism opens a real gap. When euphoria pushes prices well above value, the same framework says to trim or sit still rather than chase.</p>",
+      "<p>The hard part is temperament, not arithmetic. Graham's approach asks investors to do nothing most of the time, to tolerate looking foolish while the crowd is making money, and to buy when the headlines are worst. That is why it is simple to state, difficult to practice, and still worth revisiting.</p>"
     ],
     "takeaways": [
-      "Stretched tech valuations can stay stretched; size skeptical bets so you can outlast them.",
-      "With the 10-year above 5%, waiting in cash or Treasuries now pays you.",
-      "Oil shocks bring violent macro moves; one big currency or commodity bet can erase years."
+      "With 10-year Treasuries near 5%, stocks need a wider discount to earn their place.",
+      "Strategists' 2027 targets are Mr. Market's mood in print; anchor on value instead.",
+      "Fed hikes and Gulf headlines will stir his moods; let him come to you."
     ],
-    "src": "Read more: Wikipedia, \"Julian Robertson\" (en.wikipedia.org/wiki/Julian_Robertson) and \"Tiger Management\" (en.wikipedia.org/wiki/Tiger_Management)."
+    "src": "Read more: Benjamin Graham, The Intelligent Investor (1949), the chapters on Mr. Market and on margin of safety; Wikipedia, \"Benjamin Graham\" and \"Mr. Market\"."
   },
   "econ": [
     {
@@ -285,24 +418,34 @@
   ],
   "cal": [
     {
-      "d": "2026-12-25",
-      "tag": "Markets",
-      "e": "Markets closed for Christmas",
+      "d": "2026-12-29",
+      "tag": "Housing",
+      "e": "Case-Shiller 20-city home prices, Oct",
       "act": null,
-      "cons": null,
-      "prior": null,
+      "cons": "2.4%",
+      "prior": "2.6%",
       "good": null,
-      "why": "No trading, no data"
+      "why": "Home price growth still cooling?"
     },
     {
       "d": "2026-12-30",
       "tag": "Fed",
-      "e": "FOMC minutes, Dec 8–9 meeting (expected)",
+      "e": "FOMC minutes, Dec 8–9 meeting",
       "act": null,
       "cons": null,
       "prior": null,
       "good": null,
       "why": "How many more hikes?"
+    },
+    {
+      "d": "2026-12-31",
+      "tag": "Labor",
+      "e": "Initial jobless claims",
+      "act": null,
+      "cons": "185K",
+      "prior": "181K",
+      "good": null,
+      "why": "Hacked states may push filings up"
     },
     {
       "d": "2027-01-01",
@@ -312,7 +455,37 @@
       "cons": null,
       "prior": null,
       "good": null,
-      "why": "Bond market also shut"
+      "why": "Bonds close early Dec 31"
+    },
+    {
+      "d": "2027-01-02",
+      "tag": "Policy",
+      "e": "China chip-export law takes effect",
+      "act": null,
+      "cons": null,
+      "prior": null,
+      "good": null,
+      "why": "Watch for Beijing's retaliation"
+    },
+    {
+      "d": "2027-01-05",
+      "tag": "Factories",
+      "e": "ISM manufacturing PMI, Dec",
+      "act": null,
+      "cons": "55.5",
+      "prior": "55.4",
+      "good": null,
+      "why": "Prices paid were 70.2 in November"
+    },
+    {
+      "d": "2027-01-05",
+      "tag": "Labor",
+      "e": "JOLTS job openings, Nov",
+      "act": null,
+      "cons": null,
+      "prior": null,
+      "good": null,
+      "why": "Is hiring demand fading?"
     },
     {
       "d": "2027-01-08",
@@ -333,6 +506,26 @@
       "prior": null,
       "good": null,
       "why": "November held at 3.7%"
+    },
+    {
+      "d": "2027-01-14",
+      "tag": "Inflation",
+      "e": "December PPI",
+      "act": null,
+      "cons": null,
+      "prior": null,
+      "good": null,
+      "why": "Pipeline price pressure"
+    },
+    {
+      "d": "2027-01-18",
+      "tag": "Markets",
+      "e": "Markets closed for MLK Day",
+      "act": null,
+      "cons": null,
+      "prior": null,
+      "good": null,
+      "why": "Long weekend"
     }
   ],
   "tape": [
@@ -487,7 +680,7 @@
       "pl": "Week",
       "pc": "−$0.229",
       "y": "+$1.242",
-      "why": "Week of Dec 21; holiday delays the next EIA print."
+      "why": "Week of Dec 21; holiday delays the Dec 28 EIA print."
     },
     {
       "n": "Baltic Dry Index",
@@ -496,19 +689,11 @@
       "pc": "+4.5%",
       "y": "+72.6%",
       "why": "Dec 24; slipped 11 points from Dec 23."
-    },
-    {
-      "n": "Drewry World Container Index",
-      "v": "$4,609/FEU",
-      "pl": "Week",
-      "pc": "+6%",
-      "y": null,
-      "why": "Dec 17; third weekly gain, highest since July."
     }
   ],
   "also": "",
-  "sport": "",
-  "foot": "Sources: NY Fed API (SOFR Dec 23; refs Nov 23, Jun 23, Dec 23 '25); U.S. Treasury CSV (2Y/5Y/10Y/30Y Dec 24; refs from series Nov 24, Jun 24, Dec 24 '25); Freddie Mac PMMS (Dec 24); stock closes Dec 24 from secondary copies (Conservative Daily News citing AP/CNBC; The Bay Area Brief), the AP 'How major US stock indexes fared' item for Dec 24 was not found; Nasdaq % computed from the Dec 23 close; 1Y-ago closes Dec 24, 2025 (S&P 6,932.05, Dow 48,731.16, Nasdaq 23,613.31) from AP search-result copies (Star Tribune, WTOP), not opened; WTI $80.93 is Trading Economics' Dec 24 price, not a confirmed NYMEX settle; WTI Dec 24, 2025 $58.35 (Xinhua via The Star); Dollar 106.12 derived from TE's Dec 25 quote (106.1095, −0.0145), not a published close; y/y is TE's +8.25%. Trading Economics (GSCPI, BDI, crude, dollar, country pages); EIA; Mastercard; Fitch/GFMag; Reuters/Kitco; KBRA; Seatrade; Gulf News; UANI; FMT/AFP; Coinpaper (FedWatch, Dec 21).<br>Notes: Data in focus has no chart (no full monthly GSCPI series obtained) and no expert reactions (none found on the November print); September 1.36 is from TE's calendar 'previous'. Drewry Dec 24 print not found (carried Dec 17). No Dec 24 sports result confirmed, so sport is blank. FOMC minutes date inferred. World Desk: Seatrade details via search snippet (page 403); Gupta view from an undated Dawn/AFP page; central bank rows from TE pages Dec 25; real rates unchanged (all CPI Nov 2026). No new calendar releases with consensus found for Dec 28–31.",
+  "sport": "The Chargers edged the Dolphins 22–20 Sunday on Cameron Dicker's 30-yard field goal with 1:35 left; Miami's 58-yard try clanged off the upright, leaving the 1–14 Dolphins atop the 2027 draft order.",
+  "foot": "Sources: NY Fed API (SOFR Dec 23, the latest published; Dec 24 posts 8am ET Dec 28; refs carried); U.S. Treasury CSV (2Y/5Y/10Y Dec 24, unchanged: no trading Dec 25); markets strip carried from Dec 24 (no U.S. session since; see Friday's notes on secondary sources and the unconfirmed WTI settle); CNBC (Dec 28: yields, LSEG hike odds, auctions); Newsquawk (Dec 24); Trading Economics (claims, durable goods, Case-Shiller, ISM, BDI, country rates); FRED ICSA; BLS 2027 schedule; EIA; NBC Sports/PFT (Dec 27).<br>Notes: Data in focus chart is weekly, not monthly (claims are a weekly series); no named economist reacted to the Dec 23 print, so views are attributed to firms/polls. Durable goods release date not confirmed (TE page). Drewry WCI left out: no Dec 24 assessment found (last Dec 17, $4,609/FEU). Iran tanker-mine counts are Iranian claims, unverified; Vance/Bessent letter date not given (Palestine Chronicle citing Reuters). World Desk central bank rows carried from Dec 25 TE pages (BoK, PBoC, BoJ rechecked Dec 28); real rates unchanged (all CPI Nov 2026; G20 list tables did not load Dec 28). Chicago PMI omitted from calendar (date unconfirmed). Fed odds: LSEG ~87% (CNBC Dec 28), CME FedWatch 85% (Fox Business Dec 23).",
   "series": [
     [
       "2021-10-12",
@@ -8314,10 +8499,6 @@
   "log": {
     "dive": [
       {
-        "d": "2026-11-02",
-        "t": "Uncle Sam's $2 trillion year, and the interest bill is driving"
-      },
-      {
         "d": "2026-11-03",
         "t": "The $166 billion refund is mostly back. The tariffs aren't gone."
       },
@@ -8472,14 +8653,13 @@
       {
         "d": "2026-12-25",
         "t": "Private credit's exits are calming down. Its loans aren't."
+      },
+      {
+        "d": "2026-12-28",
+        "t": "Wall Street still sees stocks higher in 2027. The Fed is now its biggest fear."
       }
     ],
     "corner": [
-      {
-        "d": "2026-11-02",
-        "who": "Julian Robertson",
-        "kind": "Story"
-      },
       {
         "d": "2026-11-03",
         "who": "David Swensen",
@@ -8674,13 +8854,14 @@
         "d": "2026-12-25",
         "who": "Julian Robertson",
         "kind": "Story"
+      },
+      {
+        "d": "2026-12-28",
+        "who": "Benjamin Graham",
+        "kind": "Thoughts"
       }
     ],
     "focus": [
-      {
-        "d": "2026-11-02",
-        "t": "Q3 employment costs rose 0.8%, in line, as benefits outpaced wages"
-      },
       {
         "d": "2026-11-03",
         "t": "October ISM manufacturing rose to 55.5, beating forecasts, as production hit a four-year high"
@@ -8836,13 +9017,13 @@
       {
         "d": "2026-12-25",
         "t": "The NY Fed's global supply chain pressure index eased to 1.08 in November from 1.26, still well above normal"
+      },
+      {
+        "d": "2026-12-28",
+        "t": "Jobless claims held at 181,000, under forecasts and tied for the lowest since 1969, as hacked state systems cloud the data"
       }
     ],
     "world": [
-      {
-        "d": "2026-11-02",
-        "t": "Trump gives Iran talks more time, and oil gives back some of its war premium"
-      },
       {
         "d": "2026-11-03",
         "t": "Australia hikes to an 18-year high on a split vote, and says it may not be done"
@@ -8998,6 +9179,10 @@
       {
         "d": "2026-12-25",
         "t": "Gulf oil exports climb back even as tankers keep getting hit"
+      },
+      {
+        "d": "2026-12-28",
+        "t": "Iran brushes off a U.S. offer of direct talks as Hormuz attacks run through Christmas"
       }
     ]
   }
