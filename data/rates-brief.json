@@ -1,290 +1,243 @@
 {
-  "headline": "Bond buyers got choosier at Monday's 2-year auction as traders all but locked in a January Fed hike, with Wednesday's minutes up next.",
-  "dateline": "Tuesday, December 29, 2026 · closes as of Mon Dec 28",
-  "ustDate": "Dec 28, 2026",
+  "headline": "The Fed's December minutes land at 2 p.m. ET today, with markets pricing about an 85% chance of another hike in January and the 10-year at 5.07%.",
+  "dateline": "Wednesday, December 30, 2026 · closes as of Tue Dec 29",
+  "ustDate": "Dec 29, 2026",
   "rundown": [
     {
       "tag": "Fed",
-      "h": "Hike odds hit a new high before Wednesday's minutes.",
-      "p": "Markets now price an 88% chance the Fed raises rates again at its Jan. 26–27 meeting, a new high, up from about 84% on CME FedWatch a week earlier. Minutes of the Dec. 8–9 meeting land Wednesday at 2 p.m. ET; the tone on how many more hikes are coming will set the path for floating-rate borrowers into 2027.",
-      "url": "https://investrade.com/market-review-december-28-2026/",
-      "src": "Investrade (Dec 28); Phemex/CME FedWatch (Dec 21)"
+      "h": "Today's minutes test how hawkish the Fed really is.",
+      "p": "December's hike to 4.00–4.25% was unanimous, but the dots weren't timid: the median sees 4.625% by end-2027, with nine of 18 officials penciling in 50bp more and eight 75bp. Waller argued for a half-point move before settling for 25bp. Traders will read the 2 p.m. ET minutes for how many others wanted more, and how soon.",
+      "url": "https://www.newsquawk.com/headlines/primer-fomc-minutes-due-wednesday-december-30th-at-1900gmt1400est",
+      "src": "Newsquawk (Dec 24)"
     },
     {
       "tag": "Rates",
-      "h": "The 2-year auction drew its weakest demand of the month.",
-      "p": "Monday's 2-year note sale cleared at 4.864% with a bid-to-cover of 2.47, down 0.18 from the prior 2-year sale and the softest of December's auctions. Indirect bidders, a proxy for foreign buyers, took 56.0%, also the month's low. The 5-year sale follows this week; another soft result would keep pressure on the middle of the curve.",
-      "url": "https://thevaultreport.com/treasury-auctions/2026-12",
-      "src": "The Vault Report (Dec 28)"
+      "h": "The 5-year auction was soft too.",
+      "p": "Treasury sold $70 billion of 5-year notes Monday at 4.888%, about 17bp above November's sale. The bid-to-cover of 2.26 was below the 2.32 average of the prior six auctions, though indirect bidders took a healthy 61.4%. Two soft sales in one day explain why the middle of the curve keeps grinding higher into year-end.",
+      "url": "https://cryptobriefing.com/treasury-70-billion-5-year-note-auction/",
+      "src": "Crypto Briefing (Dec 28)"
     },
     {
-      "tag": "Trade",
-      "h": "The goods trade gap hit an all-time high in November.",
-      "p": "The advance goods deficit widened to $162.7 billion from $149.7 billion, far past the $146 billion expected. Exports fell 3.0% to $210.9 billion while imports rose 1.8% to a record $373.6 billion, led by a 5.2% jump in capital goods. A gap that wide subtracts from fourth-quarter GDP, and the import surge means more goods landing in U.S. warehouses.",
-      "url": "https://tradingeconomics.com/united-states/goods-trade-balance",
-      "src": "Trading Economics (Dec 28)"
+      "tag": "Housing",
+      "h": "Contract signings for homes fell off a cliff in November.",
+      "p": "Pending home sales were down 18.8% from a year earlier, worse than the 18.0% drop expected and the biggest decline since May 2023, per Trading Economics. With 30-year mortgage rates above 7%, fewer signed contracts now mean fewer closings into early 2027. The December reading is due Jan. 19.",
+      "url": "https://tradingeconomics.com/united-states/pending-home-sales",
+      "src": "Trading Economics (read Dec 30)"
     },
     {
-      "tag": "Trade",
-      "h": "A 50% tariff on Canadian cars could start Friday.",
-      "p": "Trump may lift tariffs on Canadian vehicles and auto parts to 50% on Jan. 1, a move first announced in late August when the auto rate was 25%. It would hit GM, Ford, Toyota and Honda, which run deeply integrated plants on both sides of the border. There was no confirmation Monday that the increase will take effect.",
-      "url": "https://aljazeera.com/economy/2026/8/24/trump-slams-canada-with-new-50-percent-auto-tariffs-for-2027",
-      "src": "Investrade (Dec 28); Al Jazeera (Aug 24)"
+      "tag": "Banks",
+      "h": "Bank profits cooled off their five-year high.",
+      "p": "A St. Louis Fed analysis out Dec. 28 shows U.S. banks' return on assets fell to 1.14% in the third quarter from 1.30%, mainly on weaker trading revenue. Margins actually widened, to 3.29% from 3.23%. The cracks are in credit: card loans past due or nonaccruing rose to 3.03% and commercial real estate to 1.52%.",
+      "url": "https://econotimes.com/US-bank-earnings-fall-from-five-year-high-St-Louis-Fed-says-1790153",
+      "src": "EconoTimes / St. Louis Fed (Dec 28)"
     },
     {
-      "tag": "Tech",
-      "h": "AI's money machine shows its first wobble.",
-      "p": "The Financial Times reported OpenAI's revenue growth slowed and its fourth quarter missed internal targets, raising questions about a valuation above $1 trillion ahead of a planned 2027 IPO. Memory makers Micron and SanDisk also fell after the U.S. removed China's Changxin Memory from its 1260H list of Chinese military companies. Both matter for the AI spending that has carried earnings this year.",
-      "url": "https://investrade.com/market-review-december-28-2026/",
-      "src": "Investrade, citing the FT (Dec 28)"
+      "tag": "Energy",
+      "h": "The emergency oil stash is the smallest on record.",
+      "p": "Crude in the U.S. Strategic Petroleum Reserve has fallen to 255.7 million barrels, the lowest since records began in 1982, per Energy Department data cited by Reuters. That leaves Washington less room to cushion prices if Gulf supply worsens, at a time when tanker attacks are still being reported near Hormuz.",
+      "url": "https://live.euronext.com/en/financial-news/oil-futures-stabilise-after-spike-us-strike-cuba",
+      "src": "Reuters via Euronext (Dec 28)"
     }
   ],
   "dive": {
-    "kicker": "Shale",
-    "title": "Oil is near $80. Shale is drilling a little more, and spending no more.",
-    "dek": "Rig counts are at their highest since early 2024, but producers are budgeting for lower prices and the majors are moving money abroad.",
+    "kicker": "Plumbing",
+    "title": "The Fed is hiking, but its balance sheet is still growing",
+    "dek": "The money markets' spare cash is gone, which leaves interest rates to do all the Fed's inflation fighting and makes this year-end a stress test.",
     "body": [
-      "<p>In past cycles, $80 oil was a starting gun for the Permian. This time the shale patch is answering the Iran war's price spike with a shrug. Baker Hughes counted <b>612</b> rigs in the week to Dec. 18, the most since April 2024 and 70 more than a year earlier, with oil rigs at 476. Weekly EIA estimates put U.S. crude output at <b>14.2 million barrels a day</b> in mid-December, and the EIA's December outlook sees output rising to 14.3 million in 2027 from 13.9 million this year. More, yes. A boom, no.</p>",
-      "<p>The Dallas Fed's fourth-quarter energy survey, taken Dec. 2–10, explains why. Its capital-spending index fell to 22.4 from 32.8 and the E&amp;P company outlook dropped to 12.9 from 50.0, even as the production index rose to 32.1. Producers are planning 2027 around <b>$73 WTI</b>, well below the market, and 72% said they would not change activity much even if prices stay well above budget through mid-2027. Service companies say rigs aren't the bottleneck; skilled crews are.</p>",
-      "<p>The majors are leaning the same way. Chevron's 2027 budget cuts its shale spending about 15% to roughly $5 billion and lifts international upstream to $10.1–10.5 billion, while it holds Permian output on a plateau above 1 million barrels a day. The EIA expects Brent to fall to an $85 average in 2027 from $96 this year as global inventories build by 3.4 million barrels a day in the first half.</p>",
-      "<p>For investors, that's a mixed message. Capital discipline keeps producer balance sheets clean and payouts flowing, but it also means U.S. supply won't race to cap prices if the Gulf gets worse, leaving oil, diesel and inflation more exposed to Hormuz headlines. What would change it: WTI holding well above budget into spring, which could pull the 52% of producers already planning higher 2027 spending further up.</p>"
+      "<p>The Fed raised rates on Dec. 9, to 4.00–4.25%. Its balance sheet, though, isn't shrinking. Total assets were <b>$6.81 trillion</b> in the week ended Dec. 23, up $184 billion from a year earlier. Since December 2025 the Fed has been buying Treasury bills to keep bank reserves \"ample,\" and every dollar its mortgage bonds pay down gets rolled into more bills. Officials call this plumbing, not stimulus. Still, it's an odd look: the brake is on, and the gas tank keeps quietly topping itself up.</p>",
+      "<p>The reason is that the system's spare liquidity is gone. Reserves were <b>$3.006 trillion</b> in the week to Dec. 23, basically flat on the year (down $5 billion). The Fed's overnight reverse repo facility, the cash pile that soaked up the excess of the QE years, took in just <b>$850 million</b> on Dec. 24, against a $2.554 trillion peak in December 2022. With that buffer gone, money-market rates lean on the ceiling: SOFR printed 4.19% on Dec. 23, four basis points above the 4.15% the Fed pays on reserves. Banks also pulled $64.8 billion from the Fed's standing repo facility over Nov. 27 and Nov. 30.</p>",
+      "<p>Why should an investor care? With no reverse-repo cushion left, every swing in the Treasury's cash account, $873 billion in the week to Dec. 23, lands directly on bank reserves. Tighter repo raises costs for leveraged players, like hedge funds running Treasury basis trades and dealers warehousing a flood of new debt, and that can show up in wider spreads for everyone else. It also boxes the Fed in: <i>shrinking</i> the balance sheet to fight 3.7% inflation isn't really on the menu without straining the pipes, so interest rates have to do all the tightening.</p>",
+      "<p>The first test comes tomorrow. Year-end is when banks trim their balance sheets for regulators, and standing repo usage hit a record <b>$74.6 billion</b> on Dec. 31, 2025. A quiet print would say $3 trillion in reserves is enough. A bigger draw could push the Fed to restart bill purchases, which ran at $40 billion a month in early 2026 and have been at zero since mid-August. Then comes April tax season, when the Treasury's cash pile typically swells and pulls reserves out of the system.</p>"
     ],
     "table": {
-      "cap": "Dallas Fed Energy Survey, Q4 2026 vs Q3 (index readings)",
+      "cap": "The Fed's plumbing, late December 2026",
       "cols": [
         "Measure",
-        "Q4",
-        "Q3"
+        "Latest",
+        "Comparison"
       ],
       "rows": [
         [
-          "Business activity",
-          "20.1",
-          "38.8"
+          "Fed total assets (wk to Dec 23)",
+          "$6.81T",
+          "+$184B y/y"
         ],
         [
-          "Oil production",
-          "32.1",
-          "20.7"
+          "Fed Treasury holdings (wk to Dec 23)",
+          "$4.61T",
+          "+$392B y/y"
         ],
         [
-          "Capital spending",
-          "22.4",
-          "32.8"
+          "Bank reserves (wk to Dec 23)",
+          "$3.006T",
+          "−$5B y/y"
         ],
         [
-          "E&P company outlook",
-          "12.9",
-          "50.0"
+          "Overnight reverse repo (Dec 24)",
+          "$0.85B",
+          "$2.554T peak, Dec 2022"
         ],
         [
-          "Uncertainty",
-          "35.6",
-          "29.8"
+          "SOFR vs. rate paid on reserves (Dec 23)",
+          "4.19%",
+          "4.15%"
         ]
       ]
     },
     "watch": [
-      "Friday's Baker Hughes count: does the rig climb continue past 612?",
-      "Jan. 13 EIA outlook: first full update of 2027 output and prices.",
-      "Late-January shale earnings: any 2027 budgets raised above $73 oil?"
+      "Dec 31: year-end standing repo usage vs. last year's $74.6B record.",
+      "Jan 26–27 FOMC: any restart of bill purchases or balance-sheet talk.",
+      "Thursdays: the Fed's H.4.1 on reserves and the Treasury's cash account."
     ],
-    "src": "Sources: Baker Hughes via Reuters/BOE Report (Dec 18); EIA weekly via Newsquawk (Dec 16); EIA STEO via Oil & Gas Journal (Dec 8); Dallas Fed Energy Survey (Dec 16); Oilprice.com (Dec 9)."
+    "src": "Sources: Federal Reserve H.4.1 (week ended Dec 23, released Dec 28); Fed implementation note (Dec 9); Fed Balance Sheet Developments (Nov 2026, updated Dec 11); Prime Rates (Dec 27); 24/7 Wall St. (Dec 1)."
   },
   "focus": {
     "items": [
       {
-        "tag": "Factories",
-        "title": "Texas factory activity slipped to -1.9 in December, far under forecasts, while raw-material prices paid rose to 45.8",
-        "rel": "Dallas Fed Texas Manufacturing Outlook Survey, Dec",
-        "act": "-1.9",
-        "cons": "6.5",
-        "prior": "6.8",
-        "good": false,
+        "tag": "Housing",
+        "title": "Home prices rose 2.4% a year in October across 20 cities, as expected, slowing for a second month and trailing 3.7% inflation",
+        "rel": "S&P Cotality Case-Shiller 20-city home prices, Oct",
+        "act": "2.4%",
+        "cons": "2.4%",
+        "prior": "2.6%",
+        "good": null,
         "chart": {
-          "t": "Dallas Fed general business activity index",
-          "unit": "",
+          "t": "Case-Shiller 20-city index, y/y % (computed from seasonally adjusted levels)",
+          "unit": "%",
           "pts": [
             [
-              "Jan '25",
-              14.6
-            ],
-            [
-              "Feb '25",
-              -8.5
-            ],
-            [
-              "Mar '25",
-              -16.2
-            ],
-            [
-              "Apr '25",
-              -35.9
-            ],
-            [
-              "May '25",
-              -15.3
-            ],
-            [
-              "Jun '25",
-              -12.7
-            ],
-            [
-              "Jul '25",
-              1.2
-            ],
-            [
-              "Aug '25",
-              -1.7
-            ],
-            [
               "Sep '25",
-              -8.8
+              1.41
             ],
             [
               "Oct '25",
-              -4.8
+              1.35
             ],
             [
               "Nov '25",
-              -10.6
+              1.47
             ],
             [
               "Dec '25",
-              -11.3
+              1.48
             ],
             [
               "Jan '26",
-              -1.2
+              1.28
             ],
             [
               "Feb '26",
-              0.2
+              0.99
             ],
             [
               "Mar '26",
-              -0.2
+              0.97
             ],
             [
               "Apr '26",
-              -2.3
+              1.24
             ],
             [
               "May '26",
-              0.4
+              1.75
             ],
             [
               "Jun '26",
-              0
+              2.19
             ],
             [
               "Jul '26",
-              1.3
+              2.47
             ],
             [
               "Aug '26",
-              11.6
+              2.61
             ],
             [
               "Sep '26",
-              9.8
+              2.56
             ],
             [
               "Oct '26",
-              13.4
-            ],
-            [
-              "Nov '26",
-              6.8
-            ],
-            [
-              "Dec '26",
-              -1.9
+              2.45
             ]
           ],
-          "src": "Source: Federal Reserve Bank of Dallas via FRED (BACTSAMFRBDAL), Jan 2025–Dec 2026"
+          "src": "Source: S&P Cotality Case-Shiller via FRED (SPCS20RSA), y/y computed; Sep 2025–Oct 2026"
         },
         "body": [
-          "<p>The Dallas Fed's general business activity index fell to -1.9 in December from 6.8, against a 6.5 consensus on Trading Economics, its lowest since April. The headline measures executives' sense of the broader economy, and it moved opposite the hard activity gauges: production jumped to 20.2 from 4.4 and new orders turned positive at 5.1 from -1.0.</p>",
-          "<p>On costs, the raw-materials prices-paid index rose to 45.8 from 41.7, while prices received for finished goods eased to 25.7 from 29.4, a squeeze on margins. Wages and benefits slowed to 22.8 and employment to 8.0. Looking ahead, future production climbed to 48.6, but expected business activity six months out fell to 23.9 from 30.3. The index swung from -35.9 in April 2025 to 13.4 in October 2026 before this drop. Treasury yields barely moved Monday: the 5-year rose 1bp and the 10-year held at 5.04%.</p>"
+          "<p>The 20-city composite rose 2.4% from a year earlier in October, matching the consensus on Trading Economics and down from 2.6% in September. The national index gained 1.9% and the 10-city 3.4%. Before seasonal adjustment the national index fell 0.4% on the month, and 17 of 19 reporting metros declined; after adjustment it rose 0.1%, with 14 of 19 up. Detroit was not reported because of recording delays.</p>",
+          "<p>The 20-city pace bottomed near 1.0% in February–March 2026, climbed to about 2.6% by August and has eased since. Chicago (+6.5%), New York (+5.3%) and Miami (+4.7%) led; Seattle (−2.8%) was weakest. With CPI at 3.7%, inflation-adjusted home values have fallen for 17 straight months. The 30-year fixed mortgage rate peaked at 7.4% in mid-October and ended the month at 7.2%, more than a point above a year earlier. The 10-year yield rose 3bp to 5.07% on the day.</p>"
         ],
         "experts": [
           {
-            "who": "A transportation-equipment maker (Dallas Fed survey respondent)",
-            "view": "Higher interest rates are hurting affordability for its customers, a cost the respondent says the Fed is underrating.",
-            "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
-            "src": "Dallas Fed (Dec 28)"
+            "who": "Nicholas Godec, S&P Dow Jones Indices",
+            "view": "Nominal price growth is fading faster than inflation, and most of October's monthly drop looks seasonal rather than a new leg down.",
+            "url": "https://press.spglobal.com/2026-12-29-S-P-COTALITY-CASE-SHILLER-INDEX-REPORTS-ANNUAL-GAIN-IN-OCTOBER-2026",
+            "src": "S&P Dow Jones Indices (Dec 29)"
           },
           {
-            "who": "A fabricated-metals manufacturer (Dallas Fed survey respondent)",
-            "view": "Structural steel costs have become the biggest strain on its business.",
-            "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
-            "src": "Dallas Fed (Dec 28)"
-          },
-          {
-            "who": "A printing firm (Dallas Fed survey respondent)",
-            "view": "Tariff policy is the main source of uncertainty in its planning.",
-            "url": "https://www.dallasfed.org/research/surveys/tmos/2026/2612",
-            "src": "Dallas Fed (Dec 28)"
+            "who": "Nicholas Godec, S&P Dow Jones Indices",
+            "view": "Regional splits now define the cycle, with a 9.4-point gap between the strongest and weakest metros.",
+            "url": "https://press.spglobal.com/2026-12-29-S-P-COTALITY-CASE-SHILLER-INDEX-REPORTS-ANNUAL-GAIN-IN-OCTOBER-2026",
+            "src": "S&P Dow Jones Indices (Dec 29)"
           }
         ],
-        "lean": "Respondents quoted by the Dallas Fed point to rates, steel costs and tariffs, not demand, as the main drags.",
-        "src": "Sources: Dallas Fed TMOS (Dec 28); Trading Economics Dallas Fed index page (fetched Dec 29); FRED BACTSAMFRBDAL; U.S. Treasury yield CSV (Dec 28)."
+        "src": "Sources: S&P Cotality Case-Shiller release (Dec 29); Trading Economics Case-Shiller page (read Dec 30); FRED SPCS20RSA; U.S. Treasury yield CSV (Dec 29)."
       }
     ]
   },
   "world": {
     "lead": {
-      "kicker": "China · Chips",
-      "title": "Trump lets the China chip bill become law, and Beijing weighs a rare-earth reply",
-      "body": "<p>Trump said on Truth Social on Dec. 27 that he will neither sign nor veto the Export Controls Modernization Act, so it becomes law at the turn of the year; Senate holiday sessions rule out a pocket veto. The law bars almost all advanced AI chip sales to China for at least 18 months and requires exporters to track where chips end up. Trump called the bill damaging and said a planned Chinese order to double U.S. farm purchases is dead, though Beijing has not cancelled any.</p><p>China's foreign ministry pushed back again Monday and promised decisive countermeasures without saying what they are. Reuters reports Beijing is weighing broad limits on rare-earth exports, up to a ban. It tightened rare-earth quota and tracing rules on Dec. 23 but has imposed no new export ban.</p>",
-      "reach": "Through chip stocks and supply chains: South Korea's KOSPI fell about 2% on Dec 28, with SK Hynix down 3.7%, then rebounded 1.7% on Dec 29; Western rare-earth miners rose premarket Dec 28.",
+      "kicker": "Iran · Hormuz · Cuba",
+      "title": "Two war zones, and oil keeps sliding: traders bet on a 2027 glut",
+      "body": "<p>Oil had every excuse to rally this week. Iran's military said four tankers caught fire after hitting mines near the Strait of Hormuz on Dec. 26, and UKMTO reported a tanker struck by a projectile about 33 km northeast of Khasab, Oman, on Dec. 27. Tehran also brushed off a U.S. offer of direct talks, with Foreign Minister Araghchi saying there are no serious negotiations until the blockade and oil sanctions go. Then U.S. jets struck a Havana shipyard on Dec. 28 and Cuba cut diplomatic ties.</p><p>Instead, Brent briefly topped $91 on the Cuba news and gave it back within hours. Cuba is a net importer that hasn't taken crude cargoes since March, per Kpler. Hormuz flows are still about 30% below pre-war levels, but forecasters are increasingly looking past the war to a supply surplus next year.</p>",
+      "reach": "Through oil and diesel: Brent settled at $89.37 on Dec 29, down 0.9% on the day and off more than $1 since the Cuba spike, while U.S. emergency crude stocks sit at a record-low 255.7 million barrels.",
       "views": [
         {
-          "who": "President Donald Trump, on Truth Social",
-          "view": "The bill does damage, and China's planned doubling of U.S. farm purchases is off, but he won't block it.",
-          "url": "https://investinglive.com/stocks/no-veto-from-trump-china-chip-curbs-set-to-become-law-despite-his-farm-warning/",
-          "src": "investingLive (Dec 27)"
+          "who": "Janiv Shah, Rystad Energy",
+          "view": "Hormuz still matters because tanker strikes keep coming, and the market prices only a slim chance of a fix before well into the first quarter.",
+          "url": "https://live.euronext.com/en/financial-news/oil-futures-stabilise-after-spike-us-strike-cuba",
+          "src": "Reuters via Euronext (Dec 28)"
         },
         {
-          "who": "China's Foreign Ministry",
-          "view": "The law would seriously damage relations, and Beijing will answer with decisive countermeasures if it is carried out.",
-          "url": "https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html",
-          "src": "Oilprice.com (Dec 28)"
+          "who": "Goldman Sachs",
+          "view": "Supply growth wins out: it sees Brent averaging $88 in 2027 and $78 by year-end, down from an earlier $105 call for this month.",
+          "url": "https://www.bbntimes.com/financial/oil-price-today-brent-steadies-at-90-63-after-cuba-strike-as-tanker-attacks-meet-hopes-of-iran-talks",
+          "src": "BBN Times (Dec 28)"
         }
       ]
     },
     "hot": [
       {
         "r": "U.S. / Cuba",
-        "chg": "Dec 28: U.S. struck a military site and shipyard in Havana over an alleged drone program; Cuba cut diplomatic ties.",
+        "chg": "Dec 28: U.S. F-35s hit a Havana naval shipyard; Cuba cut ties and halted deportation flights. Trump called it phase one.",
         "trend": "Escalating",
         "tc": "esc",
-        "ch": "Cruise lines, airlines, dollar",
-        "next": "Any Cuban retaliation"
-      },
-      {
-        "r": "Iran / Hormuz",
-        "chg": "More tanker fires reported Dec 26–27; two tankers attacked near Oman. No new word on U.S.–Iran talks.",
-        "trend": "Steady, elevated",
-        "tc": "std",
-        "ch": "Oil, tanker rates, insurance",
-        "next": "UKMTO notices; Iran's reply"
+        "ch": "Risk premium, Caribbean shipping",
+        "next": "U.S. diplomats' exit deadline"
       },
       {
         "r": "Russia / Ukraine",
-        "chg": "After the Christmas truce ended Dec 26, Russian missiles and drones hit Kyiv, killing at least five.",
+        "chg": "Russia hit Kyiv's Darnytsia power plant after the Christmas truce ended; Zelensky warns of a big pre-New Year attack.",
         "trend": "Escalating",
         "tc": "esc",
-        "ch": "European gas, defense, euro",
-        "next": "Planned New Year's Eve truce"
+        "ch": "European gas, grains, defense",
+        "next": "Truce Dec 30 night–Jan 1"
+      },
+      {
+        "r": "China / U.S. chips",
+        "chg": "No new step since Beijing vowed resolute countermeasures Dec 25; rare-earth curbs up to a ban reportedly under review.",
+        "trend": "Steady, threat elevated",
+        "tc": "std",
+        "ch": "Rare earths, chips, tariffs",
+        "next": "Trade truce expires Jan 10"
       },
       {
         "r": "Japan / yen",
-        "chg": "Yen weakened to about 162.7 per dollar Dec 28 after touching 162.9; no new Finance Ministry warning found.",
+        "chg": "Yen hit 162.78 per dollar Dec 28, weakest since July, despite the BoJ's Dec 18 hike to 1.50%.",
         "trend": "Intervention risk",
         "tc": "esc",
-        "ch": "Yen, JGBs, carry trades",
+        "ch": "Dollar, Japanese Treasury demand",
         "next": "BoJ decision Jan 22"
       }
     ],
@@ -329,7 +282,7 @@
         "d": "2027-01-22",
         "bank": "Bank of Japan",
         "rate": "1.50%",
-        "exp": "Decision and outlook; December signaled more 2027 hikes"
+        "exp": "Hold; TE sees 1.50%, about 1.75% in 2027"
       }
     ],
     "real": {
@@ -369,30 +322,26 @@
         ]
       ]
     },
-    "src": "Sources: investingLive (Dec 27, Dec 28); Oilprice.com (Dec 28); World Today News; HDFC Sky (Dec 29); Yahoo Finance (Dec 28); ABC News; Al Jazeera (Dec 26); Business Today Malaysia (Dec 27); interestratedecision.com; Trading Economics country pages (Dec 25, Dec 28)."
+    "src": "Sources: Reuters via Euronext and The Star (Dec 28); BBN Times (Dec 28); Al-Monitor; Khaleej Times; Al Jazeera (Dec 26); Newsweek; Bloomberg Government; Nation Thailand; Xinhua via The Star (Brent Dec 29); Trading Economics country pages (Dec 25–30)."
   },
   "reading": {
-    "kind": "Story",
-    "who": "Mohnish Pabrai",
-    "title": "The $650,100 Lunch That Was Never About Stocks",
-    "dek": "Mohnish Pabrai and Guy Spier paid a record sum to dine with Warren Buffett and came away with a lesson about the inner scorecard, not a stock tip.",
+    "kind": "Reading",
+    "who": "David Swensen",
+    "title": "Don't Copy Yale: David Swensen's Advice for the Rest of Us",
+    "dek": "The man who built the Yale endowment model wrote a book telling individual investors to do something far simpler.",
     "body": [
-      "<p>In 2007, Mohnish Pabrai was already an unusual success story. Born in Mumbai in 1964, he had started the IT consultancy TransTech in 1991 with a 401(k) and credit-card debt, sold it in 2000 for about $20 million, and in 1999 launched <b>Pabrai Investment Funds</b>. That year he and fellow value investor Guy Spier did something many peers found absurd: they bid <b>$650,100</b> in the annual charity auction for a lunch with Warren Buffett, with the money going to the Glide Foundation, a San Francisco charity serving the homeless and poor.</p>",
-      "<p>The meal took place on June 25, 2008, at Smith &amp; Wollensky in New York, with the guests' wives and Pabrai's family at the table, and ran about two and a half hours. Strikingly, there was almost no talk of stocks. The Federal Reserve announced a rate decision mid-meal and neither guest knew until later. Earlier that day Buffett had told CNBC that inflation was surging, a backdrop that will feel familiar to anyone watching yields now.</p>",
-      "<p>What they did discuss was character. Buffett posed a hypothetical: would you rather be known as a brilliant investor with a shady reputation, or as a poor one while quietly being superb and honest? How you answer, he suggested, shows whether you grade yourself on an inner scorecard or on the crowd's applause. He also spoke about loving his work, and his nearly empty calendar showed Spier the value of saying no.</p>",
-      "<p>Why does a lunch belong in an investing column? Because that inner scorecard is what makes Pabrai's <i>Dhandho</i> approach workable. Seeking bets where the downside is small but the outcome is uncertain means owning things the market dislikes, sitting through stretches when a position looks foolish, and holding cash when nothing qualifies. A manager who needs outside approval every quarter cannot do that. Both men later said the price was well worth it, and Buffett even arranged for Pabrai to lunch with Charlie Munger.</p>",
-      "<p>The deeper point is that the $650,100 bought perspective, not tips. Pabrai went looking for a way of thinking, and found that the best investors judge themselves by their own standards first. When rates, oil and the Fed all shift at once, the temptation is to trade every headline or to measure yourself against whatever is hot. The lunch suggests a different test: would you still own this if nobody ever saw your returns? That discipline is worth more than any forecast.</p>"
+      "<p>When <b>David Swensen</b> took over Yale's endowment in 1985, he was 31 and the fund held about $1.3 billion. By his death in May 2021 it had grown to roughly $31 billion, even after decades of payouts to the university, with average annual returns of about 12.4% over the 30 years to 2020. Working with Dean Takahashi, he built what became known as the Yale model: a portfolio split across many asset classes, leaning heavily on private equity, venture capital and hedge funds. His alumni went on to run endowments at MIT, Stanford and the University of Pennsylvania.</p>",
+      "<p>That record makes his second book, <i>Unconventional Success</i> (2005), all the more striking. Written for individuals rather than institutions, it essentially tells ordinary savers not to copy Yale. Swensen's reasoning was that the edge in alternatives depends on a deep staff, long relationships and access to top managers, none of which an individual can buy. For everyone else, chasing private deals or star stock-pickers mostly hands returns to intermediaries in the form of fees.</p>",
+      "<p>His prescription is simple and strict. Build a portfolio from <b>six core asset classes</b>: U.S. stocks, developed foreign stocks, emerging-market stocks, real estate through REITs, U.S. Treasury bonds and Treasury inflation-protected securities (TIPS). Each is meant to behave differently as growth, inflation and interest rates shift. Own each through low-cost index funds, and rebalance regularly back to target weights so that a rule, not a mood, decides when to buy and when to trim.</p>",
+      "<p>The book has aged well partly because the Yale model itself has grown harder to replicate. Charles Ellis, a former chair of Yale's investment committee, has noted that returns from alternatives are declining. Swensen's lesson for individuals never depended on that edge: diversification, low cost and disciplined rebalancing are available to anyone with a brokerage account. Readers who want the institutional playbook can turn to <i>Pioneering Portfolio Management</i> (2000, revised 2009), which details the Yale approach and argues against leaning on consultants to pick managers.</p>",
+      "<p>Why read it this week? With the 10-year Treasury above 5% and inflation at 3.7%, the book's insistence on holding both plain Treasuries and TIPS as separate tools feels newly practical. And after a year of modest stock gains, rate hikes and an oil shock, a written rebalancing rule is worth more than any forecast. Treat the book as a checklist: write down target weights, choose cheap index funds, and rebalance when the mix drifts, not when headlines get loud.</p>"
     ],
-    "quote": {
-      "text": "He and Mr. Munger use an internal yardstick.",
-      "src": "Mohnish Pabrai, quoted by CNBC (2018)"
-    },
     "takeaways": [
-      "With 10-year Treasuries near 5%, cash is a real option: wait for lopsided bets.",
-      "Fed hikes and Gulf tanker headlines are noise unless they change a business's long-term value.",
-      "After an 8% year, judge holdings by your own thesis, not by the index."
+      "A 5% 10-year makes Swensen's Treasury ballast pay you to wait again.",
+      "With CPI at 3.7% and oil near $80, TIPS earn their slot.",
+      "Another January hike looms; rebalance by rule, not by Fed headlines."
     ],
-    "src": "Read more: CNBC, \"3 things two men learned from their $650,000 lunch with Warren Buffett\" (2018); CNBC (June 25, 2008); Wikipedia, \"Mohnish Pabrai\""
+    "src": "Read more: David F. Swensen, Unconventional Success: A Fundamental Approach to Personal Investment (Free Press, 2005); Wikipedia, \"David F. Swensen\""
   },
   "econ": [
     {
@@ -409,22 +358,12 @@
     },
     {
       "n": "30-yr Treasury",
-      "v": "5.44%",
-      "d": "Dec 28 (Treasury)",
+      "v": "5.46%",
+      "d": "Dec 29 (Treasury)",
       "good": false
     }
   ],
   "cal": [
-    {
-      "d": "2026-12-29",
-      "tag": "Housing",
-      "e": "Case-Shiller 20-city home prices, Oct",
-      "act": null,
-      "cons": "2.4%",
-      "prior": "2.6%",
-      "good": null,
-      "why": "Home price growth still cooling?"
-    },
     {
       "d": "2026-12-30",
       "tag": "Fed",
@@ -433,7 +372,7 @@
       "cons": null,
       "prior": null,
       "good": null,
-      "why": "How many more hikes?"
+      "why": "Who wanted a bigger hike?"
     },
     {
       "d": "2026-12-31",
@@ -524,100 +463,110 @@
       "prior": null,
       "good": null,
       "why": "Long weekend"
+    },
+    {
+      "d": "2027-01-19",
+      "tag": "Housing",
+      "e": "Pending home sales, Dec",
+      "act": null,
+      "cons": null,
+      "prior": null,
+      "good": null,
+      "why": "November fell 18.8% a year"
     }
   ],
   "tape": [
     {
       "n": "S&P 500",
-      "v": "7,418.97",
-      "c": -0.16,
-      "ctext": "−0.2%",
-      "y": 7.43,
-      "ytext": "+7.4%",
-      "why": "Slipped as several Big Tech names fell and travel stocks slid after U.S. strikes on Cuba.",
-      "asof": "Dec 28"
+      "v": "7,393.40",
+      "c": -0.34,
+      "ctext": "−0.3%",
+      "y": 7.06,
+      "ytext": "+7.1%",
+      "why": "Slipped for a second day in thin holiday trading, with tech lagging ahead of the Fed minutes.",
+      "asof": "Dec 29"
     },
     {
       "n": "Dow",
-      "v": "50,481.92",
-      "c": -0.11,
+      "v": "50,455.94",
+      "c": -0.05,
       "ctext": "−0.1%",
-      "y": 4.17,
-      "ytext": "+4.2%",
-      "why": "Gave back 57 points of last week's gains, with airlines and cruise lines weighing.",
-      "asof": "Dec 28"
+      "y": 4.11,
+      "ytext": "+4.1%",
+      "why": "Barely moved, down 26 points, as blue chips held up better than tech.",
+      "asof": "Dec 29"
     },
     {
       "n": "Nasdaq",
-      "v": "25,090.63",
-      "c": -0.38,
-      "ctext": "−0.4%",
-      "y": 6.89,
-      "ytext": "+6.9%",
-      "why": "Lagged the other indexes as big tech softened and memory-chip makers fell.",
-      "asof": "Dec 28"
+      "v": "24,936.33",
+      "c": -0.61,
+      "ctext": "−0.6%",
+      "y": 6.23,
+      "ytext": "+6.2%",
+      "why": "Led the decline for a second day and closed back below 25,000 as chip stocks stayed under pressure.",
+      "asof": "Dec 29"
     },
     {
       "n": "WTI crude",
-      "v": "$79.89",
-      "c": -1.29,
-      "ctext": "−1.3%",
-      "y": 37.55,
-      "ytext": "+37.6%",
-      "why": "An early jump on the Havana strikes faded on a firmer dollar and the view that Cuba is a minor oil player.",
-      "asof": "Dec 28",
+      "v": "$78.93",
+      "c": -1.2,
+      "ctext": "−1.2%",
+      "y": 35.9,
+      "ytext": "+35.9%",
+      "why": "Fell a second straight day as the brief jump on the U.S. strikes on Cuba faded.",
+      "asof": "Dec 29",
       "rate": true
     },
     {
       "n": "Dollar index",
-      "v": "106.42",
-      "c": 0.28,
-      "ctext": "+0.3%",
-      "y": 8.33,
-      "ytext": "+8.3%",
-      "why": "Firmed on safe-haven demand after the Cuba strikes and bets on a January Fed hike.",
-      "asof": "Dec 28"
+      "v": "106.81",
+      "c": 0.36,
+      "ctext": "+0.4%",
+      "y": 8.7,
+      "ytext": "+8.7%",
+      "why": "Touched its highest since March 2025 as traders positioned for hawkish Fed minutes.",
+      "asof": "Dec 29"
     }
   ],
   "key": [
     {
       "n": "SOFR",
       "cur": 4.22,
-      "d1m": 28,
+      "d1m": 24,
       "d6m": 60,
-      "d1y": 56,
-      "asof": "Dec 24"
+      "d1y": 46,
+      "asof": "Dec 28"
     },
     {
       "n": "2Y Treasury",
       "cur": 4.85,
       "d1m": 16,
-      "d6m": 78,
-      "d1y": 139,
-      "asof": "Dec 28"
+      "d6m": 75,
+      "d1y": 140,
+      "asof": "Dec 29"
     },
     {
       "n": "5Y Treasury",
-      "cur": 4.87,
-      "d1m": 13,
+      "cur": 4.89,
+      "d1m": 15,
       "d6m": 75,
-      "d1y": 119,
-      "asof": "Dec 28"
+      "d1y": 122,
+      "asof": "Dec 29"
     },
     {
       "n": "10Y Treasury",
-      "cur": 5.04,
-      "d1m": 10,
-      "d6m": 66,
-      "d1y": 90,
-      "asof": "Dec 28"
+      "cur": 5.07,
+      "d1m": 13,
+      "d6m": 69,
+      "d1y": 95,
+      "asof": "Dec 29"
     }
   ],
   "rcols": [
-    "Dec 28 '26",
+    "Dec 29 '26",
     "Nov 27 '26",
-    "Jun 26 '26",
-    "Dec 26 '25"
+    "Jun 29 '26",
+    "Dec 29 '25"
   ],
   "rtab": [
     {
@@ -626,59 +575,59 @@
       "v": [
         "4.85",
         "4.69",
-        "4.07",
-        "3.46"
+        "4.10",
+        "3.45"
       ],
       "d1m": 16,
-      "d1y": 139
+      "d1y": 140
     },
     {
       "n": "5Y UST",
       "key": true,
       "v": [
-        "4.87",
+        "4.89",
         "4.74",
-        "4.12",
-        "3.68"
+        "4.14",
+        "3.67"
       ],
-      "d1m": 13,
-      "d1y": 119
+      "d1m": 15,
+      "d1y": 122
     },
     {
       "n": "10Y UST",
       "key": true,
       "v": [
-        "5.04",
+        "5.07",
         "4.94",
         "4.38",
-        "4.14"
+        "4.12"
       ],
-      "d1m": 10,
-      "d1y": 90
+      "d1m": 13,
+      "d1y": 95
     },
     {
-      "grp": "SOFR · dates Dec 24 '26 / Nov 24 '26 / Jun 24 '26 / Dec 24 '25"
+      "grp": "SOFR · dates Dec 28 '26 / Nov 27 '26 / Jun 26 '26 / Dec 26 '25"
     },
     {
       "n": "SOFR overnight",
       "v": [
         "4.22",
-        "3.94",
+        "3.98",
         "3.62",
-        "3.66"
+        "3.76"
       ],
-      "d1m": 28,
-      "d1y": 56
+      "d1m": 24,
+      "d1y": 46
     }
   ],
   "freight": [
     {
       "n": "Diesel, U.S. avg (EIA)",
-      "v": "$4.786/gal",
+      "v": "$4.708/gal",
       "pl": "Week",
-      "pc": "−$0.229",
-      "y": "+$1.242",
-      "why": "Week of Dec 21; the holiday-delayed print is due Dec 29."
+      "pc": "−$0.078",
+      "y": "+$1.208",
+      "why": "Week of Dec 28; a second straight weekly drop."
     },
     {
       "n": "Baltic Dry Index",
@@ -686,12 +635,12 @@
       "pl": "Month",
       "pc": "+4.5%",
       "y": "+72.6%",
-      "why": "Dec 24; slipped 11 points from Dec 23."
+      "why": "Dec 24; no print since over the holidays."
     }
   ],
   "also": "",
   "sport": "",
-  "foot": "Sources: NY Fed API (SOFR Dec 24, latest published at run time; refs Nov 24, Jun 24, Dec 24 '25); U.S. Treasury CSV (2Y/5Y/10Y/30Y Dec 28; 1M/6M/1Y refs Nov 27, Jun 26, Dec 26 '25 from series); AP via KRMG (Dec 28 closes); year-ago index closes (Dec 29, 2025) from AAP/CommBank and Nasdaq.com search summaries, not opened pages; Rigzone/Bloomberg (WTI Feb settle Dec 28); The Star (WTI Dec 29, 2025 $58.08); Trading Economics (DXY 106.418 and 12-month change, read Dec 29; Dec 28 close from aggregator/Babypips summaries, so the dollar day change is computed vs 106.12); Investrade (Dec 28 review); The Vault Report (2-yr auction); Trading Economics (goods trade, Dallas Fed, BDI); Dallas Fed; FRED; EIA; Admiral Markets/BLS (calendar); NAR.<br>Notes: Case-Shiller and jobless-claims consensus carried from TE (Dec 28; calendar page didn't load Dec 29). Data in focus views are Dallas Fed survey respondents; no named economist commentary on the release was found. Sport left out: no confirmed Giants–Lions MNF score. Drewry WCI left out: no Dec 24 print found (thedcn 404). Chip-law effective date: sources say Jan 1 (Reuters/investingLive, Oilprice); yesterday's brief said Jan 2. The U.S.–China truce extension date is unclear (Jul 10 vs Jan 10). Mizuho's Jordan Klein view on rare earths seen only in a search summary, not used. World Desk central bank rows and real rates carried from Dec 25/28 TE pages (only BoK and BoJ dates re-confirmed Dec 29; G20 lists did not load). Canada 50% auto tariff not confirmed to take effect. Fed odds: 88% (Investrade, Dec 28); 83.8% CME FedWatch (Phemex, Dec 21).",
+  "foot": "Sources: NY Fed API (SOFR Dec 28; refs Nov 27, Jun 26, Dec 26 '25); U.S. Treasury CSV (2Y/5Y/10Y/30Y Dec 29; refs Nov 27, Jun 29, Dec 29 '25 from series); AP via La Nacion (Dec 29 closes); year-ago closes Dec 29, 2025 (S&P 6,905.74, Dow 48,461.93, Nasdaq 23,474.35) from search summaries of AP/Motley Fool copies, not opened pages; Xinhua via The Star (WTI and Brent Feb settles Dec 29); WTI 1Y vs $58.08 (Dec 29, 2025, prior brief); DXY Dec 29 close derived from Trading Economics (106.916 on Dec 30, +0.110), 12-month change 8.7% as of Dec 30; Newsquawk (FOMC primer Dec 24); Crypto Briefing (5-yr auction); Trading Economics (pending home sales, Case-Shiller, BDI); S&P DJI; FRED; EIA; EconoTimes/St. Louis Fed; Reuters via Euronext.<br>Notes: Stock 'why' lines lean on Monday's AP coverage and Tuesday's index moves; no AP wrap for Tuesday was found. 7-year auction result (Dec 29) not found. Fed odds about 85% (Newsquawk Dec 24, Kalshi); no CME FedWatch reading dated Dec 29–30. Case-Shiller chart is y/y computed from FRED SA levels; only S&P's Godec commentary was found, no outside economists. Calendar consensus for claims, construction, ISM and JOLTS carried from Dec 28–29 (TE calendar didn't load). Drewry WCI left out: latest found is Dec 17 ($4,609), older than 7 days. Sport left out: no confirmed Dec 29 final. World Desk central bank rows carried from Dec 25/28 TE pages (BoJ and Turkey re-confirmed Dec 30); real rates carried from earlier TE G20 reads (lists did not load Dec 29–30). Canada 50% auto tariff still unconfirmed for Jan 1.",
   "series": [
     [
       "2021-10-12",
@@ -8498,14 +8447,16 @@
       4.85,
       4.87,
       5.04
+    ],
+    [
+      "2026-12-29",
+      4.85,
+      4.89,
+      5.07
     ]
   ],
   "log": {
     "dive": [
-      {
-        "d": "2026-11-04",
-        "t": "Banks quietly tap the brakes on CRE again"
-      },
       {
         "d": "2026-11-05",
         "t": "The overnight market is getting tighter, and floating-rate borrowers pay first"
@@ -8661,14 +8612,13 @@
       {
         "d": "2026-12-29",
         "t": "Oil is near $80. Shale is drilling a little more, and spending no more."
+      },
+      {
+        "d": "2026-12-30",
+        "t": "The Fed is hiking, but its balance sheet is still growing"
       }
     ],
     "corner": [
-      {
-        "d": "2026-11-04",
-        "who": "Charlie Munger",
-        "kind": "Bio"
-      },
       {
         "d": "2026-11-05",
         "who": "George Soros",
@@ -8863,13 +8813,14 @@
         "d": "2026-12-29",
         "who": "Mohnish Pabrai",
         "kind": "Story"
+      },
+      {
+        "d": "2026-12-30",
+        "who": "David Swensen",
+        "kind": "Reading"
       }
     ],
     "focus": [
-      {
-        "d": "2026-11-04",
-        "t": "September job openings jumped to 7.52 million, beating every forecast, as quits surged"
-      },
       {
         "d": "2026-11-05",
         "t": "October ISM services slipped to 54.5 as orders cooled, but prices paid stayed at 73.0"
@@ -9025,13 +8976,13 @@
       {
         "d": "2026-12-29",
         "t": "Texas factory activity slipped to -1.9 in December, far under forecasts, while raw-material prices paid rose to 45.8"
+      },
+      {
+        "d": "2026-12-30",
+        "t": "Home prices rose 2.4% a year in October across 20 cities, as expected, slowing for a second month and trailing 3.7% inflation"
       }
     ],
     "world": [
-      {
-        "d": "2026-11-04",
-        "t": "Washington signs off on Qatar's draft deal, then hits Qeshm Island"
-      },
       {
         "d": "2026-11-05",
         "t": "The Bank of England hikes for the first time since 2023, and hints it may not be done"
@@ -9187,6 +9138,10 @@
       {
         "d": "2026-12-29",
         "t": "Trump lets the China chip bill become law, and Beijing weighs a rare-earth reply"
+      },
+      {
+        "d": "2026-12-30",
+        "t": "Two war zones, and oil keeps sliding: traders bet on a 2027 glut"
       }
     ]
   }
